@@ -4,7 +4,7 @@
     "eggBornTime": 3600,
     "villagersFear": true,
     "animalsFear": true,
-    "generate.skeletons": true,
+    "generate.skeletons": false,
     "generate.skeletonChance": 0.0033333333333333335,
     "generate.denGoldAmount": 0.25,
     "generate.oreRatio": 0.022222222222222223,
