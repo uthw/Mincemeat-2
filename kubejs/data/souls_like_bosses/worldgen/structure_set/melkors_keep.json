@@ -1,0 +1,14 @@
+{
+    "structures": [
+        {
+            "structure": "souls_like_bosses:melkors_keep",
+            "weight": 1
+        }
+    ],
+    "placement": {
+        "type": "minecraft:random_spread",
+        "salt": 184946376,
+        "spacing": 100,
+        "separation": 74
+    }
+}

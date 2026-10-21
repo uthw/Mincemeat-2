@@ -1,0 +1,14 @@
+{
+    "structures": [
+        {
+            "structure": "souls_like_bosses:tree_of_light",
+            "weight": 1
+        }
+    ],
+    "placement": {
+        "type": "minecraft:random_spread",
+        "salt": 184946375,
+        "spacing": 150,
+        "separation": 99
+    }
+}
