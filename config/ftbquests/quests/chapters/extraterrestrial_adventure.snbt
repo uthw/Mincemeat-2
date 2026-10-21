@@ -2775,8 +2775,8 @@
 				title: "Mansion"
 				type: "structure"
 			}]
-			x: 8.5d
-			y: -2.5d
+			x: 7.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["7FCAC33CFFA77295"]
@@ -2797,8 +2797,54 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 8.0d
-			y: -1.0d
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["086E8054D516AFF4"]
+			id: "55A37148CDC50EBB"
+			tasks: [{
+				icon: "minecraft:polished_blackstone_bricks"
+				id: "067BE45D65F2C982"
+				structure: "souls_like_bosses:melkors_keep"
+				title: "Melkor's Keep"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["55A37148CDC50EBB"]
+			id: "29AD2885D3FC8F09"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5889509D9755E0BE"
+				table_id: 4519848194868148161L
+				type: "choice"
+			}]
+			tasks: [{
+				entity: "souls_like_bosses:melkor"
+				icon: {
+					Count: 1
+					ForgeCaps: {
+						"fallen_gems_affixes:augment_capability": {
+							Augments: [{
+								Test: "test"
+							}]
+						}
+					}
+					id: "souls_like_bosses:spear_of_melkor"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "75C1F38584A1050E"
+				title: "Melkor, Eraser of Time"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.5d
+			y: -1.5d
 		}
 	]
 	title: "Dimensional Adventure"

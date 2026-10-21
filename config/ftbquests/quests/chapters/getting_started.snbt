@@ -3754,7 +3754,13 @@
 			]
 			tasks: [{
 				id: "3F37321D0D6CDA7A"
-				item: "starcatcher:starcatcher_rod"
+				item: {
+					Count: 1
+					id: "starcatcher:starcatcher_rod"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
 			}]
 			x: -2.5d
