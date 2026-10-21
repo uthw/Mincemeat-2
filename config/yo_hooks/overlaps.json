@@ -10,5 +10,11 @@
 		"diamond": 26,
 		"iron": 17,
 		"netherite": 52
+	},
+	"damageOverlap": {
+		"gold": 1,
+		"diamond": 2,
+		"iron": 1,
+		"netherite": 2
 	}
 }

@@ -24,6 +24,26 @@
 		#Range: 1 ~ 20
 		"Night Lord Attacks Per Combo" = 5
 
+	["Mob Settings"."Melkor Settings"]
+		#Multiplies health of Melkor, Eraser of Time.
+		#This is his total health, not per phase: the phase change fires at half.
+		#Range: 0.0 ~ 1000.0
+		"Melkor Health Multiplier" = 1.0
+		#Multiplies damage dealt by Melkor.
+		#Range: 0.0 ~ 1000.0
+		"Melkor Damage Multiplier" = 1.0
+		#Multiplies armor of Melkor.
+		#Range: 0.0 ~ 1000.0
+		"Melkor Armor Multiplier" = 1.0
+		#Multiplies movement speed of Melkor.
+		#Range: 0.0 ~ 1000.0
+		"Melkor Speed Multiplier" = 1.0
+		#How many attacks Melkor chains before he takes a breather.
+		#The datapack default is 3 (.s_l_b_global te_combo_length).
+		#Note that he also has a one-in-three chance to cut a combo short.
+		#Range: 1 ~ 20
+		"Melkor Attacks Per Combo" = 3
+
 ["Item Settings"]
 
 	["Item Settings"."Dark Moon Greatsword Settings"]
@@ -45,4 +65,29 @@
 		#the extra status effect (fire, poison, slowness) that comes on top.
 		#Range: 0.0 ~ 2048.0
 		"Dark Moon Greatsword Wave Damage" = 7.0
+
+	["Item Settings"."Spear of Melkor Settings"]
+		#Melee attack damage of the Spear of Melkor, in half-hearts.
+		#Range: 0.0 ~ 2048.0
+		"Spear of Melkor Damage" = 24.0
+		#How many uses the spear has before it breaks.
+		#The spear Melkor drops is unbreakable; this applies to any other copy.
+		#Range: 1 ~ 100000
+		"Spear of Melkor Durability" = 2031
+		#How many flame waves can be fired, three seconds apart, before the long cooldown starts.
+		#Range: 1 ~ 64
+		"Spear of Melkor Wave Charges" = 5
+		#Damage of a single flame wave hit, in half-hearts.
+		#Flame waves and fire pillars cast with the spear never hurt players.
+		#Range: 0.0 ~ 2048.0
+		"Spear of Melkor Wave Damage" = 8.0
+		#Damage per hit of the fire pillar, in half-hearts. It keeps hitting for several seconds.
+		#Range: 0.0 ~ 2048.0
+		"Spear of Melkor Pillar Damage" = 30.0
+		#Cooldown after the last flame wave charge has been spent, in seconds.
+		#Range: 0 ~ 3600
+		"Spear of Melkor Wave Cooldown" = 60
+		#Cooldown of the fire pillar ability, in seconds.
+		#Range: 0 ~ 3600
+		"Spear of Melkor Pillar Cooldown" = 20
 

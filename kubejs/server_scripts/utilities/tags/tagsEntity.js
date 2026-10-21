@@ -97,6 +97,7 @@ const bossesAndMinions = [
     "netherman:azazel",
 
     "souls_like_bosses:nightlord",
+    "souls_like_bosses:melkor",
 ];
 
 ServerEvents.tags("entity_type", (event) => {
