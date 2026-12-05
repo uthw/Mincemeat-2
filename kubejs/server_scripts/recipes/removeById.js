@@ -207,7 +207,16 @@ ServerEvents.recipes((event) => {
         "aquaculture:gold_nugget_from_gold_fish",
         "create:crafting/materials/andesite_alloy",
         "create:crafting/materials/andesite_alloy_from_zinc",
-        "iceandfire:dragonseeker"
+        "iceandfire:dragonseeker",
+        "oritech:crafting/alloy/electrum",
+        "oritech:crafting/alloy/steel",
+        "oritech:foundry/alloy/compat/create/brass",
+        "oritech:crafting/alloy/adamant",
+        "oritech:crafting/refinerymodule",
+        "oritech:crafting/manualresin",
+        "oritech:crafting/centrifugealt",
+        "oritech:packed_wheat",
+        "immersiveengineering:crafting/alloybrick"
     ];
 
     toRemove.forEach((recipeId) => {

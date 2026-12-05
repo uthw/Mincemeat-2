@@ -1,0 +1,449 @@
+
+[machineSettings]
+	#Whether addon bonuses are added additive or multiplicative
+	additiveAddons = true
+	#When enabled, machine core quality determines how many layers of machine extenders can be used. If false, it's the direct amount.
+	layeredExtenders = false
+	#Applies to the destroyer block and enderic laser. Lower = hardness has a lower effect on speed.
+	#Range: 0.0 ~ 10.0
+	blockBreakHardnessExponentialFactor = 0.5
+
+	[machineSettings.processingMachines]
+		#Maximum machine frame chain length
+		#Range: > 1
+		machineFrameMaxLength = 64
+
+		[machineSettings.processingMachines.assemblerData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 50000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 1024
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 0
+			#Range: > 0
+			energyPerTick = 128
+
+		[machineSettings.processingMachines.atomicForgeData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 1024
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 0
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 0
+			#Range: > 0
+			energyPerTick = 1024
+
+		[machineSettings.processingMachines.centrifugeData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 10000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 512
+			#Range: > 0
+			energyPerTick = 64
+			#Fluid tank size in buckets
+			#Range: 0 ~ 9223372036854775807
+			tankSizeInBuckets = 8
+
+		[machineSettings.processingMachines.foundryData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 50000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 1024
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 0
+			#Range: > 0
+			energyPerTick = 128
+
+		[machineSettings.processingMachines.coolerData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 50000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 256
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 0
+			#Range: > 0
+			energyPerTick = 32
+
+		[machineSettings.processingMachines.fragmentForgeData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 50000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 2048
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 0
+			#Range: > 0
+			energyPerTick = 256
+
+		[machineSettings.processingMachines.furnaceData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 10000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 256
+			#Range: > 0
+			energyPerTick = 32
+			#Furnace speed multiplier relative to vanilla
+			#Range: 0.0 ~ 100.0
+			speedMultiplier = 0.5
+
+		[machineSettings.processingMachines.pulverizerData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 25000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 256
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 0
+			#Range: > 0
+			energyPerTick = 32
+
+		[machineSettings.processingMachines.refineryData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 50000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 512
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 0
+			#Range: > 0
+			energyPerTick = 64
+
+	[machineSettings.generators]
+		#Generator animation speed multiplier
+		#Range: 0.0 ~ 1000.0
+		animationSpeedMultiplier = 10.0
+		#Fluid ID for steam produced by the steam boiler. Only this is accepted by steam engines.
+		steamId = "oritech:still_steam"
+
+		[machineSettings.generators.basicGeneratorData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 50000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 0
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 256
+			#Range: > 0
+			energyPerTick = 32
+
+		[machineSettings.generators.bioGeneratorData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 100000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 0
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 512
+			#Range: > 0
+			energyPerTick = 64
+
+		[machineSettings.generators.lavaGeneratorData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 100000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 0
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 512
+			#Range: > 0
+			energyPerTick = 64
+
+		[machineSettings.generators.fuelGeneratorData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 250000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 0
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 2048
+			#Range: > 0
+			energyPerTick = 256
+
+		[machineSettings.generators.steamEngineData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 100000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 50000
+			#Applies to generators with the steam addon. Droplets of steam produced per the usual RF.
+			#Range: 0.0 ~ 1000.0
+			rfToSteamRatio = 2.0
+			#Energy per steam unit in the steam engine
+			#Range: > 0
+			steamToRfRatio = 1
+			#When enabled, the steam engine stops when energy storage is full
+			stopOnEnergyFull = false
+			#When enabled, the steam engine stops when the water tank is full. Must be pumped out to resume.
+			stopOnWaterFull = true
+			#Steam capacity of steam-boiler generators and the steam engine, in buckets
+			#Range: 0.0 ~ 1000.0
+			steamBoilerCapacityBuckets = 8.0
+
+		[machineSettings.generators.solarGeneratorData]
+			#Range: 0 ~ 9223372036854775807
+			energyCapacity = 100000
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyInsertion = 0
+			#Range: 0 ~ 9223372036854775807
+			maxEnergyExtraction = 256
+			#Range: > 0
+			energyPerTick = 32
+
+	[machineSettings.laserArmConfig]
+		#Range: 0 ~ 9223372036854775807
+		energyCapacity = 20000
+		#Range: 0 ~ 9223372036854775807
+		maxEnergyInsertion = 1024
+		#Range: 0 ~ 9223372036854775807
+		energyPerTick = 128
+		#Base RF cost to break a block
+		#Range: > 0
+		blockBreakEnergyBase = 1024
+		#Base damage per tick to entities
+		#Range: 0.0 ~ 1000.0
+		damageTickBase = 2.0
+		#Maximum targeting range in blocks
+		#Range: > 1
+		range = 128
+
+	[machineSettings.deepDrillConfig]
+		#Range: 0 ~ 9223372036854775807
+		energyCapacity = 20000
+		#Work steps required per ore output
+		#Range: > 1
+		stepsPerOre = 20
+		#RF consumed per work step
+		#Range: > 0
+		energyPerStep = 1024
+
+	[machineSettings.destroyerConfig]
+		#Range: > 1
+		moveDuration = 15
+		#Range: > 1
+		workDuration = 40
+		#Range: > 0
+		moveEnergyUsage = 8
+		#Range: > 0
+		workEnergyUsage = 128
+
+	[machineSettings.fertilizerConfig]
+		#Range: > 1
+		moveDuration = 10
+		#Range: > 1
+		workDuration = 20
+		#Range: > 0
+		moveEnergyUsage = 8
+		#Range: > 0
+		workEnergyUsage = 128
+		#Liquid consumed per fertilized block in buckets
+		#Range: 0.0 ~ 100.0
+		liquidPerBlockUsage = 0.25
+
+	[machineSettings.placerConfig]
+		#Range: > 1
+		moveDuration = 10
+		#Range: > 1
+		workDuration = 5
+		#Range: > 0
+		moveEnergyUsage = 8
+		#Range: > 0
+		workEnergyUsage = 64
+
+	[machineSettings.addonConfig]
+		#Burst addon processing speed multiplier
+		#Range: 0.0 ~ 1000.0
+		burstAddonSpeedMultiplier = 8.0
+		#Burst addon throttle energy multiplier
+		#Range: 0.0 ~ 100.0
+		burstAddonThrottleMultiplier = 1.2
+		#Addon splicer RF storage capacity
+		#Range: 0 ~ 9223372036854775807
+		addonShrinkerRF = 50000000
+
+[storageBlocks]
+	#Portable tank fluid capacity in buckets
+	#Range: > 1
+	portableTankCapacityBuckets = 256
+	#Overcharged crystal energy generation rate in RF/t
+	#Range: > 1
+	overchargedCrystalChargeRate = 10
+
+	[storageBlocks.smallEnergyStorage]
+		#Range: 0 ~ 9223372036854775807
+		energyCapacity = 1000000
+		#Range: 0 ~ 9223372036854775807
+		maxEnergyInsertion = 5000
+		#Range: 0 ~ 9223372036854775807
+		maxEnergyExtraction = 5000
+		#Range: > 0
+		energyPerTick = 0
+
+	[storageBlocks.largeEnergyStorage]
+		#Range: 0 ~ 9223372036854775807
+		energyCapacity = 20000000
+		#Range: 0 ~ 9223372036854775807
+		maxEnergyInsertion = 10000
+		#Range: 0 ~ 9223372036854775807
+		maxEnergyExtraction = 10000
+		#Range: > 0
+		energyPerTick = 0
+
+[logistics]
+	#Items transferred per pipe cycle
+	#Range: > 1
+	itemPipeTransferAmount = 8
+	#Ticks between item pipe transfers
+	#Range: > 1
+	itemPipeIntervalDuration = 5
+	#Fluid extracted per pipe cycle in buckets
+	#Range: 0.0 ~ 1000.0
+	fluidPipeExtractAmountBuckets = 0.5
+	#Ticks between fluid pipe extractions
+	#Range: > 1
+	fluidPipeExtractIntervalDuration = 3
+	#Fluid pipe internal buffer size in buckets
+	#Range: 0.0 ~ 1000.0
+	fluidPipeInternalStorageBuckets = 2.0
+	#Energy pipe transfer rate in RF/t
+	#Range: 0 ~ 9223372036854775807
+	energyPipeTransferRate = 10000
+	#Superconductor cable transfer rate in RF/t
+	#Range: 0 ~ 9223372036854775807
+	superConductorTransferRate = 4194304
+
+	[logistics.poleConfig]
+		#Energy transmission rate and capacity in RF/t
+		#Range: 0 ~ 9223372036854775807
+		energyCapacity = 1000000
+		#Minimum separation distance between poles
+		#Range: > 0
+		minRange = 50
+		#Maximum separation distance between poles
+		#Range: > 0
+		maxRange = 1000
+
+[equipment]
+	#Enable tree cutting for the chainsaw
+	chainsawTreeCutting = true
+
+	[equipment.charger]
+		#Range: 0 ~ 9223372036854775807
+		energyCapacity = 500000
+		#Range: 0 ~ 9223372036854775807
+		maxEnergyInsertion = 10000
+		#Range: 0 ~ 9223372036854775807
+		maxEnergyExtraction = 5000
+		#Range: > 0
+		energyPerTick = 0
+
+[worldGeneration]
+	#Makes oil wells and bedrock ore nodes easier to find. Oil wells show a small fountain, ore nodes a boulder on the surface.
+	easyFindFeatures = true
+
+[reactor]
+	#With safe mode enabled, the reactor enters a cooldown period instead of exploding when overheated
+	safeMode = true
+	#Reactor safe mode cooldown duration in ticks
+	#Range: > 0
+	safeModeCooldown = 2400
+	#Maximum reactor multiblock size
+	#Range: > 1
+	maxSize = 64
+	#Maximum energy stored in the reactor in RF
+	#Range: > 0
+	reactorMaxEnergyStored = 50000000
+	#Maximum energy output in RF/t per energy port
+	#Range: > 0
+	reactorMaxEnergyOutput = 25000
+	#RF generated per reactor pulse
+	#Range: > 0
+	rfPerPulse = 64
+	#Neutron absorber heat reduction rate
+	#Range: > 0
+	absorberRate = 16
+	#Vent base cooling rate
+	#Range: > 0
+	ventBaseRate = 4
+	#Vent proportional cooling rate
+	#Range: > 0
+	ventRelativeRate = 100
+	#Maximum heat before reactor meltdown
+	#Range: > 0
+	maxHeat = 2000
+	#Ticks before an overheated reactor explodes
+	#Range: > 0
+	maxUnstableTicks = 600
+	#Disable fancy reactor explosion effects
+	boringNukes = false
+
+[arcane]
+	#Enchanter soul cost multiplier
+	#Range: > 0
+	enchanterCostMultiplier = 5
+	#Catalyst base soul capacity
+	#Range: > 0
+	catalystBaseSouls = 50
+	#RF/t per catalyst soul capacity level increase
+	#Range: > 0
+	catalystRFPerSoul = 20
+	#Catalyst soul cost multiplier
+	#Range: > 0
+	catalystCostMultiplier = 2
+	#Additional hyper enchanting cost multiplier
+	#Range: > 0
+	catalystHyperMultiplier = 2
+	#Exponential factor for hyper enchanting cost. Increase carefully, makes higher levels MUCH more expensive.
+	#Range: 0.0 ~ 100.0
+	catalystHyperExpFactor = 1.15
+	#Spawner soul cost multiplier
+	#Range: > 0
+	spawnerCostMultiplier = 1
+
+[particleAccelerator]
+	#Maximum particle gate distance
+	#Range: > 1
+	maxGateDist = 10
+	#Particle curve requirement factor
+	#Range: 0.0 ~ 100.0
+	bendFactor = 2.5
+	#Base RF cost per particle acceleration step
+	#Range: > 0
+	accelerationRFCost = 10
+	#Accelerator motor RF storage capacity
+	#Range: 0 ~ 9223372036854775807
+	acceleratorMotorRFCapacity = 5000000
+	#Minimum collision energy to activate an end portal
+	#Range: > 0
+	endPortalRequiredSpeed = 10000
+	#Minimum collision energy to activate a nether portal
+	#Range: > 0
+	netherPortalRequiredSpeed = 5000
+	#Minimum collision energy to create a black hole
+	#Range: > 0
+	blackHoleRequiredSpeed = 15000
+	#Tachyon collector energy capacity in RF
+	#Range: > 0
+	collectorEnergyStorage = 1000000
+	#Particle collision tachyon RF multiplier
+	#Range: 0.0 ~ 100.0
+	tachyonCollisionEnergyFactor = 1.0
+
+[blackHole]
+	#Black hole pull time multiplier
+	#Range: > 0
+	pullTimeMultiplier = 8
+	#Black hole pull range in blocks
+	#Range: > 0
+	pullRange = 16
+	#Black hole idle wait ticks between operations
+	#Range: > 0
+	idleWaitTicks = 200
+	#Energy of tachyons produced by black holes
+	#Range: > 0
+	blackHoleTachyonEnergy = 50000
+	#Unstable container base RF storage capacity
+	#Range: 0 ~ 9223372036854775807
+	unstableContainerBaseCapacity = 20000000
+
+[augments]
+	#Cybernetical station maximum energy storage
+	#Range: 0 ~ 9223372036854775807
+	augmenterMaxEnergy = 500000000
+
+[interaction]
+	#Machine sound volume multiplier
+	#Range: 0.0 ~ 10.0
+	machineVolumeMultiplier = 1.0
+

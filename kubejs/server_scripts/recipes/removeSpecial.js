@@ -1,5 +1,4 @@
 ServerEvents.recipes((event) => {
-    console.log("Removespecial.js");
     let toRemove = [
         // { output: "create:andesite_alloy", not: { type:""} },
         {

@@ -1,0 +1,145 @@
+#[Fabric Only] Whether ores are generated. On NeoForge, use a datapack instead.
+generateOresFabricOnly = true
+#Speed addon processing speed multiplier
+#Range: 0.0 ~ 100.0
+speedAddonSpeed = 0.5
+#Speed addon energy efficiency multiplier
+#Range: 0.0 ~ 100.0
+speedAddonEfficiency = 1.2
+#Efficiency addon energy multiplier
+#Range: 0.0 ~ 100.0
+efficiencyAddonEfficiency = 0.8
+#Ultimate addon speed multiplier
+#Range: 0.0 ~ 100.0
+ultimateAddonSpeed = 0.25
+#Ultimate addon efficiency multiplier
+#Range: 0.0 ~ 100.0
+ultimateAddonEfficiency = 1.1
+#Processing chamber efficiency multiplier
+#Range: 0.0 ~ 100.0
+chamberAddonEfficiency = 1.5
+#Burst time in ticks per addon
+#Range: > 0
+burstAddonTicks = 240
+#Use tighter hitboxes for machine addons
+tightMachineAddonHitboxes = true
+#Use tighter hitboxes for machine frames
+tightMachineFrameHitboxes = false
+#Use tighter hitboxes for cables
+tightCableHitboxes = true
+
+[basicJetpack]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 100000
+	#Range: 0 ~ 9223372036854775807
+	fuelCapacity = 4000
+	#Range: > 0
+	energyUsage = 128
+	#Range: > 0
+	fuelUsage = 10
+	#Range: > 0
+	chargeSpeed = 1024
+	#Flight speed multiplier
+	#Range: 0.0 ~ 100.0
+	speed = 0.4
+
+[exoJetpack]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 5000000
+	#Range: 0 ~ 9223372036854775807
+	fuelCapacity = 32000
+	#Range: > 0
+	energyUsage = 256
+	#Range: > 0
+	fuelUsage = 15
+	#Range: > 0
+	chargeSpeed = 10000
+	#Flight speed multiplier
+	#Range: 0.0 ~ 100.0
+	speed = 1.5
+
+[elytraJetpack]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 100000
+	#Range: 0 ~ 9223372036854775807
+	fuelCapacity = 4000
+	#Range: > 0
+	energyUsage = 128
+	#Range: > 0
+	fuelUsage = 10
+	#Range: > 0
+	chargeSpeed = 1024
+	#Flight speed multiplier
+	#Range: 0.0 ~ 100.0
+	speed = 0.6
+
+[exoElytraJetpack]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 5000000
+	#Range: 0 ~ 9223372036854775807
+	fuelCapacity = 32000
+	#Range: > 0
+	energyUsage = 256
+	#Range: > 0
+	fuelUsage = 15
+	#Range: > 0
+	chargeSpeed = 10000
+	#Flight speed multiplier
+	#Range: 0.0 ~ 100.0
+	speed = 1.4
+
+[exoChestplate]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 5000000
+	#Range: 0 ~ 9223372036854775807
+	energyUsage = 10000
+	#Range: > 0
+	chargeSpeed = 10000
+
+[basicDrill]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 10000
+	#Range: 0 ~ 9223372036854775807
+	energyUsage = 10
+	#Range: > 0
+	chargeSpeed = 512
+
+[chainSaw]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 10000
+	#Range: 0 ~ 9223372036854775807
+	energyUsage = 10
+	#Range: > 0
+	chargeSpeed = 512
+
+[electricMace]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 500000
+	#RF consumed per hit
+	#Range: > 0
+	energyUsage = 2048
+	#Range: > 0
+	chargeSpeed = 50000
+	#Lightning attack RF usage multiplier
+	#Range: > 0
+	lightningCostMultiplier = 8
+
+[portableLaserConfig]
+	#Range: 0 ~ 9223372036854775807
+	energyCapacity = 5000000
+	#RF consumed per tick while firing
+	#Range: > 0
+	energyPerTick = 4096
+	#RF consumed per explosion
+	#Range: > 0
+	energyPerBoom = 100000
+	#Block breaking speed multiplier
+	#Range: 0.0 ~ 100.0
+	blockBreakSpeed = 0.125
+	#Base damage to entities
+	#Range: > 0
+	damageBase = 4
+	#Explosion power
+	#Range: > 0
+	explosionStrength = 6
+

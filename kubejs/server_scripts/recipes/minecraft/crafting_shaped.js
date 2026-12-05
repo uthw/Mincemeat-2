@@ -928,7 +928,7 @@ ServerEvents.recipes((event) => {
             [" A ", "BCB", "DED"],
             {
                 A: "integrateddynamics:drying_basin",
-                B: "apotheosis:common_material",
+                B: "create:andesite_alloy",
                 C: "thermal:machine_frame",
                 D: "#forge:gears/steel",
                 E: "thermal:rf_coil",
@@ -938,7 +938,7 @@ ServerEvents.recipes((event) => {
             "thermal:machine_smelter",
             [" A ", "BCB", "DED"],
             {
-                A: "extractionator:extractionator",
+                A: "#forge:gears/steel",
                 B: "forbidden_arcanus:polished_darkstone",
                 C: "thermal:machine_frame",
                 D: "#forge:dusts/tin",
@@ -1696,13 +1696,14 @@ ServerEvents.recipes((event) => {
                 B: "#forge:ingots/silver",
             },
         ],
-        ["caverns_and_chasms:dismantling_table",
+        [
+            "caverns_and_chasms:dismantling_table",
             ["ABA", "BCB", "ABA"],
             {
                 A: "aether_redux:sentrite",
                 B: "caverns_and_chasms:spinel",
-                C: "minecraft:smithing_table"
-            }
+                C: "minecraft:smithing_table",
+            },
         ],
         [
             "actuallyadditions:xp_solidifier",
@@ -1711,9 +1712,9 @@ ServerEvents.recipes((event) => {
                 A: "#forge:ingots/silver",
                 B: "create_new_age:magnetite_block",
                 C: "thermal:cinnabar",
-                D: "minecraft:hopper"
-            }
-        ]
+                D: "minecraft:hopper",
+            },
+        ],
     ];
 
     recipes.forEach((recipe, index) => {

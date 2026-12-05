@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Oritech Tip",
+        "bold": true,
+        "color": "green"
+    },
+    "tip": {
+        "text": "The beams emitted by an enderic laser are quite destructive, but will pass through glass without breaking it."
+    }
+}

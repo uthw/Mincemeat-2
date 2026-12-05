@@ -714,11 +714,7 @@ ServerEvents.recipes((event) => {
             "minecraft:copper_ingot",
             "create:andesite_alloy",
         ],
-        [
-            { output: "immersiveengineering:item_batcher" },
-            "minecraft:redstone",
-            "refinedstorage:silicon",
-        ],
+        [{ output: "immersiveengineering:item_batcher" }, "minecraft:redstone", "#forge:silicon"],
         [
             { output: "immersiveengineering:insulating_glass" },
             "#forge:glass",
@@ -1183,6 +1179,59 @@ ServerEvents.recipes((event) => {
         [{ mod: "darkutils" }, "minecraft:crimson_fungus", "miners_delight:cave_carrot"],
         [{ mod: "darkutils" }, "minecraft:phantom_membrane", "iceandfire:ectoplasm"],
         [{ mod: "darkutils" }, "minecraft:ink_sac", "alexsmobs:skreecher_soul"],
+        [{ output: "oritech:magnetic_coil" }, "#forge:ingots/steel", "create:andesite_alloy"],
+        [{ output: "oritech:motor" }, "#forge:ingots/steel", "create:andesite_alloy"],
+        [{ output: "oritech:large_storage_block" }, "#forge:ingots/steel", "create:andesite_alloy"],
+        [{ output: "oritech:charger_block" }, "#forge:ingots/steel", "create:andesite_alloy"],
+        [{ output: "oritech:charger_block" }, "minecraft:redstone_block", "thermal:flux_capacitor"],
+        [{ output: "oritech:charger_block" }, "minecraft:chest", "#another_furniture_drawers"],
+        [{ output: "oritech:wrench" }, "#forge:ingots/steel", "#forge:ingots/tin"],
+        [{ output: "oritech:fuel_generator_block" }, "#forge:ingots/steel", "#forge:ingots/tin"],
+        [{ output: "oritech:ceiling_light" }, "#forge:ingots/steel", "#forge:ingots/tin"],
+        [{ output: "oritech:basic_battery" }, "#forge:ingots/steel", "#forge:ingots/lead"],
+        [{ output: "oritech:basic_battery" }, "#forge:ingots/steel", "#forge:ingots/lead"],
+        [{ output: "oritech:foundry_block" }, "#forge:ingots/electrum", "#forge:ingots/tin"],
+        [
+            { output: "oritech:simple_augment_station" },
+            "#forge:ingots/electrum",
+            "#forge:ingots/tin",
+        ],
+        [
+            { output: "oritech:powered_furnace_block" },
+            "#forge:ingots/electrum",
+            "#forge:ingots/tin",
+        ],
+        [{ output: "oritech:powered_furnace_block" }, "#forge:silicon", "#forge:wires/iron"],
+        [{ output: "oritech:powered_furnace_block" }, "#forge:silicon", "#forge:ingots/tin"],
+        [{ output: "oritech:basic_generator_block" }, "#forge:ingots/copper", "thermal:rf_coil"],
+        [{ output: "oritech:basic_generator_block" }, "minecraft:furnace", "#forge:wires/iron"],
+        [{ mod: "oritech" }, "minecraft:cauldron", "create:fluid_tank"],
+        [
+            { output: "oritech:centrifuge_block" },
+            "oritech:processing_unit",
+            "immersiveengineering:component_steel",
+        ],
+        [{ output: "oritech:assembler_block" }, "minecraft:crafting_table", "quark:crafter"],
+        [
+            { output: "traveloptics:eye_of_moonlight" },
+            "alexscaves:cave_map",
+            "alexscaves:fissile_core",
+        ],
+        [
+            { output: "traveloptics:eye_of_moonlight" },
+            "alexscaves:pearl",
+            "opposing_force:electric_charge",
+        ],
+        [
+            { output: "traveloptics:eye_of_moonlight" },
+            "minecraft:poisonous_potato",
+            "mowziesmobs:naga_fang",
+        ],
+        [
+            { output: "traveloptics:eye_of_moonlight" },
+            "minecraft:blaze_powder",
+            "collectorsreap:lunar_pearl",
+        ],
     ];
 
     replacements.forEach((replacement) => {

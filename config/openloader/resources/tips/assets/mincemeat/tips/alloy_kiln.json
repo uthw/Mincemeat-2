@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Immersive Engineering Tip",
+        "bold": true,
+        "color": "green"
+    },
+    "tip": {
+        "text": "The Alloy Kiln is a multiblock structure made from a 2x2x2 of kiln bricks. It is capable of creating the invar you need for Crushing Wheels, letting you skip the Metal Press and Thermal machines, but don't tell anyone I told you that. The developer would patch this out if they knew."
+    }
+}

@@ -12,7 +12,10 @@
       "iceandfire",
       "galosphere",
       "occultism",
-      "mekanism"
+      "mekanism",
+      "oritech",
+      "refinedstorage",
+      "enderio"
   ],
   "stoneStrata": [
     "stone",
@@ -83,7 +86,8 @@
     "tin",
     "tungsten",
     "uranium",
-    "zinc"
+    "zinc",
+    "quartz"
   ],
   "priorityOverrides": {},
   "customTags": {},

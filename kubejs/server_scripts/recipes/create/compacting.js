@@ -4,6 +4,10 @@ ServerEvents.recipes((event) => {
             output: "3x modularrouters:blank_module",
             inputs: ["ars_nouveau:blank_parchment", "#forge:nuggets/cloggrum"],
         },
+        {
+            output: "oritech:packed_wheat",
+            inputs: ["4x minecraft:wheat"]
+        }
     ];
 
     recipes.forEach((recipe) => {

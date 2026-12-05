@@ -1661,7 +1661,7 @@
 				item: "pneumaticcraft:pressure_tube"
 				type: "item"
 			}]
-			title: "\"Pipes\""
+			title: "\"Pipes\" (PneumaticCraft)"
 			x: 8.0d
 			y: 6.0d
 		}
@@ -2377,7 +2377,7 @@
 		}
 		{
 			dependencies: ["1F6F1AD6B89BDF7D"]
-			description: ["This machine is used for a lot of liquid base resipes. it need's both heat and Presure to be used . It after haveing enogh heat and presure you just put in a liquid it and a solid and it should produce new liquids that can be used for varios diffrent things."]
+			description: ["This machine is used for a lot of liquid base recipes. It needs both heat and pressure to be used. After sufficiently increasing its heat and pressure, it will be able to combine solids and liquids into new liquids that have a plethora of purposes."]
 			id: "0E0D1FD7FDF80488"
 			rewards: [{
 				count: 2

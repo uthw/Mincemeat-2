@@ -207,7 +207,11 @@ ServerEvents.recipes((event) => {
         "malum:ring_of_manaweaving",
         "autumnity:syrup_bottle",
         "autumnity:maple_cookie",
-        "darkutils:charm_warding"
+        "darkutils:charm_warding",
+        "refinedstorage:silicon",
+        "thermal:dynamo_stirling",
+        "thermal:dynamo_compression",
+        "thermal:dynamo_magmatic",
     ];
 
     toRemove.forEach((item) => {

@@ -805,52 +805,37 @@
 				""
 				"You can see this in action using an &eelectric motor&r from Create Additions, but typically you don't need a special item to convert the energy; it'll just work."
 				"{@pagebreak}"
-				"The most accessible foray into &eFE&r is the &6Stirling Dynamo&r. This is an item that slowly but steadily generates &6power&r using &efuel for furnaces&r."
+				"The most accessible foray into &eFE&r is the &6Basic Generator&r. This is an item that slowly but steadily generates &6power&r using &efuel for furnaces&r."
 				""
-				"Since this item is from the &eThermal Series&r, it calls its power &eredstone flux&r (RF), but it's really the same as &eFE&r."
+				"Since this item is from &eOritech&r, it calls its power &eredstone flux&r (RF), but it's really the same as &eFE&r."
 				""
-				"To put this power into use, make the &6stirling dynamo&r face &eany item powered by FE&r. Interact with that item and you &cshould see its power meter start to fill&r."
+				"To put this power into use, place a block that uses &eFE&r on any side of the &6basic generator&e, or far away if you want to use &6energy pipes&r."
+				""
+				"You should see the &eenergy&r held by the connected block increase in Jade and its UI."
 			]
 			hide_until_deps_visible: true
 			id: "16CCD414DF230E54"
-			rewards: [
-				{
-					count: 10
-					id: "28E1A090503E391E"
-					item: "lightmanscurrency:coin_iron"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "434846E7A6B61DB3"
-					item: "thermal:energy_duct"
-					type: "item"
-				}
-				{
-					id: "6915065A2D4FF6DB"
-					item: {
-						Count: 1
-						id: "thermal:wrench"
-						tag: { }
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				count: 10
+				id: "28E1A090503E391E"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "0DFA2AB1FE8ECECC"
-					item: "thermal:dynamo_stirling"
+					id: "70A24B5BDF515577"
+					item: "oritech:basic_generator_block"
 					type: "item"
 				}
 				{
 					count: 4L
-					id: "31F27BBE4F597FF3"
-					item: "thermal:energy_duct"
+					id: "4396DE1D2E86D118"
+					item: { Count: 4, id: "oritech:energy_pipe" }
 					type: "item"
 				}
 				{
-					id: "4B5EB1F665E78F9A"
-					item: "thermal:machine_furnace"
+					id: "55A738970804DAE5"
+					item: "oritech:powered_furnace_block"
 					type: "item"
 				}
 			]
@@ -881,7 +866,7 @@
 				item: "thermal:machine_pulverizer"
 				type: "item"
 			}]
-			title: "Pulverizer"
+			title: "Pulverizer (Thermal)"
 			x: 8.0d
 			y: -13.0d
 		}
@@ -889,10 +874,6 @@
 			dependencies: ["16CCD414DF230E54"]
 			description: [
 				"Each &6dynamo&r offers a different way of generating &eredstone flux (aka FE)&r."
-				""
-				"&6Compression&r: consumes liquid fuel (such as oil)"
-				""
-				"&6Magmatic&r: consumes molten liquids (such as lava)"
 				""
 				"&6Numismatic&r: currency (coins made by the multiservo press)"
 				""
@@ -911,16 +892,6 @@
 				type: "item"
 			}]
 			tasks: [
-				{
-					id: "6BEA2CCD74556E12"
-					item: "thermal:dynamo_compression"
-					type: "item"
-				}
-				{
-					id: "18FEF427B6CD0303"
-					item: "thermal:dynamo_magmatic"
-					type: "item"
-				}
 				{
 					id: "27E659234D10DB67"
 					item: "thermal:dynamo_numismatic"
@@ -944,7 +915,7 @@
 			]
 			title: "Collect (almost) All Dynamos"
 			x: 9.5d
-			y: -6.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4DBC82BD55237E6A"]
@@ -966,7 +937,11 @@
 			y: -13.0d
 		}
 		{
-			dependencies: ["2F65AA378ABCB05C"]
+			dependencies: [
+				"2F65AA378ABCB05C"
+				"200779F1FD0BED7B"
+			]
+			dependency_requirement: "one_completed"
 			description: ["&eInvar blend&r can be made by mixing, which can then be smelted or bulk blasted into &einvar ingots&r."]
 			id: "42F8AD78D500C942"
 			rewards: [{
@@ -981,7 +956,7 @@
 				type: "item"
 			}]
 			title: "Make Alloys of Different Metals"
-			x: 6.0d
+			x: 7.5d
 			y: -14.5d
 		}
 		{
@@ -994,8 +969,8 @@
 				title: "More Machines"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: -15.0d
+			x: 11.5d
+			y: -15.5d
 		}
 		{
 			dependencies: ["2BFF61AFF24B0404"]
@@ -1013,11 +988,11 @@
 				type: "item"
 			}]
 			title: "Integral Augment"
-			x: 10.0d
-			y: -3.0d
+			x: 11.5d
+			y: -14.0d
 		}
 		{
-			dependencies: ["16CCD414DF230E54"]
+			dependencies: ["4DBC82BD55237E6A"]
 			description: ["You can place these in the &eaugments menu&r seen in Thermal machine GUIs."]
 			id: "2BFF61AFF24B0404"
 			rewards: [{
@@ -1039,8 +1014,8 @@
 				}
 			]
 			title: "Augments"
-			x: 8.5d
-			y: -4.0d
+			x: 10.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["472EC26B3D7A1533"]
@@ -1056,8 +1031,8 @@
 				item: "thermal:upgrade_augment_2"
 				type: "item"
 			}]
-			x: 12.0d
-			y: -2.5d
+			x: 12.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["1FCF7D204368C33E"]
@@ -1073,8 +1048,8 @@
 				item: "thermal:upgrade_augment_3"
 				type: "item"
 			}]
-			x: 14.5d
-			y: -2.5d
+			x: 12.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["0B332B12ED9F9FA8"]
@@ -1205,8 +1180,8 @@
 				item: "thermal:tinker_bench"
 				type: "item"
 			}]
-			x: 14.0d
-			y: -5.0d
+			x: 12.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["16CCD414DF230E54"]
@@ -1249,7 +1224,7 @@
 			}]
 			title: "Storing Energy"
 			x: 10.0d
-			y: -5.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["49E17DAC684FAC93"]
@@ -1281,8 +1256,8 @@
 				}
 			]
 			title: "Energized Block Breaking"
-			x: 13.5d
-			y: -8.5d
+			x: 11.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["49E17DAC684FAC93"]
@@ -1308,8 +1283,8 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: -7.5d
+			x: 13.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["49E17DAC684FAC93"]
@@ -1326,8 +1301,8 @@
 				item: "thermal:charge_bench"
 				type: "item"
 			}]
-			x: 15.5d
-			y: -4.0d
+			x: 13.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["7BCE10D50BB54C12"]
@@ -1485,7 +1460,7 @@
 		{
 			dependencies: [
 				"678E6CB5A7AB483B"
-				"42F8AD78D500C942"
+				"0611EFFEF662C927"
 			]
 			description: [
 				"When two &6crushing wheels&r are placed with a 1 block gap in between and powered such that &eeach spins towards the other&r, you get a machine capable of &ecrushing blocks (and mobs)&r into pieces."
@@ -1508,7 +1483,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: -16.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["0A26B049A30FF9DA"]
@@ -1735,8 +1710,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.0d
-			y: -7.5d
+			x: 11.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6E77A3D78F1891FE"]
@@ -1813,8 +1788,8 @@
 				}
 				type: "item"
 			}]
-			x: 14.5d
-			y: -8.5d
+			x: 12.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["49E17DAC684FAC93"]
@@ -1835,8 +1810,8 @@
 				}
 				type: "item"
 			}]
-			x: 14.0d
-			y: -7.0d
+			x: 12.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1F0A5F83AD3401F9"]
@@ -2406,7 +2381,7 @@
 		{
 			dependencies: [
 				"3AD7E8EA4A09F91C"
-				"16CCD414DF230E54"
+				"14F164AD931C81BE"
 			]
 			description: [
 				"An energy-based machine that can &ecreate alloys&r."
@@ -2436,8 +2411,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -2.0d
+			x: 10.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5F68AE8317D33D19"]
@@ -2458,8 +2433,8 @@
 				item: "enderio:sag_mill"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -1.0d
+			x: 9.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["16CCD414DF230E54"]
@@ -2525,8 +2500,8 @@
 				}
 			]
 			title: "Conduits"
-			x: 9.5d
-			y: -4.5d
+			x: 8.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["3AD7E8EA4A09F91C"]
@@ -2561,8 +2536,8 @@
 				item: "enderio:slice_and_splice"
 				type: "item"
 			}]
-			x: 8.5d
-			y: -1.0d
+			x: 11.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7D336EA43CCF5FD5"]
@@ -2638,8 +2613,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -15.0d
+			x: 9.5d
+			y: -15.5d
 		}
 		{
 			dependencies: ["0A26B049A30FF9DA"]
@@ -2790,7 +2765,7 @@
 				}
 			]
 			title: "Coke Oven"
-			x: 9.0d
+			x: 9.5d
 			y: -7.5d
 		}
 		{
@@ -2940,8 +2915,8 @@
 				}
 			]
 			title: "Treated Wood"
-			x: 10.5d
-			y: -7.0d
+			x: 11.0d
+			y: -9.5d
 		}
 		{
 			dependencies: ["7EB8A00E18D08EC6"]
@@ -3004,7 +2979,7 @@
 			]
 			title: "Silo"
 			x: 12.0d
-			y: -8.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["08DAA4C93DF95570"]
@@ -3036,7 +3011,7 @@
 			]
 			title: "Tank"
 			x: 12.5d
-			y: -9.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["7EB8A00E18D08EC6"]
@@ -3061,7 +3036,7 @@
 				item: "immersiveengineering:workbench"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 11.0d
 			y: -11.5d
 		}
 		{
@@ -3226,7 +3201,7 @@
 				}
 			]
 			title: "Lightning Rod (IE)"
-			x: 10.5d
+			x: 10.0d
 			y: -10.5d
 		}
 		{
@@ -3471,8 +3446,8 @@
 				item: "actuallyadditions:crusher"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -14.0d
+			x: 8.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["5F68AE8317D33D19"]
@@ -3501,8 +3476,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: -2.5d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1495D2307BF91921"]
@@ -3541,8 +3516,8 @@
 				item: "actuallyadditions:lens_of_the_miner"
 				type: "item"
 			}]
-			x: 10.5d
-			y: -2.0d
+			x: 13.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["0EAF87067B5236B3"]
@@ -3576,12 +3551,17 @@
 			y: -10.5d
 		}
 		{
-			dependencies: ["26C8D9822EF6663C"]
+			dependencies: [
+				"26C8D9822EF6663C"
+				"59A653743E25ACF3"
+			]
+			dependency_requirement: "one_completed"
 			description: [
 				"This device uses energy to search for interesting things specified by the modules you slot into it."
 				""
 				"The most useful module is Block. Being able to see exactly where a block you're interested in is makes caving much less tedious."
 			]
+			hide_dependency_lines: true
 			id: "44B6652493DAB413"
 			rewards: [{
 				count: 7
@@ -3614,8 +3594,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: -8.5d
+			x: 11.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["70E114954B563351"]
@@ -3639,8 +3619,8 @@
 				}
 				type: "item"
 			}]
-			x: 10.0d
-			y: -1.0d
+			x: 13.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["1BCFF5B040A3D70E"]
@@ -3980,6 +3960,751 @@
 			}]
 			x: 2.0d
 			y: -5.0d
+		}
+		{
+			dependencies: ["16CCD414DF230E54"]
+			description: [
+				"Many machines come in the form of &emultiblocks&r, which are a special of arrangement of blocks forming a single unit. For Oritech machines, you assemble the multiblock by &eplacing cores on the machine block.&r"
+				""
+				"Once you finish this process, your &6foundry&r will come to life. Power it in the same way as the &epowered furnace&r."
+				""
+				"The &6foundry&r has the purpose of &ealloying&r two metals into a new, more interesting meterial. Try this to make &esteel&r and &eelectrum&r - two pivotal alloys to the progression of &eOritech&r and other mods in the &etech tree&r."
+				""
+				"You may notice that there are several &etiers&r of &6machine cores&r. Using a higher &etier&r will increase the machine's &ecapacity for addons&r and don't directly increase its speed."
+				""
+				"&o&7You're getting into Oritech now. This is a new mod with a lot of content, and not all of it is currently covered by the quests. Check the Oritech wiki for more - it's also where I got most of this information:"
+				""
+				"&o&7https://moddedmc.wiki/en/project/oritech/latest"
+			]
+			icon: "oritech:foundry_block"
+			id: "59A653743E25ACF3"
+			tasks: [
+				{
+					count: 3L
+					id: "78B62147847205AE"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "oritech:machine_core_1"
+								}
+								{
+									Count: 1b
+									id: "oritech:machine_core_2"
+								}
+								{
+									Count: 1b
+									id: "oritech:machine_core_3"
+								}
+								{
+									Count: 1b
+									id: "oritech:machine_core_4"
+								}
+								{
+									Count: 1b
+									id: "oritech:machine_core_5"
+								}
+								{
+									Count: 1b
+									id: "oritech:machine_core_6"
+								}
+								{
+									Count: 1b
+									id: "oritech:machine_core_7"
+								}
+							]
+						}
+					}
+					title: "Machine Core"
+					type: "item"
+				}
+				{
+					id: "173E51A3B61C1D67"
+					item: "oritech:foundry_block"
+					type: "item"
+				}
+			]
+			title: "Foundry"
+			x: 12.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["16CCD414DF230E54"]
+			description: [
+				"The &6pulverizer&r takes a different approach to &eore processing&r compared to your run-of-the-mill furnace. It takes the approach of &egrinding materials to dust&r, which can be smelted to&e increase one's yield&r compared to throwing it into a furnace."
+				""
+				"This machine &eleaves a little to be desired&r in terms of speed, but is one of the&e simplest offered by Oritech&r, and can serve you well until you reach the &efragment forge&r."
+				""
+				"&7&oIt's also considerably easier to obtain than ore doublers offered by other tech mods."
+			]
+			id: "14F164AD931C81BE"
+			subtitle: "Ore doubling"
+			tasks: [{
+				id: "4A1821F1E23F53F6"
+				item: "oritech:pulverizer_block"
+				type: "item"
+			}]
+			title: "Pulverizer (Oritech)"
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["59A653743E25ACF3"]
+			description: [
+				"&6Addons&r are powerful components which allow an engineer to &eupgrade their machines&r. There are many different types of &6addons&r with different functions, so choose the one that suits your goals."
+				""
+				"Connect an &6addon&r by placing it in your machine's &6addon slot&r. These are &emarked on the faces of the multiblock&r as &eblue plugs&r. If you're still having trouble, check the &6addons page&r found in the &emachine's UI&r."
+				""
+				"The number of &6addons&r your machine supports depends on &eits type&r and the &equality of machine cores&r you used when contructing the multiblock."
+			]
+			id: "4BF3D5B2B0419D79"
+			tasks: [{
+				id: "2C872C9415CDF489"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "oritech:machine_speed_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_efficiency_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_ultimate_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:quarry_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_processing_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_fluid_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_yield_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:crop_filter_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_hunter_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_capacitor_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_inventory_proxy_addon"
+							}
+							{
+								Count: 1b
+								id: "oritech:machine_burst_addon"
+							}
+						]
+					}
+				}
+				title: "Addon"
+				type: "item"
+			}]
+			title: "Addons"
+			x: 15.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4BF3D5B2B0419D79"]
+			description: [
+				"This handy block allows your machine to support &emore addons&r. Like &eaddons&r themselves, an &6extender&r must be placed against a machine in the world, but &edoesn't need to be placed in an addon slot&r. "
+				""
+				"Like &eaddons&r themselves, the number of &6addon extenders&r a machine supports is dependent on &emachine core quality&r."
+			]
+			id: "5AED6CC4255CEFA1"
+			tasks: [{
+				id: "789D5B8237B53E2C"
+				item: "oritech:machine_extender"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["59A653743E25ACF3"]
+			description: [
+				"The &6refinery&r is an interesting machine whose purpose is to &edistill liquids&r (and sometimes items too), separating them into other, more useful liquids."
+				""
+				"&6Refineries&r need a lot of space and materials to get up and running, so you'll need to attach 9 &ecores&r to assemble one. You'll also want to make yourself some &eextra&r &6refinery chamber modules&r, since the base &6refinery&r only has 1 &efuel output slot&r."
+			]
+			id: "250552DDF82521F5"
+			tasks: [
+				{
+					id: "7F1628CA9A084387"
+					item: "oritech:refinery_block"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5729D44626F50DD1"
+					item: "oritech:refinery_module_block"
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["250552DDF82521F5"]
+			description: [
+				"Before moving onto &eoil processing&r, it may be worth learning about what your &6refinery&r can do with fluids you've &ealready interacted with.&r"
+				""
+				"&6Refineries&r are capable of distilling &elava&r into other fluids. Most of it evaporates as &esteam&r, which can power a &esteam engine&r or cooled into &esnow&r."
+				""
+				"You'll also get a small quantity of &esheol fire&r from the exchange. This is useful for &eore processing&r if &6refined&r further, and is more potent than lava in a &elava generator&r."
+				""
+				"The last fluid of note is &esulfuric acid&r. This can be used in a &ecentrifuge&r for &eore processing&r beyond what a &epulverizer&r is capable of, among other things."
+				""
+				"&o&7Note that you can click the checkmark to finish this quest."
+			]
+			icon: "minecraft:lava_bucket"
+			id: "11E5569F49CAC234"
+			tasks: [{
+				id: "4771148863AB08DF"
+				title: "Refinery Basics - Lava"
+				type: "checkmark"
+			}]
+			title: "Refinery Basics - Lava"
+			x: 18.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"11E5569F49CAC234"
+				"19DDFC2A55EA4F23"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6Steam engines&r are another way of producing &eRF&r. This is done by piping &esteam&r into the &6engine&r (no way!). "
+				""
+				"If you keep more &esteam&r stored, the &6engine&r will &erun faster&r due to increased pressure. Aim for &e700%&r speed, since that is where the &6steam engine&r is &emost efficient&r, measured in RF per unit of steam."
+				""
+				"While you're at it, might as well &emake more &6steam engines&r. Up to 10 &6engines&r can be placed &ein parallel&r, and you'll only need to take input/output from one for them all to work."
+			]
+			id: "34E94175858CCBD4"
+			tasks: [{
+				id: "7DD9B90F938FE6A9"
+				item: "oritech:steam_engine_block"
+				type: "item"
+			}]
+			title: "Steam Engine (Oritech)"
+			x: 18.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4BF3D5B2B0419D79"]
+			description: [
+				"&eGenerators&r (other than the basic one) can be outfitted with a &6steam boiler addon&r to change their output from &eRF&r to &esteam&r. You'll need to supply a lot of &ewater&r for this though, so make sure you have a lot of it (perhaps an infinite amount, from a &esink&r?)."
+				""
+				"The &ewater&r should be piped into the &6boiler addon&r."
+			]
+			id: "19DDFC2A55EA4F23"
+			tasks: [{
+				id: "05A8192848AA7BEB"
+				item: "oritech:steam_boiler_addon"
+				type: "item"
+			}]
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["59A653743E25ACF3"]
+			description: [
+				"The &6centrifuge&r is one of the most important machines in Oritech's progression. It handles both &eitems&r and &efluids&r, though you need a &6fluid addon&r to process the latter."
+				""
+				"Pipe both &eitem&r and &efluid&r inputs directly into the &6centrifuge&r. The first thing you'll likely want to produce is &eplastic&r. Oritech provides 2 main angles to acquire this material: &ebiomass&r and &eoil&r."
+				""
+				"&eBiomass&r is the easiest way of producing &eplastic&r, but is less efficient. You'll want to process &epacked wheat&r in a &6centrifuge&r, and then do the same thing with the resultant &eraw biopolymer&r with water."
+				""
+				"&eOil&r is your other option. It's more complicated, but nets you more &eplastic&r. First, take a trip to your nearest &edesert&r to find an &eoil well&r, and use a &erefinery&r to convert &ecrude oil&r into &enaphtha&r. Next, combine &enaphtha&r and &esand&r in a &6centrifuge&r to make &epolymer resin&r, and then smelt that for &eplastic sheets&r."
+			]
+			id: "654CF6BA7B8697F9"
+			tasks: [{
+				id: "11BAAA68136BE8BC"
+				item: "oritech:centrifuge_block"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["59A653743E25ACF3"]
+			description: [
+				"&o&aThis machine can be constructed immediately after the Foundry, but you don't need it for progression until you have a Centrifuge up and running."
+				""
+				"This incredibly precise machine can craft components using &efewer resources&r than you consume by hand (no offense). There are also certain materials that are so intricate that they can only be made using an &6assembler&r."
+			]
+			id: "200779F1FD0BED7B"
+			tasks: [{
+				id: "6332034CC720A347"
+				item: "oritech:assembler_block"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -14.5d
+		}
+		{
+			dependencies: [
+				"200779F1FD0BED7B"
+				"654CF6BA7B8697F9"
+			]
+			id: "1063D361FCE7B721"
+			tasks: [{
+				id: "134DDB5FD2DCEEEA"
+				item: "oritech:fragment_forge_block"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"42F8AD78D500C942"
+				"0AAE604043C943B2"
+				"5B2C5D0C82637813"
+			]
+			dependency_requirement: "one_completed"
+			id: "0611EFFEF662C927"
+			tasks: [{
+				id: "5D22E04B7EECE4C7"
+				item: "thermal:invar_ingot"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["200779F1FD0BED7B"]
+			description: ["You can build a &ehuge solar farm&r with this! Make sure you have &ebatteries&r to provide backup power at night."]
+			id: "5E5B57D3B550712E"
+			tasks: [{
+				id: "0EC2047ACA47633F"
+				item: "oritech:big_solar_panel_block"
+				type: "item"
+			}]
+			x: 13.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["16CCD414DF230E54"]
+			description: ["If you don't want anything flashy, these &6pipes&r should be your go-to for a while when it comes to transporting &efluids&r, &eitems&r, and &eenergy&r. "]
+			id: "0EE992C73EB9626F"
+			tasks: [{
+				id: "61F90837A17DD0F8"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "oritech:fluid_pipe"
+							}
+							{
+								Count: 1b
+								id: "oritech:energy_pipe"
+							}
+							{
+								Count: 1b
+								id: "oritech:item_pipe"
+							}
+							{
+								Count: 1b
+								id: "oritech:transparent_item_pipe"
+							}
+						]
+					}
+				}
+				title: "Logistics"
+				type: "item"
+			}]
+			title: "Pipes (Oritech)"
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["654CF6BA7B8697F9"]
+			description: [
+				"The &6enderic laser&r is a multipurpose machine that fires an awesome &elaser beam&r at targets up to 128 blocks away. Use a &6target designator&r to set the &6laser's&r &edirection&r."
+				""
+				"By default, the &6laser&r &edestroys blocks it's pointed at&r, placing them into its &einternal inventory&r. Make sure you &etransport collected items somewhere else&r, since you don't want it to run out of space."
+				""
+				"The &6laser&r can also be pointed at a block that stores RF to &echarge it&r."
+				""
+				"The next page contains some other things you can have your &6laser&r do."
+				"{@pagebreak}"
+				"Breaking &eamethyst clusters&r with a&6 laser&r will make them drop &efluxite&r instead."
+				""
+				"Use a &ehunter addon&r to make the &6laser&r attack entities."
+				""
+				"Use a &equarry addon&r to make the &6laser&r break blocks more effectively."
+			]
+			icon: "oritech:laser_arm_block"
+			id: "4441128AAB85ABF1"
+			tasks: [
+				{
+					id: "3EA3F078DBDD99E5"
+					item: "oritech:laser_arm_block"
+					type: "item"
+				}
+				{
+					id: "010EC9353000BF56"
+					item: "oritech:target_designator"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["200779F1FD0BED7B"]
+			description: [
+				"The &6Particle Accelerator&r is an advanced machine which creates new items by &emaking very fast particles collide with each other.&r"
+				""
+				"It is constructed using &6particle accelerator controllers&r which convert items into particles, &6guide rings&r which can be &erotated 45 degrees&r to keep particles &emoving in a loop&r, and &6linear motors&r which are responsible for doing the actual &eacceleration&r."
+				""
+				"When 2 &6particles&r collide with each other, they release an amount of energy &edependent on how fast they were moving&r. In a head-on collision, the energy released is &ethe sum of the speeds of each&r &6particle&r. Therefore, an easy way of creating high-energy &ecollisions&r is to &einsert the second item&r while the first &6particle&r is moving &eas fast as possible&r."
+				""
+				"{image:kubejs:item/particle_accelerator width:1000 height:563 align:center fit:true}"
+				""
+				"The &6accelerator&r above will likely not be sufficient for your needs, so don't rely on it too heavily when constructing yours."
+				""
+				"It also includes a &6particle accelerator sensor&r, which is an optional utility block that outputs a redstone signal with strength depending on the particle's speed."
+			]
+			id: "5F52482D395FDCF9"
+			tasks: [
+				{
+					count: 2L
+					id: "31B3655EC10D490F"
+					item: "oritech:accelerator_controller"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "69D9539E0E71F57C"
+					item: { Count: 4, id: "oritech:accelerator_ring" }
+					type: "item"
+				}
+				{
+					id: "439C37D962DE9136"
+					item: "oritech:accelerator_motor"
+					type: "item"
+				}
+			]
+			title: "Particle Accelerator"
+			x: 16.5d
+			y: -14.5d
+		}
+		{
+			dependencies: [
+				"200779F1FD0BED7B"
+				"4441128AAB85ABF1"
+			]
+			description: [
+				"The &6atomic forge&r is like a more advanced version of the &eassembler&r you already made."
+				""
+				"The neat thing about this machine is that it &epower can't be delivered to it using cables&r. Instead, you'll need to charge it using &eenderic lasers&r, and it only receives power &ewhile a recipe is being processed&r."
+				""
+				"This means that, to stop the &6forge&r from bottlenecking your factory, you'll have to design an &eenderic laser&r setup that powers it quickly."
+			]
+			id: "29581628B5BDEEBA"
+			tasks: [{
+				id: "690207B01362325C"
+				item: "oritech:atomic_forge_block"
+				type: "item"
+			}]
+			x: 16.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["200779F1FD0BED7B"]
+			description: [
+				"&6Machine frames&r are the basis for a few useful machines. Lay the &6frames&r out as a &erectangle with nothing on the inside&r, and attach your &6gantry machines&r to the outside."
+				""
+				"&6Placer Block&r: &eplaces blocks&r into the area below the &6machine frame&r."
+				""
+				"&6Destroyer Block&r: &ebreaks blocks&r directly beneath the &6machine frame&r. Use a &ecrop filter addon&r to make it only target mature crops."
+				""
+				"&6Fertilizer Block&r: &eaccelerates the rate of growth&r of crops under the &6machine frame&r. Requires &ewater and energy&r, and is more effective when supplied with &emineral slurry&r instead."
+			]
+			id: "6CA0C282DDC87A28"
+			tasks: [
+				{
+					count: 4L
+					id: "5BACF340E59BBC4F"
+					item: { Count: 4, id: "oritech:machine_frame_block" }
+					type: "item"
+				}
+				{
+					id: "7698790367A3C34B"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "oritech:placer_block"
+								}
+								{
+									Count: 1b
+									id: "oritech:destroyer_block"
+								}
+								{
+									Count: 1b
+									id: "oritech:fertilizer_block"
+								}
+							]
+						}
+					}
+					title: "Gantry Machine"
+					type: "item"
+				}
+			]
+			title: "Gantry Machines"
+			x: 13.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["5F52482D395FDCF9"]
+			description: [
+				"The &6tachyon absorber&r is used for &ecatching tachyons from particle collisions and using them to generate energy&r."
+				""
+				"The number of &6tachyons&r emitted increases with the &ecollision energy&r. You can't predict the &edirection&r they will fly in, so cover your entire &eaccelerator&r in collectors."
+			]
+			id: "0E194A63E6AC4E8B"
+			tasks: [{
+				id: "77F805F457FD3932"
+				item: "oritech:particle_collector_block"
+				type: "item"
+			}]
+			x: 18.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["29581628B5BDEEBA"]
+			description: [
+				"This is Oritech's answer to &eCreate Ore Excavation&r. I'll start by warning you that there are certain ores that can be mined by the &6Bedrock Extractor&r, but not the Drilling Machine, and vice versa. If you would like to see which resources can be harvested using Oritech, type \"&a@oritech node&r\" into JEI."
+				""
+				"Got that? Excellent. But don't start building the multiblock yet! First, find a &edeepslate boulder containing ore&r on the surface, then dig down to the &ebedrock directly below it&r. You'll find a &edeposit&r rich with &ecrude oil&r and &eores in the bedrock&r."
+				""
+				"The &6bedrock extractor&r won't operate unless placed &edirectly above ore deposits&r. It only extracts ores that are &ebeneath its multiblock&r, so make sure to &ecover as many ores as you can&r."
+				""
+				"It can also &eonly be powered by an enderic laser&r, much like the &eatomic forge&r."
+				""
+				"{image:kubejs:item/bedrock_extractor width:1000 height:563 align:center fit:true}"
+			]
+			id: "431154FEE3AC0DBC"
+			tasks: [{
+				id: "43BC9D3201FDC468"
+				item: "oritech:deep_drill_block"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["29581628B5BDEEBA"]
+			description: [
+				"With &6drones&r and &6drone ports&r, you can create &elogistics networks over long distances&r."
+				""
+				"First off, you'll need &emore than one &6drone port&r. After all, where would you be sending items otherwise? Plus, the ports need to be at least &e50 blocks apart&r and &ein forceloaded chunks&r."
+				""
+				"Ports can be configured to transport liquids with a &efluid addon&r, and you can get some advanced controls using a &eredstone addon&r."
+			]
+			id: "372A87273745729A"
+			tasks: [{
+				count: 2L
+				id: "0B1628BDF92C7B6E"
+				item: { Count: 2, id: "oritech:drone_port_block" }
+				type: "item"
+			}]
+			title: "Drones"
+			x: 18.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["200779F1FD0BED7B"]
+			description: [
+				"&a&oYou also need a refinery to construct this."
+				""
+				"This machine &ecombines multiple addons into one&r, enabling &emore advanced configurations&r for your other machines."
+				""
+				"To do this, place the addons you want to combine into the &6addon splicer's&r addon slots, then either &epower it with redstone&r or &euse its UI&r."
+			]
+			id: "5133C35E15A1A70A"
+			tasks: [{
+				id: "7E8C7034BD0A2AB6"
+				item: "oritech:shrinker_block"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["200779F1FD0BED7B"]
+			description: [
+				"&6Nuclear reactors&r are one of the &ebest ways to produce power&r. On the other hand, they're one of the &eriskiest&r too."
+				""
+				"It's surprisingly simple: you give a &6reactor rod&r a &6uranium or plutonium pellet&r, and then you get &epower&r. You get &eheat&r too, and you can't ignore that. The design challenge here is to &ekeep the &6reactor &eproductive &oand&r&e cool."
+				""
+				"Start by building the &eframe&r. This will house all of the &6reactor's&r components. You'll want a handful of &6reactor walls&r, plus an &6energy port&r and &6controller&r. There are other ports, but we will worry about them later."
+				""
+				"You can make your &6reactor&r &eas large or small as you want&r. As far as validity is concerned, the only things that matter are that &ethe frame is rectangular&r and &eonly reactor blocks are used&r (walls, controller, ports). You also &edon't need to fill in all the space inside&r."
+				""
+				"If you make your &6reactor&r tall, make sure you have the &eresources&r to back it up. It can be &eas tall as you want&r, but the &einside must be identical at all y-levels&r."
+				""
+				"Below is a sample&e frame&r. It uses a &e5x5 rectangle&r, leaving a&e 3x3 area&r for internal components. This is suitable for early-mid game, but you would want more space for &edenser&r &6rods&r in the late game."
+				""
+				"{image:kubejs:item/reactor_empty width:788 height:500 align:center fit:true}"
+				"{@pagebreak}"
+				"&7Before proceeding, right-click the controller to validate it. If it's correct, its interface will open. If not, you'll be informed why in the chat. The controller won't point this out to you, but the floor also needs to be made of reactor walls."
+				""
+				"Now add the &ecomponents&r. Each one has a different purpose, so check their &etooltips&r and make sure you undestand them. In our example, we will go with a design shown in the Oritech wiki. Observe that all &ecomponents&r are &edouble-stacked&r due to the 3-block height. You'll want to leave &eone block&r at the top for &6ports&r."
+				""
+				"{image:kubejs:item/reactor_filled width:533 height:522 align:center fit:true}"
+				"{@pagebreak}"
+				"Once you're done with that, &eadd the remaining &6ports&r to the components that need them. Each stack of &6heat absorbers&r needs a &6coolant absorber port&r, and each stack of &6fuel rods&r needs a &6fuel port&r."
+				""
+				"{image:kubejs:item/reactor_complete_top width:740 height:642 align:center fit:true}"
+			]
+			id: "15D3B2C96706EE0F"
+			subtitle: "Live Nuclear Reaction"
+			tasks: [
+				{
+					id: "66F3763C428E301E"
+					item: "oritech:reactor_controller"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "08A0B24D77F3C871"
+					item: "oritech:reactor_wall"
+					type: "item"
+				}
+				{
+					id: "65A839A8ABCE07F6"
+					item: "oritech:reactor_rod"
+					type: "item"
+				}
+				{
+					id: "69767B066D8BF5D8"
+					item: "oritech:reactor_energy_port"
+					type: "item"
+				}
+				{
+					id: "708E13440DBE505C"
+					item: "oritech:reactor_fuel_port"
+					type: "item"
+				}
+				{
+					id: "3518754D4E5AE6EA"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "oritech:reactor_heat_pipe"
+								}
+								{
+									Count: 1b
+									id: "oritech:reactor_vent"
+								}
+								{
+									Count: 1b
+									id: "oritech:reactor_reflector"
+								}
+								{
+									Count: 1b
+									id: "oritech:reactor_absorber_port"
+								}
+								{
+									Count: 1b
+									id: "oritech:reactor_condenser"
+								}
+								{
+									Count: 1b
+									id: "oritech:reactor_redstone_port"
+								}
+							]
+						}
+					}
+					title: "Optional but Recommended Components"
+					type: "item"
+				}
+			]
+			title: "Nuclear Reactor Construction"
+			x: 16.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["15D3B2C96706EE0F"]
+			description: [
+				"To &egenerate energy&r, import &6pellets&r through the &6reactor's fuel ports&r. This will cause a &enuclear reaction&r, and the resulting &eenergy&r can be collected from the &6energy port&r in the &6wall&r. If you have any &6heat absorbers&r, provide them &eice&r through the &6coolant absorber ports&r."
+				""
+				"Closely monitor your &6reactor's&r &etemperature&r using the &6controller's&r menu. Make sure it's under &e2000 degrees C&r at all times, since exceeding this threshold for too long will cause a &emeltdown&r. No pressure!"
+				""
+				"&7Check the Oritech wiki for more guidance on nuclear reactors: https://moddedmc.wiki/en/project/oritech/latest/docs/reactor/introduction"
+				""
+				"&7You can't click that link. Blame FTB Quests, not me."
+			]
+			id: "04DB55AE63AF47E1"
+			tasks: [{
+				id: "51013A8DC1679476"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "oritech:small_uranium_pellet"
+							}
+							{
+								Count: 1b
+								id: "oritech:uranium_pellet"
+							}
+							{
+								Count: 1b
+								id: "oritech:small_plutonium_pellet"
+							}
+							{
+								Count: 1b
+								id: "oritech:plutonium_pellet"
+							}
+						]
+					}
+				}
+				title: "Pellet"
+				type: "item"
+			}]
+			title: "Nuclear Reactor Operation"
+			x: 17.0d
+			y: -18.0d
 		}
 	]
 	title: "Tech Level 1"
