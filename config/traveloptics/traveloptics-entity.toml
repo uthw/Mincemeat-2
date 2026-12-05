@@ -4,9 +4,6 @@
 [entity]
 
 	[entity.nightwarden]
-		#Dynamic damage cap auto calculate required values in all phases, the value here is the highest || Default 40.0
-		#Range: 10.0 ~ 100.0
-		nightwardenDynamicDamageCap = 40.0
 		#Default 0.5556
 		#Range: 0.1 ~ 3.0
 		cloneSlashesMultiplierFromBase = 0.5556
@@ -40,4 +37,7 @@
 		#Default 0.1
 		#Range: 0.0 ~ 3.0
 		dragonSpiritHpDamage = 0.1
+		#Max damage can be dealt to Nightwarden in a single instance || Default 20.0
+		#Range: 10.0 ~ 1000.0
+		nightwardenMaxDamageCeiling = 20.0
 

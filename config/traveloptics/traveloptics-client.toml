@@ -61,3 +61,30 @@
 		#Range: > -2147483648
 		y_offset = 0
 
+	[client.in_combat_dialogue]
+		#Aligns the in-combat dialogue overlay to the right side of the screen instead of the left || Default: false
+		right_aligned = false
+		#Vertical offset for the in-combat dialogue overlay || Default: 0
+		#Range: > -2147483648
+		vertical_offset = 0
+
+	[client.shaders]
+		#Enable chromatic aberration shader effect || Default: true
+		enable_chromatic_aberration = true
+		#Enable impact frame shader effect || Default: true
+		enable_impact_frame = true
+		#Enable parry impact shader effect for Reversal || Default: true
+		enable_parry_impact = true
+
+	[client.overlay]
+		#Enable Reversal fancy counter overlay || Default: true
+		enable_reversal_overlay = true
+		#X Offset || Default: 0
+		#Range: > -2147483648
+		reversal_x_offset = 0
+		#Y Offset || Default: 0
+		#Range: > -2147483648
+		reversal_y_offset = 0
+		#Enable the challenge complete banner overlay || Default: true
+		enable_challenge_complete_banner = true
+

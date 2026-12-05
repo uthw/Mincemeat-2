@@ -69,7 +69,7 @@ modpackMode = false
 
   # Y level where the dark below-horizon void plane starts rendering; 63 keeps vanilla behavior, lower it to remove the dark sky band at low heights
   # Value must be less than '256' and greater than '-64'
-  lowerVoidHorizon = 63
+  lowerVoidHorizon = 64
 
   # Keeps the skybox from clipping on very low render distances by enforcing a minimum sky far-plane
   farSkybox = true

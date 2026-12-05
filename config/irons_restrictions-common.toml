@@ -22,6 +22,6 @@ excludeLearnSpells = ["irons_spellbooks:heartstop"]
 #Range: 0.0 ~ 1.0
 failChance = 0.3
 #The default starting rarity, only applies to new players
-#Allowed Values: NONE, COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+#Allowed Values: NONE, COMMON, UNCOMMON, RARE, EPIC, LEGENDARY, MYTHIC, ANCIENT
 startingRarity = "UNCOMMON"
 

@@ -1,0 +1,12 @@
+
+[shaders]
+	#Enable impact frame post shader | Disable if sensitive to light | Default: true
+	enableImpactFrame = true
+
+[dialogue]
+	#Align in-combat dialogue popups to the right side of the screen | Default: false
+	inCombatDialogueRightAligned = false
+	#Vertical offset for in-combat dialogue popups | Default: 0
+	#Range: -200 ~ 400
+	inCombatDialogueVerticalOffset = 0
+

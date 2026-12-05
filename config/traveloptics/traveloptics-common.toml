@@ -13,3 +13,9 @@
 		#List of effect IDs that are immune to Acid Rain cleanse || Example: ["minecraft:absorption", "minecraft:health_boost"]
 		acid_rain_immune_effects = []
 
+	[common.boss]
+		#Whether certain bosses require story progression from the player (or a nearby player) before they can be fought.
+		#For example, to spawn Zaevorath one must have first killed the Nightwarden.
+		#Default: true
+		boss_spawn_requires_story_progression = true
+
