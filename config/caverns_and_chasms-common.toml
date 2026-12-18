@@ -27,7 +27,7 @@
 	[mobs.rat]
 		#The chance a pack of Rats has to spawn with a regular Rat spawn
 		#Range: 0.0 ~ 1.7976931348623157E308
-		"Rat pack spawn chance" = 0.2
+		"Rat pack spawn chance" = 0.1
 		#Range: > 0
 		"Minimum rat pack size" = 2
 		#Range: > 0
