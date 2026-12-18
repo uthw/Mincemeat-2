@@ -18,8 +18,8 @@ version = 3
 #  This is used when the parallelism isn't overridden.
 #  Available variables: is_windows, is_j9vm, is_client, cpus, mem_gb
 # 
-defaultGlobalExecutorParallelismExpression = "default"
-# (Default: 3) Configures the parallelism of global executor
+defaultGlobalExecutorParallelismExpression = "max(1, min(if(is_client, max(1, cpus - 3) / 1.4, cpus / 1.15 - 1), if(is_j9vm,(mem_gb - if(is_client, 2.0, 0.5)) / 0.5, (mem_gb - if(is_client, 2.5, 1.0)) / 0.9)))"
+# (Default: 6) Configures the parallelism of global executor
 globalExecutorParallelism = "default"
 
 [generalOptimizations]
@@ -34,7 +34,7 @@ globalExecutorParallelism = "default"
 	#  
 	# Incompatible with Dimensional Threading (dimthread)
 	# 
-	midTickChunkTasksInterval = -1
+	midTickChunkTasksInterval = "default"
 	# (Default: true) Whether to let async chunk request no longer block server thread
 	# (may cause incompatibility with other mods)
 	optimizeAsyncChunkRequest = "default"
@@ -87,17 +87,11 @@ globalExecutorParallelism = "default"
 	# 
 	asyncScheduling = false
 
-[clientSideConfig]
-
-	[clientSideConfig.modifyMaxVDConfig]
-		# (Default: true) Whether to modify maximum view distance
-		enabled = "default"
-		# (Default: 54) Max render distance allowed in game options
-		maxViewDistance = "default"
-
 [ioSystem]
 	# (Default: true) Whether to use the optimized implementation of IO system
 	replaceImpl = false
+	# (Default: true) Whether to use async chunk loading & unloading
+	async = false
 	# (Default: false) EXPERIMENTAL FEATURE
 	# This replaces the way your chunks are saved.
 	# Please keep regular backups of your world if you are using this feature,
@@ -109,8 +103,6 @@ globalExecutorParallelism = "default"
 	# Set to false for the following reasons: 
 	# Incompatible with architectury@9.2.14 (*) (defined in c2me) 
 	gcFreeChunkSerializer = "default"
-	# (Default: true) Whether to use async chunk loading & unloading
-	async = false
 	# (Default: 8192) Soft limit for io worker nbt cache
 	chunkDataCacheSoftLimit = "default"
 	# (Default: 32678) Hard limit for io worker nbt cache
@@ -130,7 +122,7 @@ globalExecutorParallelism = "default"
 [noTickViewDistance]
 	# (Default: true) Whether to enable no-tick view distance
 	enabled = "default"
-	# (Default: 4) No-tick view distance max concurrent chunk loads 
+	# (Default: 7) No-tick view distance max concurrent chunk loads 
 	#  Lower this for a better latency and higher this for a faster loading
 	maxConcurrentChunkLoads = "default"
 	# (Default: true) Whether to use compatibility mode to send chunks 
@@ -139,6 +131,14 @@ globalExecutorParallelism = "default"
 	# (Default: false) Whether to ensure correct chunks within normal render distance 
 	#  This will send chunks twice increasing network load
 	ensureChunkCorrectness = "default"
+
+[clientSideConfig]
+
+	[clientSideConfig.modifyMaxVDConfig]
+		# (Default: true) Whether to modify maximum view distance
+		enabled = "default"
+		# (Default: 54) Max render distance allowed in game options
+		maxViewDistance = "default"
 
 [vanillaWorldGenOptimizations]
 	# (Default: true) Whether to enable aquifer optimizations to accelerate overworld worldgen
