@@ -5,13 +5,13 @@ ServerEvents.recipes((event) => {
         experience: 1.0,
         ingredients: [
             {
-                item: "minecraft:wheat"
-            }
+                item: "minecraft:wheat",
+            },
         ],
         result: {
-            item: "farmersdelight:wheat_dough"
-        }
-    })
+            item: "farmersdelight:wheat_dough",
+        },
+    });
 
     event.custom({
         type: "farmersdelight:cooking",
@@ -19,21 +19,52 @@ ServerEvents.recipes((event) => {
         experience: 3.0,
         ingredients: [
             {
-                item: "minecraft:cocoa_beans"
+                item: "minecraft:cocoa_beans",
             },
             {
-                item: "minecraft:cocoa_beans"
+                item: "minecraft:cocoa_beans",
             },
             {
-                item: "minecraft:sugar"
+                item: "minecraft:sugar",
             },
             {
-                tag: "forge:milk" // for now I am keeping this in but it may be removed if that makes it hard to automate
-            }
+                tag: "forge:milk", // for now I am keeping this in but it may be removed if that makes it hard to automate
+            },
         ],
         result: {
             item: "neapolitan:chocolate_bar",
-            amount: 4
-        }
-    })
-})
+            count: 4,
+        },
+    });
+
+    let tiers = ["copper", "iron", "gold", "emerald", "diamond", "netherite"];
+
+    tiers.forEach((tier) => {
+        event.custom({
+            type: "farmersdelight:cooking",
+            cookingtime: 40,
+            experience: 3.0,
+            ingredients: [
+                {
+                    item: `lightmanscurrency:coin_${tier}`,
+                },
+                {
+                    item: `lightmanscurrency:coin_${tier}`,
+                },
+                {
+                    item: `lightmanscurrency:coin_${tier}`,
+                },
+                {
+                    item: `lightmanscurrency:coin_${tier}`,
+                },
+                {
+                    item: "neapolitan:chocolate_bar",
+                },
+            ],
+            result: {
+                item: `lightmanscurrency:coin_chocolate_${tier}`,
+                count: 4,
+            },
+        });
+    });
+});

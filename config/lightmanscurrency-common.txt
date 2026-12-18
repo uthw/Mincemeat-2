@@ -113,7 +113,7 @@ debugLevel=0
 	chocolate=true
 	#Whether custom events defined in the 'SeasonalEvent.json' config can give players a one-time reward for logging in during the event.
 	#Default: true
-	startingRewards=true
+	startingRewards=false
 	#Whether custom events can replace a portion (or all) of the default loot with custom event loot.
 	#Default: true
 	lootReplacements=true
