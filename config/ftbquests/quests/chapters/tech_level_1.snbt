@@ -1086,8 +1086,8 @@
 				}
 				{
 					count: 4L
-					id: "1AF5824EBC1AFF14"
-					item: "thermal:fluid_duct"
+					id: "71FAC28D5A711196"
+					item: { Count: 4, id: "oritech:fluid_pipe" }
 					type: "item"
 				}
 			]
@@ -2009,9 +2009,9 @@
 			description: [
 				"The tug route stores a route for the tug. Right click the tug and put the route in the slot."
 				""
-				"Before that, we have to set a route. Right click to set nodes on the route to that position. Red and black striped beams appear where you've set these. You can remove nodes by Rclicking at the position of the beam, or you can open an advanced GUI with shift Rclick."
+				"Before that, we have to set a route. Right click to set nodes on the route to that position. Red and black striped beams appear where you've set these. "
 				""
-				"*I remember writing these descriptions for mincemeat 1 at 3 am so if they make no sense I'm sorry"
+				"You can remove nodes by right-clicking at the position of the beam, or you can open an advanced GUI with shift right-click."
 			]
 			id: "18D5766DA3ACAEF3"
 			rewards: [{
@@ -2437,7 +2437,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["16CCD414DF230E54"]
+			dependencies: ["0EE992C73EB9626F"]
 			description: [
 				"You've seen the concept of &ea block that transports energy, items, liquids, and so on&r. There are, like, a half dozen of them in this modpack. So why would you want to use &6conduits&r?"
 				""
@@ -2500,8 +2500,8 @@
 				}
 			]
 			title: "Conduits"
-			x: 8.0d
-			y: -3.5d
+			x: 7.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["3AD7E8EA4A09F91C"]
@@ -4143,7 +4143,7 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["59A653743E25ACF3"]
+			dependencies: ["654CF6BA7B8697F9"]
 			description: [
 				"The &6refinery&r is an interesting machine whose purpose is to &edistill liquids&r (and sometimes items too), separating them into other, more useful liquids."
 				""
@@ -4705,6 +4705,38 @@
 			title: "Nuclear Reactor Operation"
 			x: 17.0d
 			y: -18.0d
+		}
+		{
+			dependencies: ["16CCD414DF230E54"]
+			description: ["These blocks are meant to &ehold large amounts of energy&r."]
+			id: "3068B39DE194FF59"
+			tasks: [{
+				id: "52D239D50C43D348"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "oritech:small_storage_block"
+								tag: {
+									"oritech:energy": 1000000L
+								}
+							}
+							{
+								Count: 1b
+								id: "oritech:large_storage_block"
+							}
+						]
+					}
+				}
+				title: "Energy Storage"
+				type: "item"
+			}]
+			title: "Energy Storage"
+			x: 8.0d
+			y: -3.5d
 		}
 	]
 	title: "Tech Level 1"
