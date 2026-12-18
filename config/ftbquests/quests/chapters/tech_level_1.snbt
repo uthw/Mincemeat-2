@@ -4238,7 +4238,7 @@
 				""
 				"&eBiomass&r is the easiest way of producing &eplastic&r, but is less efficient. You'll want to process &epacked wheat&r in a &6centrifuge&r, and then do the same thing with the resultant &eraw biopolymer&r with water."
 				""
-				"&eOil&r is your other option. It's more complicated, but nets you more &eplastic&r. First, take a trip to your nearest &edesert&r to find an &eoil well&r, and use a &erefinery&r to convert &ecrude oil&r into &enaphtha&r. Next, combine &enaphtha&r and &esand&r in a &6centrifuge&r to make &epolymer resin&r, and then smelt that for &eplastic sheets&r."
+				"&eOil&r is your other option. It's more complicated, but nets you more &eplastic&r. First, take a trip to your nearest &edesert&r (or equivalent biome) to find an &eoil well&r, and use a &erefinery&r to convert &ecrude oil&r into &enaphtha&r. Next, combine &enaphtha&r and &esand&r in a &6centrifuge&r to make &epolymer resin&r, and then smelt that for &eplastic sheets&r."
 			]
 			id: "654CF6BA7B8697F9"
 			tasks: [{
@@ -4508,7 +4508,7 @@
 			description: [
 				"This is Oritech's answer to &eCreate Ore Excavation&r. I'll start by warning you that there are certain ores that can be mined by the &6Bedrock Extractor&r, but not the Drilling Machine, and vice versa. If you would like to see which resources can be harvested using Oritech, type \"&a@oritech node&r\" into JEI."
 				""
-				"Got that? Excellent. But don't start building the multiblock yet! First, find a &edeepslate boulder containing ore&r on the surface, then dig down to the &ebedrock directly below it&r. You'll find a &edeposit&r rich with &ecrude oil&r and &eores in the bedrock&r."
+				"Got that? Excellent. But don't start building the multiblock yet! First, find a &edeepslate boulder containing ore&r on the ocean floor, then dig down to the &ebedrock directly below it&r. You'll find a &edeposit&r rich with &ecrude oil&r and &eores in the bedrock&r."
 				""
 				"The &6bedrock extractor&r won't operate unless placed &edirectly above ore deposits&r. It only extracts ores that are &ebeneath its multiblock&r, so make sure to &ecover as many ores as you can&r."
 				""

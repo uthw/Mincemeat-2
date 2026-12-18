@@ -1,0 +1,8 @@
+{
+    "feature": "oritech:oil_spring",
+    "placement": [
+        { "type": "minecraft:rarity_filter", "chance": 360 },
+        { "type": "minecraft:in_square" },
+        { "type": "minecraft:biome" }
+    ]
+}

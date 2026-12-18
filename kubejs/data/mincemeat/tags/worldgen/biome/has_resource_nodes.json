@@ -1,0 +1,8 @@
+{
+    "values": [
+        "#minecraft:is_deep_ocean"
+    ],
+    "remove": [
+        "alexscaves:abyssal_chasm"
+    ]
+}

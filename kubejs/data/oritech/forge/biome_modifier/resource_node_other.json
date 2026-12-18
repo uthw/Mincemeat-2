@@ -1,0 +1,6 @@
+{
+    "type": "forge:add_features",
+    "biomes": "#mincemeat:has_resource_nodes",
+    "features": "oritech:resource_node_other",
+    "step": "top_layer_modification"
+}

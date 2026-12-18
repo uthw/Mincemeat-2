@@ -1,0 +1,6 @@
+{
+    "type": "forge:add_features",
+    "biomes": "#mincemeat:has_resource_nodes",
+    "features": "oritech:resource_node_rare",
+    "step": "top_layer_modification"
+}
