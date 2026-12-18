@@ -5209,8 +5209,7 @@
 				""
 				"Every time you use an action, it consumes media. In Mincemeat 2, Amethyst Dust is the only item you need to cast spells, just make sure you have a good amount of it. If you run out before finishing your spell, it gets cancelled."
 				""
-				"&d&lRange"
-				"Up to 30 blocks from your position. However, if you have a reference to an entity, it works at any distance."
+				"The range of any spell is to 30 blocks from your position. However, if you have a reference to an entity, it works at any distance."
 			]
 			icon: "hexcasting:staff/oak"
 			id: "173A561DF4516DC0"
