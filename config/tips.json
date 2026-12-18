@@ -1,5 +1,5 @@
 {
-  "defaultCycleTime": 20000,
+  "defaultCycleTime": 16000,
   "ignoredNamespaces": [
     "tipsmod",
     "aether_redux",
