@@ -1,0 +1,17 @@
+
+[general]
+	#Disable Multithreaded JEI completely, restoring vanilla single-threaded JEI behavior.
+	#Restart the game after enabling this so all Mixins are skipped cleanly.
+	disableMod = false
+	#Maximum number of worker threads to use for JEI loading.
+	#0 = automatic (use all available CPU cores). Values >= 1 cap the worker thread count.
+	#Range: 0 ~ 1024
+	maxThreads = 0
+	#If true, JEI loads synchronously and blocks joining the world until JEI finishes (while still using worker threads).
+	#If false (default), JEI loads off the main thread after you join the world.
+	blockWorldLoad = false
+	#List of mod IDs whose JEI plugins and recipe categories will load on a single thread
+	#(and on the main thread when JEI loads asynchronously) for compatibility.
+	#Example: ["ars_nouveau", "create"]
+	singleThreadMods = []
+

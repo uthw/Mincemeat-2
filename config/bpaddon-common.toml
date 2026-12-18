@@ -94,3 +94,17 @@
 	#Range: 0.0 ~ 999.0
 	dodge_roll_cost = 26.0
 
+["FreeTerraForged Integration"]
+	#If true, overrides FreeTerraForged's default spawn selection to instead choose a spawn point in a biome within the specified temperature range.
+	force_temperate_spawn = true
+	#Minimum climate temperature parameter for FreeTerraForged spawn biomes (-1.0 to 1.0).
+	#Default -0.15 is the lower bound of vanilla/FTF's temperate band.
+	#Range: -1.0 ~ 1.0
+	temperate_min_temperature = -0.15
+	#Maximum climate temperature parameter for FreeTerraForged spawn biomes (-1.0 to 1.0).
+	#Default 0.20 is the upper bound of vanilla/FTF's temperate band.
+	#Range: -1.0 ~ 1.0
+	temperate_max_temperature = 0.2
+	#If false, user-selected spawn points (by clicking on the world preview) will not be overriden.
+	override_user_selected_spawn = false
+

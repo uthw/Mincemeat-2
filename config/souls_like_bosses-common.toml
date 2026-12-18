@@ -9,7 +9,7 @@
 		"Melkor Health Multiplier" = 1.0
 		#Multiplies the damage dealt by the Melkor, attacks and effects alike.
 		#Range: 0.0 ~ 1000.0
-		"Melkor Damage Multiplier" = 1.0
+		"Melkor Damage Multiplier" = 1.12
 		#Multiplies the armor of the Melkor. At 1.0 that is 20.
 		#Range: 0.0 ~ 1000.0
 		"Melkor Armor Multiplier" = 1.0
@@ -120,7 +120,7 @@
 		"Soul of Cinder Health Multiplier" = 1.0
 		#Multiplies the damage dealt by the Soul of Cinder, attacks and effects alike.
 		#Range: 0.0 ~ 1000.0
-		"Soul of Cinder Damage Multiplier" = 1.06
+		"Soul of Cinder Damage Multiplier" = 1.3
 		#Multiplies the armor of the Soul of Cinder. At 1.0 that is 20.
 		#Range: 0.0 ~ 1000.0
 		"Soul of Cinder Armor Multiplier" = 0.5
@@ -157,7 +157,7 @@
 		"Abyss Watchers Health Multiplier" = 1.0
 		#Multiplies the damage dealt by the Abyss Watchers, attacks and effects alike.
 		#Range: 0.0 ~ 1000.0
-		"Abyss Watchers Damage Multiplier" = 0.64
+		"Abyss Watchers Damage Multiplier" = 0.9
 		#Multiplies the armor of the Abyss Watchers. At 1.0 that is 20.
 		#Range: 0.0 ~ 1000.0
 		"Abyss Watchers Armor Multiplier" = 0.6

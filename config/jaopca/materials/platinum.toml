@@ -15,3 +15,7 @@
 	#The color of this material.
 	color = 16777215
 
+[mekanism]
+	#The default base to use in Mekanism's Combiner to recreate ores.
+	oreBase = "#forge:cobblestone/normal"
+

@@ -1,0 +1,336 @@
+
+#How synchronized wind pushes existing vanilla and modded particles.
+[particleWind]
+	#Allow Living Wind to push eligible existing particles.
+	affectExistingParticles = true
+	#Horizontal drift added to eligible particles. High wind is intentionally amplified
+	#more strongly than light wind so storms and gusts are visually distinct.
+	#Range: 0.0 ~ 0.25
+	particleWindForce = 0.12
+	#Your extra particle blacklist IDs.
+	#Living Wind maintains built-in blacklist defaults separately; future updates never replace your custom entries.
+	filter = []
+	#Optional built-in blacklist exclusions explicitly unlocked by the user in the particle filter editor.
+	#Empty by default. The ordinary built-in protection stays active unless a user opts out.
+	builtinBlacklistExceptions = []
+	#Optional per-particle wind response multipliers, stored as modid:particle=multiplier.
+	#1.0 keeps normal Living Wind response; values above 1 make a particle lighter/more wind-responsive;
+	#values between 0 and 1 reduce response. Particular leaves default to 2.5x and SkyLands clouds to 0.25x.
+	#Built-in mod defaults still apply to older configs; an explicit entry here overrides them.
+	responseMultipliers = []
+	#Internal one-time upgrade marker for earlier Streams Reflowing 0.3x defaults.
+	streamsReflowingDefaultsMigrated = true
+
+#Tiny world particles emitted by exposed blocks when wind is present.
+[ambientParticles]
+	#Override ambient 1x1 pixel particle emitters per block as modid:block=TYPE.
+	#Types: GRASS, DUST, SAND, SNOW, LEAF, NETHER_DUST, NONE (disable).
+	#Built-in vanilla tag and mod compatibility defaults are used unless overridden.
+	#Choose blocks in the Ambient Pixel Block Emitters editor; missing mods are harmless.
+	blockEmitterOverrides = []
+	#Enable ambient wind particles emitted by nearby blocks.
+	enabled = true
+	#Random nearby block samples per client tick. The system deliberately avoids cubic area scans.
+	#Range: 0 ~ 32
+	samplesPerTick = 8
+	#Horizontal radius used for randomized ambient emitter samples.
+	#Range: 4 ~ 48
+	sampleRadius = 18
+	#Minimum local wind strength before ambient wind pixels can spawn.
+	#Below this threshold no ambient wind particles are emitted.
+	#Range: 0.0 ~ 1.5
+	minimumWindStrength = 0.12
+	#Multiplier for ambient-particle spawn chance without increasing terrain sample count.
+	#1.30 means roughly 30% more ambient particles for the same wind and sampling workload.
+	#Range: 0.0 ~ 4.0
+	densityMultiplier = 1.3
+	#User-facing scale for how strongly Living Wind's tiny ambient debris follows the wind.
+	#The 1.0 scale is calibrated to the old 3.0 setting; the new default is 2.0 for stronger wind response.
+	#Use values below/above 2.0 to reduce/increase the new default response.
+	#Range: 0.0 ~ 4.0
+	windResponseScale = 2.0
+	#Controls the subtle upward lift of tiny ambient debris, especially in stronger wind.
+	#This is deliberately gentle; higher values make motes rise more noticeably.
+	#Range: 0.0 ~ 4.0
+	liftMultiplier = 1.0
+	#Controls smooth cross-wind meandering of ambient debris.
+	#This adds low-frequency turbulence without changing the main wind direction.
+	#Range: 0.0 ~ 4.0
+	swayMultiplier = 1.0
+	#Minimum lifetime of an ambient wind pixel in ticks. 20 ticks = 1 second.
+	#Range: 20 ~ 600
+	minimumLifetimeTicks = 100
+	#Maximum lifetime of an ambient wind pixel in ticks. 20 ticks = 1 second.
+	#Range: 20 ~ 600
+	maximumLifetimeTicks = 180
+
+#Subtle Breath-of-the-Wild-inspired visual wind lines; fully client-side.
+[windStreaks]
+	#Draw soft, slightly curved wind streaks without any entities or trail particles.
+	enabled = true
+	#Wind streak spawn density. 0 disables spawns without disabling other wind effects.
+	#Range: 0.0 ~ 4.0
+	density = 1.0
+	#Minimum local wind strength before wind streaks start appearing.
+	#Range: 0.0 ~ 2.5
+	minimumWindStrength = 0.4
+	#Hard limit on simultaneously active native wind streaks (8 vertices each).
+	#Range: 0 ~ 80
+	maxActive = 24
+
+#Canopy-born, visibly tumbling native Minecraft leaf particles.
+[windLeaves]
+	#Generate native, tumbling leaves/petals/grass blades from exposed foliage and plants, independently of the tiny ambient particles.
+	enabled = true
+	#Amount of windblown foliage and grass blades near trees, flowers and meadows; scales with wind strength and Minecraft particle settings.
+	#Range: 0.0 ~ 4.0
+	density = 1.0
+	#Derive flower/petal particle colors from loaded modded block textures.
+	#Colors are sampled only once per block state, cached, and refreshed on resource-pack reload.
+	#Disable to revert to biome tint, flower-name fallback, and map color only.
+	textureDerivedColors = true
+	#Custom per-block leaf particle types: modid:block=CONIFER or modid:block=BROADLEAF.
+	#Overrides take priority over block tags (including Vanilla Backport tags) and built-in species defaults.
+	#Leave this list empty to use the automatically detected categories.
+	leafTypeOverrides = []
+	#Needle emission chance relative to normal broadleaf particles. 0.85 means 85% as many; 0 disables needles.
+	#Applies only to Living Wind's native canopy particles; particle motion and shared spawn budget remain unchanged.
+	#Range: 0.0 ~ 1.0
+	coniferSpawnMultiplier = 0.85
+	#Radius of the lightweight foliage/plant-source sampling area in blocks.
+	#Range: 8 ~ 48
+	radius = 22
+	#How strongly the dedicated leaf particles follow Living Wind. Independent of generic particle wind force.
+	#Range: 0.0 ~ 3.0
+	windResponse = 1.0
+
+#Optional compatibility with other visual weather/effects mods.
+[compatibility]
+	#Make Pretty Rain's rain and desert dust use Living Wind's synchronized direction and strength.
+	#Rolling shrubs/tumbleweeds use Living Wind direction only and keep Pretty Rain's own speed.
+	#The compatibility code is inert when Pretty Rain is not installed.
+	prettyRainWind = true
+	#Horizontal Pretty Rain rain/dust velocity per unit of Living Wind strength.
+	#Higher values create a steeper wind-driven rain angle during strong wind.
+	#This multiplier does not change rolling shrub/tumbleweed speed.
+	#Range: 0.0 ~ 2.0
+	prettyRainWindMultiplier = 0.55
+	#Use Living Wind's direction and strength in the official Particle Rain 4.x wind system.
+	#Controls rain, snow, dust and other weather particles; Particle Rain retains its own physics.
+	#Requires Particle Rain 4.x and has no effect when it is absent. Independent of Pretty Rain.
+	particleRainWind = true
+	#Replace only Advanced Chimneys' outdoor smoke wind with Living Wind direction and strength.
+	#Keeps the mod's original pipes, vents, pumps, chimney movement, collision and buoyancy.
+	#The compatibility code is inactive when Advanced Chimneys is not installed.
+	advancedChimneysOutdoorSmokeWind = true
+	#Strength of Living Wind sent into the official Particle Rain 4.x wind simulation.
+	#The default (0.55) is calibrated for Particle Rain's cumulative wind physics.
+	#Adjust the tilt and drift without changing Particle Rain's particle density or gravity.
+	#Range: 0.0 ~ 2.0
+	particleRainWindMultiplier = 0.55
+	#Choose which mod generates falling tree-leaf particles when Particular is installed.
+	#LIVING_WIND (default): only Living Wind. PARTICULAR: only Particular. BOTH: both.
+	#Living Wind flowers, petals and grass remain enabled regardless of this choice.
+	#If Particular is absent, Living Wind leaves remain active as a fallback.
+	#Allowed Values: LIVING_WIND, PARTICULAR, BOTH
+	fallingLeavesSource = "LIVING_WIND"
+	#When Particular leaves are selected, scale their spawn density with Living Wind strength.
+	#Weak air sheds fewer leaves, while strong wind and gusts shed substantially more. Requires Affect Existing Particles to be enabled.
+	#This is inert when Particular is not installed.
+	particularFallingLeavesWind = true
+	#Particular falling-leaf spawn multiplier at near-calm wind.
+	#Range: 0.0 ~ 4.0
+	particularLeavesMinDensity = 0.15
+	#Particular falling-leaf spawn multiplier once wind reaches the configured full-density strength.
+	#Range: 0.0 ~ 8.0
+	particularLeavesMaxDensity = 3.0
+	#Altitude-adjusted wind strength at which Particular falling leaves reach maximum spawn density.
+	#Range: 0.1 ~ 3.0
+	particularLeavesFullWindStrength = 1.2
+
+	#Serene Seasons / Ecliptic Seasons seasonal foliage and snow effects. Uses the existing particle budgets and the current world season.
+	[compatibility.seasonalCompatibility]
+		#Make native leaf, petal, grass and ambient particles react to the current season. Respects normal leaf-source selection and emitter limits.
+		seasonalParticlesEnabled = true
+		#Seasonal foliage/snow variation: 0 = unchanged, 1 = normal seasons, 2 = exaggerated seasonal particles. Native particle limits stay in effect.
+		#Range: 0.0 ~ 2.0
+		seasonalParticlesIntensity = 1.0
+		#Boost blowing snow above real snow-covered ground during winter. No snow is generated just from the calendar season.
+		seasonalSnowEnabled = true
+		#Choose falling tree-leaf particles when Ecliptic Seasons is installed.
+		#LIVING_WIND (default): Living Wind only. ECLIPTIC_SEASONS: Ecliptic Seasons only. BOTH: both.
+		#Flowers, flying blooms, grass and other seasonal effects are not changed.
+		#Living Wind's leaves remain enabled if Ecliptic Seasons is not installed.
+		#If Particular Reforged is also installed, its separate leaf-source option still applies.
+		#Allowed Values: LIVING_WIND, ECLIPTIC_SEASONS, BOTH
+		eclipticLeavesSource = "LIVING_WIND"
+
+	#Biome Particle Weather (Impactful Weather) integration.
+	[compatibility.biomeParticleWeather]
+		#Steer Biome Particle Weather's rain, snow, blizzards, sandstorms and tumblebushes with Living Wind.
+		#Respects particle blacklists and exposure; splashes, ripples, fireflies and stationary particles are unaffected.
+		#Client-only optional compatibility. No dependency is required.
+		biomeParticleWeatherWind = true
+		#Horizontal speed of Biome Particle Weather particles in Living Wind. 0 disables wind drift.
+		#Leaves the mod's vertical physics, rendering, spawning and collision untouched.
+		#Range: 0.0 ~ 3.0
+		biomeParticleWeatherMultiplier = 1.0
+
+	#Optional Grassier Grass 1.4.5 shader/compute grass and plant wind. All other Grassier Grass animation and trails remain unchanged.
+	[compatibility.grassierGrass]
+		#Drive Grassier Grass blade lean, plant sway, rolling noise field and flying grass blades using Living Wind direction and strength. OFF restores Grassier Grass's original wind. No hard dependency.
+		enabled = true
+		#Grassier Grass bending and wind-driven detached blade density; 1.0 matches Living Wind strength, 0 disables wind bending (interaction trails remain).
+		#Range: 0.0 ~ 5.0
+		windMultiplier = 1.0
+		#Rolling wind noise travel speed only; does not modify blade bend strength or flutter. 0 freezes the travelling field wave while allowing gust-induced bending.
+		#Range: 0.0 ~ 5.0
+		waveSpeedMultiplier = 1.0
+
+#Client-side wind ambience. Uses the final altitude/shelter-adjusted wind strength.
+[windAudio]
+	#Play Living Wind's wind ambience. Disable to silence all its wind sounds.
+	enabled = true
+	#Overall volume for Living Wind wind, gust and environment sounds. Minecraft Ambient volume still applies.
+	#1.00 is the calibrated normal Living Wind volume.
+	#Range: 0.0 ~ 3.0
+	volume = 1.0
+	#Layer subtle, spatialized mono airflow and wind gusts over the full stereo wind soundscape. Turning toward the wind changes their direction. Stereo ambience remains unchanged.
+	directionalWind = true
+	#Strength of the quiet upwind spatial layer and its directional gust accents. Set to 0 for no directional layer (gusts stay centered only when directional wind is disabled).
+	#Range: 0.0 ~ 3.0
+	directionalWindVolume = 1.0
+	#Allow occasional gust accents synchronized to server gusts.
+	gustAccents = true
+	#Allow nearby leaves, high mountains, snow and desert sound accents.
+	environmentalAccents = true
+	#Choose which mod supplies wind audio when Ambient Sounds is installed. LIVING_WIND - Plays only Living Wind's wind sounds. AMBIENT_SOUNDS - Plays only Ambient Sounds's wind sounds. BOTH - Plays both wind sound systems.
+	#Allowed Values: LIVING_WIND, AMBIENT_SOUNDS, BOTH
+	ambientSoundsMode = "LIVING_WIND"
+	#Choose which mod supplies wind audio when Dynamic Surroundings is installed.
+	#LIVING_WIND (default): only Living Wind wind. DYNAMIC_SURROUNDINGS: only Dynamic Surroundings wind. BOTH: both wind soundtracks.
+	#Only Dynamic Surroundings biome wind loops are affected; its other sounds, waterfalls and reverb remain active.
+	#This selection is independent of the Ambient Sounds wind-audio mode.
+	#Allowed Values: LIVING_WIND, DYNAMIC_SURROUNDINGS, BOTH
+	dynamicSurroundingsWindMode = "LIVING_WIND"
+	#Choose which mod supplies wind audio when AmbiMod is installed.
+	#LIVING_WIND (default): only Living Wind wind. AMBI: only Ambi wind. BOTH: both wind soundtracks.
+	#Only Ambi's wind loop is affected. Its birds, weather, ocean, caves and other ambience stay enabled.
+	#This selection is independent of the Ambient Sounds and Dynamic Surroundings wind modes.
+	#Allowed Values: LIVING_WIND, AMBI, BOTH
+	ambiWindMode = "LIVING_WIND"
+
+#Reduce effective visual wind in enclosed spaces.
+[exposure]
+	#Enable location-aware wind shelter for indoor audio and particles. Uses a bounded cache; never scans rooms.
+	reduceWindIndoors = true
+	#How strongly shelter blocks wind (0 = off, 1 = fully sheltered in sealed rooms).
+	#Range: 0.0 ~ 1.0
+	shelterEffectiveness = 1.0
+	#Additional wind-audio volume retained when fully indoors (0 = silent, 1 = no extra muffling).
+	#Range: 0.0 ~ 1.0
+	indoorAudioAttenuation = 0.1
+	#Reduce shelter block probes per tick; updates around particles may take a little longer.
+	shelterLowCost = false
+	#Reverse Living Wind bird vane visuals to point downwind instead of toward the wind source. Does not change redstone output or third-party vanes.
+	windVanePointsDownwind = false
+	#Choose whether Living Wind windmill heads face into the wind or downwind. Visual only; redstone strength is unchanged.
+	windmillPointsDownwind = false
+	#Client-side shelter overrides: modid:block=BLOCKING or PERMEABLE. Empty uses automatic collision detection. Affects visual wind, audio and client-local shelter sampling.
+	shelterBlockOverrides = []
+
+#Optional Fancy World Animations wind-responsive chains and lanterns.
+[fancyWorldAnimations]
+	#Link FWA swing animations to Living Wind strength, direction, gusts and shelter. FWA is optional.
+	enabled = true
+	#Overall impact of Living Wind on Fancy World Animations swinging objects. 0 = original FWA motion; 6 = visibly stronger wind-driven swings. Individual chain and lantern intensities are additional multipliers.
+	#Range: 0.0 ~ 12.0
+	windImpact = 6.0
+	#Strength of wind-driven chain movement; zero keeps chains mostly still while Living Wind is active.
+	#Range: 0.0 ~ 3.0
+	chainIntensity = 1.0
+	#Strength of wind-driven lantern movement.
+	#Range: 0.0 ~ 3.0
+	lanternIntensity = 1.0
+
+#Chimes 2.1.1 optional wind-driven animation and ambient chime sounds.
+[chimes]
+	#Make Chimes sway with Living Wind and vary ambient chiming frequency. Interaction sounds and tied chimes stay managed by Chimes.
+	enabled = true
+	#Multiplier for Chimes swaying in the local wind. 0 disables wind sway while retaining native interaction animations.
+	#Range: 0.0 ~ 5.0
+	animationWindMultiplier = 1.0
+	#Strength of local wind's effect on random ambient Chimes sounds. 0 preserves their original ambient sound frequency.
+	#Range: 0.0 ~ 3.0
+	soundWindMultiplier = 1.2
+
+#Swinging Hanging Signs integration; only the ambient sway changes, preserving bump and spring reactions.
+[swingingSigns]
+	#Use Living Wind for swinging hanging signs; their original interaction spring remains unchanged.
+	enabled = true
+	#How strongly wind moves hanging signs. Zero stops ambient wind sway; collisions still work.
+	#Range: 0.0 ~ 3.0
+	windMultiplier = 1.0
+
+#Amendments wall lantern and hanging sign pendulum animations (client-side only).
+[amendments]
+	#Let Living Wind influence Amendments wall lanterns and hanging signs, preserving native collision, damping, and attachment rules.
+	enabled = true
+	#Strength of wind-driven Amendments swinging. 0 removes added wind force; original collision swinging remains.
+	#Range: 0.0 ~ 3.0
+	windMultiplier = 1.0
+
+#Optional Swinging Lanterns 2.0.4 integration; its physics, collisions and Create motion remain native.
+[swingingLanterns]
+	#Use Living Wind direction and strength to drive Swinging Lanterns' existing wind input. Requires Swinging Lanterns; no extra forces are applied to its physics solver.
+	enabled = true
+	#Multiplier for Living Wind's sway and downwind lean of Swinging Lanterns. Light winds give gentle swings; stronger winds tilt lanterns downwind. Set to 0 for calm wind, or turn integration off for stock behavior.
+	#Range: 0.0 ~ 3.0
+	windMultiplier = 1.0
+
+#Optional Windblown GPU foliage wind bridge (above-water plants only).
+[windblown]
+	#Use Living Wind direction and intensity for Windblown foliage and vines. Water vegetation keeps Windblown's original current. Shader-pack compatibility follows Windblown.
+	enabled = true
+	#Intensity of Living Wind on Windblown foliage; Windblown's own strength slider is respected as an additional multiplier.
+	#Range: 0.0 ~ 5.0
+	windMultiplier = 1.0
+
+#Optional Interactive Foliage 2.2.0 GPU grass-sway integration.
+[interactiveFoliage]
+	#Use Living Wind direction and strength for Interactive Foliage's grass waving. Enable Weather Wind in Interactive Foliage. Its entity interactions are unchanged.
+	enabled = true
+
+#Optional Supplementaries wind vane animation compatibility.
+[supplementaries]
+	#Steer Supplementaries wind vanes using Living Wind's synchronized wind direction and local shelter. The original Supplementaries redstone behavior is unchanged.
+	windVane = true
+
+#Optional Complementary Reimagined r5.9.3 shader bridge, with or without Euphoria 1.10.5.
+[shaderBridge]
+	#Apply Complementary wind integration in memory without modifying shaderpack files.
+	#Previously modified packs are safely restored from original backups where possible.
+	autoPatchEuphoriaShaders = true
+	#Use Living Wind's direction and strength for enabled foliage/leaf waving and Nether Storm drift.
+	enabled = true
+	#Amplitude multiplier for shader grass and leaf waving, 0 = calm.
+	#Range: 0.0 ~ 3.0
+	wavingMultiplier = 1.0
+	#Drive supported Complementary cloud movement using Living Wind. Experimental; disable to restore native cloud movement.
+	cloudWind = true
+	#Cloud drift speed multiplier applied to the shared cloud phase. Matching values keep players aligned; changing this value may shift the phase. 0 freezes Living Wind-driven translation.
+	#Range: 0.0 ~ 3.0
+	cloudWindMultiplier = 1.0
+
+#Developer/testing readouts.
+[debug]
+	#Legacy debug HUD toggle for existing configuration files. Use hudMode instead.
+	showHud = false
+	#OFF: no overlay; SIMPLE: basic wind and daily profile; ALL: detailed wind simulation; PARTICLES: particle diagnostics; AUDIO: sound diagnostics.
+	#Allowed Values: OFF, SIMPLE, ALL, PARTICLES, AUDIO
+	hudMode = "OFF"
+	#Diagnostic audio isolation for Living Wind only. NORMAL: regular stereo and directional mix; STEREO_ONLY: stereo wind beds, without extra accents; DIRECTIONAL_ONLY: spatial mono wind and gusts only.
+	#Reset to NORMAL after testing. This does not affect other ambience mods.
+	#Allowed Values: NORMAL, STEREO_ONLY, DIRECTIONAL_ONLY
+	windAudioDebugMode = "NORMAL"
+
