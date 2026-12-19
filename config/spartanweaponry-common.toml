@@ -337,7 +337,7 @@
 	base_damage = 1.5
 	#Durability for copper weapons
 	#Range: 1 ~ 100000
-	durability = 400
+	durability = 200
 	#Set to true to disable copper weapons
 	disable = false
 
@@ -347,7 +347,7 @@
 	base_damage = 1.75
 	#Durability for tin weapons
 	#Range: 1 ~ 100000
-	durability = 360
+	durability = 180
 	#Set to true to disable tin weapons
 	disable = false
 
@@ -357,7 +357,7 @@
 	base_damage = 2.0
 	#Durability for bronze weapons
 	#Range: 1 ~ 100000
-	durability = 640
+	durability = 320
 	#Set to true to disable bronze weapons
 	disable = false
 
@@ -367,7 +367,7 @@
 	base_damage = 2.5
 	#Durability for steel weapons
 	#Range: 1 ~ 100000
-	durability = 960
+	durability = 480
 	#Set to true to disable steel weapons
 	disable = false
 
@@ -377,7 +377,7 @@
 	base_damage = 1.5
 	#Durability for silver weapons
 	#Range: 1 ~ 100000
-	durability = 460
+	durability = 240
 	#Set to true to disable silver weapons
 	disable = false
 
@@ -387,7 +387,7 @@
 	base_damage = 2.0
 	#Durability for electrum weapons
 	#Range: 1 ~ 100000
-	durability = 360
+	durability = 180
 	#Set to true to disable electrum weapons
 	disable = false
 
@@ -397,7 +397,7 @@
 	base_damage = 2.0
 	#Durability for lead weapons
 	#Range: 1 ~ 100000
-	durability = 480
+	durability = 240
 	#Set to true to disable lead weapons
 	disable = false
 
@@ -407,7 +407,7 @@
 	base_damage = 2.0
 	#Durability for nickel weapons
 	#Range: 1 ~ 100000
-	durability = 400
+	durability = 200
 	#Set to true to disable nickel weapons
 	disable = false
 
@@ -417,7 +417,7 @@
 	base_damage = 2.25
 	#Durability for invar weapons
 	#Range: 1 ~ 100000
-	durability = 880
+	durability = 440
 	#Set to true to disable invar weapons
 	disable = false
 
@@ -427,7 +427,7 @@
 	base_damage = 2.25
 	#Durability for constantan weapons
 	#Range: 1 ~ 100000
-	durability = 600
+	durability = 300
 	#Set to true to disable constantan weapons
 	disable = false
 
@@ -437,7 +437,7 @@
 	base_damage = 3.5
 	#Durability for platinum weapons
 	#Range: 1 ~ 100000
-	durability = 2048
+	durability = 1024
 	#Set to true to disable platinum weapons
 	disable = false
 
@@ -447,7 +447,7 @@
 	base_damage = 2.125
 	#Durability for aluminum weapons
 	#Range: 1 ~ 100000
-	durability = 800
+	durability = 400
 	#Set to true to disable aluminum weapons
 	disable = false
 
@@ -586,10 +586,10 @@
 	disable_spawning_zombie_with_weapon = true
 	#Chance for Skeletons to spawn with various Longbows on all difficulties apart from Hard and Hardcore
 	#Range: 0.0 ~ 1.0
-	skeleton_with_longbow_spawn_chance_normal = 0
+	skeleton_with_longbow_spawn_chance_normal = 0.0
 	#Chance for Skeletons to spawn with various Longbows on Hard or Hardcore difficulty
 	#Range: 0.0 ~ 1.0
-	skeleton_with_longbow_spawn_chance_hard = 0
+	skeleton_with_longbow_spawn_chance_hard = 0.0
 	#Set to true to disable spawning a Skeleton with any Longbow from this mod
 	disable_spawning_skeleton_with_longbow = true
 	#Set to true to disable the new mob heads from being dropped from mobs using the Decapitate Weapon Trait from this mod.
