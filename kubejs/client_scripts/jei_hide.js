@@ -97,9 +97,30 @@ JEIEvents.hideItems((event) => {
         /biomeswevegone:.*witch_hazel.*/,
         /biomeswevegone:.*mahogany.*/,
         /biomeswevegone:.*pine.*/,
+
+        "fallen_gems_affixes:fabled_reforging_table",
+        "fallen_gems_affixes:sigil_of_ascension",
+        "fallen_gems_affixes:sigil_of_severance",
+        "fallen_gems_affixes:sigil_of_elevation",
+        "fallen_gems_affixes:sigil_of_prismatic_conversion",
+        "fallen_gems_affixes:sigil_of_confluence",
+        "fallen_gems_affixes:fabled_material"
     ];
 
     items.forEach((item) => {
         event.hide(item);
+    });
+});
+
+JEIEvents.hideFluids((event) => {
+    const fluids = [
+        "cofh_core:honey",
+        "cofh_core:honey_flowing",
+        "brewinandchewin:honey",
+        "brewinandchewin:flowing_honey",
+    ];
+
+    fluids.forEach((fluid) => {
+        event.hide(fluid);
     });
 });
