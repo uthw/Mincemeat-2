@@ -1,0 +1,14 @@
+{
+  "registry_name": "irons_spellbooks:pyromancer",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 4
+    },
+    {
+      "spirit": "arcane",
+      "count": 2
+    }
+  ]
+}

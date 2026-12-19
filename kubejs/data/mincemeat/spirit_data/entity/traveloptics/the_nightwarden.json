@@ -1,0 +1,18 @@
+{
+  "registry_name": "traveloptics:the_nightwarden",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 10
+    },
+    {
+      "spirit": "arcane",
+      "count": 8
+    },
+    {
+      "spirit": "wicked",
+      "count": 6
+    }
+  ]
+}

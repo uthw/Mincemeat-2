@@ -1,0 +1,18 @@
+{
+  "registry_name": "alexscaves:gum_worm",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 6
+    },
+    {
+      "spirit": "arcane",
+      "count": 4
+    },
+    {
+      "spirit": "wicked",
+      "count": 3
+    }
+  ]
+}

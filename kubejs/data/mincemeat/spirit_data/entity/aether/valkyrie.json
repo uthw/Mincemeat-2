@@ -1,0 +1,14 @@
+{
+  "registry_name": "aether:valkyrie",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 3
+    },
+    {
+      "spirit": "sacred",
+      "count": 2
+    }
+  ]
+}

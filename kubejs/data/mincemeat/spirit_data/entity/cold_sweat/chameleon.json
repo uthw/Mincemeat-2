@@ -1,0 +1,14 @@
+{
+  "registry_name": "cold_sweat:chameleon",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 1
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}

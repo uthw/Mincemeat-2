@@ -1,0 +1,18 @@
+{
+  "registry_name": "fdbosses:geburah",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 10
+    },
+    {
+      "spirit": "wicked",
+      "count": 6
+    },
+    {
+      "spirit": "eldritch",
+      "count": 6
+    }
+  ]
+}

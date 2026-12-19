@@ -1,0 +1,14 @@
+{
+  "registry_name": "iceandfire:hippogryph",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 3
+    },
+    {
+      "spirit": "sacred",
+      "count": 2
+    }
+  ]
+}

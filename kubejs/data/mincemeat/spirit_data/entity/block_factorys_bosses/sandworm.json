@@ -1,0 +1,18 @@
+{
+  "registry_name": "block_factorys_bosses:sandworm",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 10
+    },
+    {
+      "spirit": "wicked",
+      "count": 5
+    },
+    {
+      "spirit": "infernal",
+      "count": 3
+    }
+  ]
+}

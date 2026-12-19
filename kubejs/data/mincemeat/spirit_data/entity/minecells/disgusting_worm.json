@@ -1,0 +1,14 @@
+{
+  "registry_name": "minecells:disgusting_worm",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 2
+    },
+    {
+      "spirit": "earthen",
+      "count": 1
+    }
+  ]
+}

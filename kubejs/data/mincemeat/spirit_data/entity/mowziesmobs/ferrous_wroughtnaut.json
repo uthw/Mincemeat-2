@@ -1,0 +1,14 @@
+{
+  "registry_name": "mowziesmobs:ferrous_wroughtnaut",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 10
+    },
+    {
+      "spirit": "earthen",
+      "count": 8
+    }
+  ]
+}

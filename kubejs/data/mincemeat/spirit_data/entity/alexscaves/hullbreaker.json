@@ -1,0 +1,18 @@
+{
+  "registry_name": "alexscaves:hullbreaker",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 7
+    },
+    {
+      "spirit": "eldritch",
+      "count": 5
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

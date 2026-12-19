@@ -1,0 +1,14 @@
+{
+  "registry_name": "minecells:inquisitor",
+  "primary_type": "arcane",
+  "spirits": [
+    {
+      "spirit": "arcane",
+      "count": 2
+    },
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

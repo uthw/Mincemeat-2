@@ -1,0 +1,18 @@
+{
+  "registry_name": "blue_skies:arachnarch",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 8
+    },
+    {
+      "spirit": "aerial",
+      "count": 6
+    },
+    {
+      "spirit": "earthen",
+      "count": 4
+    }
+  ]
+}

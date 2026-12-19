@@ -1,0 +1,14 @@
+{
+  "registry_name": "traveloptics:aquamancer",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 4
+    },
+    {
+      "spirit": "arcane",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "registry_name": "occultism:possessed_warden",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 8
+    },
+    {
+      "spirit": "wicked",
+      "count": 5
+    },
+    {
+      "spirit": "arcane",
+      "count": 4
+    },
+    {
+      "spirit": "earthen",
+      "count": 4
+    }
+  ]
+}

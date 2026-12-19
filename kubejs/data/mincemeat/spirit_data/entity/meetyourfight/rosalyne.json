@@ -1,0 +1,18 @@
+{
+  "registry_name": "meetyourfight:rosalyne",
+  "primary_type": "arcane",
+  "spirits": [
+    {
+      "spirit": "arcane",
+      "count": 6
+    },
+    {
+      "spirit": "sacred",
+      "count": 5
+    },
+    {
+      "spirit": "earthen",
+      "count": 4
+    }
+  ]
+}

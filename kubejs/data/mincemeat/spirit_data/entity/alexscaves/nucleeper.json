@@ -1,0 +1,18 @@
+{
+  "registry_name": "alexscaves:nucleeper",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 4
+    },
+    {
+      "spirit": "wicked",
+      "count": 3
+    },
+    {
+      "spirit": "eldritch",
+      "count": 2
+    }
+  ]
+}

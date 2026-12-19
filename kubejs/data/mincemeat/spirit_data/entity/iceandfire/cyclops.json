@@ -1,0 +1,14 @@
+{
+  "registry_name": "iceandfire:cyclops",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 6
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "registry_name": "blue_skies:shrumpty",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 2
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}

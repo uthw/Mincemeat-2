@@ -1,0 +1,22 @@
+{
+  "registry_name": "cataclysm:scylla",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 10
+    },
+    {
+      "spirit": "aqueous",
+      "count": 8
+    },
+    {
+      "spirit": "eldritch",
+      "count": 4
+    },
+    {
+      "spirit": "arcane",
+      "count": 2
+    }
+  ]
+}

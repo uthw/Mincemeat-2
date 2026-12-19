@@ -1,0 +1,14 @@
+{
+  "registry_name": "mekanismadditions:baby_creeper",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 1
+    },
+    {
+      "spirit": "wicked",
+      "count": 1
+    }
+  ]
+}

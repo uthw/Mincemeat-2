@@ -1,0 +1,14 @@
+{
+  "registry_name": "aether:evil_whirlwind",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 2
+    },
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

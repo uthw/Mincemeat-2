@@ -1,0 +1,18 @@
+{
+  "registry_name": "block_factorys_bosses:kraken",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 10
+    },
+    {
+      "spirit": "eldritch",
+      "count": 6
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

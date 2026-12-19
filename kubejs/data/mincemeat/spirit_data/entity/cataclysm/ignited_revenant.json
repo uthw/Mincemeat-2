@@ -1,0 +1,18 @@
+{
+  "registry_name": "cataclysm:ignited_revenant",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 4
+    },
+    {
+      "spirit": "wicked",
+      "count": 3
+    },
+    {
+      "spirit": "earthen",
+      "count": 2
+    }
+  ]
+}

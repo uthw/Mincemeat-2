@@ -1,0 +1,18 @@
+{
+  "registry_name": "souls_like_bosses:abyss_watcher",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 8
+    },
+    {
+      "spirit": "wicked",
+      "count": 6
+    },
+    {
+      "spirit": "infernal",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "registry_name": "aquamirae:maze_mother",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 8
+    },
+    {
+      "spirit": "eldritch",
+      "count": 5
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

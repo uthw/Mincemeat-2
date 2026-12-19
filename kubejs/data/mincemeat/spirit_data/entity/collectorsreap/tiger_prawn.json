@@ -1,0 +1,10 @@
+{
+  "registry_name": "collectorsreap:tiger_prawn",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 1
+    }
+  ]
+}

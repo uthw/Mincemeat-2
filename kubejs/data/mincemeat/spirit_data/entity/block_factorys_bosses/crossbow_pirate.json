@@ -1,0 +1,14 @@
+{
+  "registry_name": "block_factorys_bosses:crossbow_pirate",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 2
+    },
+    {
+      "spirit": "aqueous",
+      "count": 1
+    }
+  ]
+}

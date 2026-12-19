@@ -1,0 +1,18 @@
+{
+  "registry_name": "dungeonnowloading:fairkeeper_ouros",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 6
+    },
+    {
+      "spirit": "arcane",
+      "count": 6
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

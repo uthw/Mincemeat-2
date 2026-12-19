@@ -1,0 +1,18 @@
+{
+  "registry_name": "cataclysm:kobolediator",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 5
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    },
+    {
+      "spirit": "infernal",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "registry_name": "alexscaves:atlatitan",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 4
+    },
+    {
+      "spirit": "sacred",
+      "count": 3
+    }
+  ]
+}

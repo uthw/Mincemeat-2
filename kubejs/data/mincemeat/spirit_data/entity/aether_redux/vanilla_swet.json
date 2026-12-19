@@ -1,0 +1,14 @@
+{
+  "registry_name": "aether_redux:vanilla_swet",
+  "primary_type": "sacred",
+  "spirits": [
+    {
+      "spirit": "sacred",
+      "count": 2
+    },
+    {
+      "spirit": "aerial",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "registry_name": "iceandfire:hydra",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 6
+    },
+    {
+      "spirit": "aqueous",
+      "count": 5
+    },
+    {
+      "spirit": "earthen",
+      "count": 4
+    },
+    {
+      "spirit": "eldritch",
+      "count": 3
+    }
+  ]
+}

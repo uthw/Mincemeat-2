@@ -1,0 +1,18 @@
+{
+  "registry_name": "rottencreatures:dead_beard",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 4
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    },
+    {
+      "spirit": "arcane",
+      "count": 2
+    }
+  ]
+}

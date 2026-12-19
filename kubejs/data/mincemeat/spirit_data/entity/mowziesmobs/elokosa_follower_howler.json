@@ -1,0 +1,14 @@
+{
+  "registry_name": "mowziesmobs:elokosa_follower_howler",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 1
+    },
+    {
+      "spirit": "wicked",
+      "count": 1
+    }
+  ]
+}

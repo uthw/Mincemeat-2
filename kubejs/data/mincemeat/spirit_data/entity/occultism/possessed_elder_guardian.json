@@ -1,0 +1,18 @@
+{
+  "registry_name": "occultism:possessed_elder_guardian",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 3
+    },
+    {
+      "spirit": "aqueous",
+      "count": 5
+    },
+    {
+      "spirit": "arcane",
+      "count": 2
+    }
+  ]
+}

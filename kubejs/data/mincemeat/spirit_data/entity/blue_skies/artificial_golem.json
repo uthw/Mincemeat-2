@@ -1,0 +1,14 @@
+{
+  "registry_name": "blue_skies:artificial_golem",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 2
+    },
+    {
+      "spirit": "arcane",
+      "count": 1
+    }
+  ]
+}

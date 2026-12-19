@@ -1,0 +1,18 @@
+{
+  "registry_name": "minecells:conjunctivius",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 7
+    },
+    {
+      "spirit": "wicked",
+      "count": 6
+    },
+    {
+      "spirit": "aqueous",
+      "count": 4
+    }
+  ]
+}

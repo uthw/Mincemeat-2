@@ -1,0 +1,14 @@
+{
+  "registry_name": "irons_spellbooks:magehunter_vindicator",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 3
+    },
+    {
+      "spirit": "arcane",
+      "count": 1
+    }
+  ]
+}

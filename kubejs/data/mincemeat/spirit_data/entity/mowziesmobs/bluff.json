@@ -1,0 +1,14 @@
+{
+  "registry_name": "mowziesmobs:bluff",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 2
+    },
+    {
+      "spirit": "aerial",
+      "count": 1
+    }
+  ]
+}

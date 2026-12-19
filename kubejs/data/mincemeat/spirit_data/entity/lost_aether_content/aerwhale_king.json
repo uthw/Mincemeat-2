@@ -1,0 +1,18 @@
+{
+  "registry_name": "lost_aether_content:aerwhale_king",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 10
+    },
+    {
+      "spirit": "sacred",
+      "count": 5
+    },
+    {
+      "spirit": "eldritch",
+      "count": 5
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "registry_name": "occultism:djinni",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 2
+    },
+    {
+      "spirit": "arcane",
+      "count": 2
+    }
+  ]
+}

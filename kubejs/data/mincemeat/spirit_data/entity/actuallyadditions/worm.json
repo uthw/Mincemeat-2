@@ -1,0 +1,10 @@
+{
+  "registry_name": "actuallyadditions:worm",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 1
+    }
+  ]
+}

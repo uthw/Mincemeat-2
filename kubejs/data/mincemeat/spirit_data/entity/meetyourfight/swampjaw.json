@@ -1,0 +1,18 @@
+{
+  "registry_name": "meetyourfight:swampjaw",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 6
+    },
+    {
+      "spirit": "wicked",
+      "count": 5
+    },
+    {
+      "spirit": "earthen",
+      "count": 4
+    }
+  ]
+}

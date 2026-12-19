@@ -1,0 +1,18 @@
+{
+  "registry_name": "cataclysm:clawdian",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 5
+    },
+    {
+      "spirit": "earthen",
+      "count": 3
+    },
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

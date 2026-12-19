@@ -1,0 +1,14 @@
+{
+  "registry_name": "netherexp:false_carcass",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 1
+    },
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

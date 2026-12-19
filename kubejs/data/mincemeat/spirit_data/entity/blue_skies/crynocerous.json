@@ -1,0 +1,14 @@
+{
+  "registry_name": "blue_skies:crynocerous",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 2
+    },
+    {
+      "spirit": "earthen",
+      "count": 2
+    }
+  ]
+}

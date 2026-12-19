@@ -1,0 +1,14 @@
+{
+  "registry_name": "block_factorys_bosses:dragon_guard_sword",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 2
+    },
+    {
+      "spirit": "earthen",
+      "count": 1
+    }
+  ]
+}

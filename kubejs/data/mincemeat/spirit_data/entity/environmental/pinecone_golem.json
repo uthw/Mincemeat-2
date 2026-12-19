@@ -1,0 +1,14 @@
+{
+  "registry_name": "environmental:pinecone_golem",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 2
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}

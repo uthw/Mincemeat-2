@@ -1,0 +1,14 @@
+{
+  "registry_name": "caverns_and_chasms:rat",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 1
+    },
+    {
+      "spirit": "wicked",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "registry_name": "minecells:leaping_zombie",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

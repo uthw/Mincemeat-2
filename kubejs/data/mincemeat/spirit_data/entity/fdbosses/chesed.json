@@ -1,0 +1,18 @@
+{
+  "registry_name": "fdbosses:chesed",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 10
+    },
+    {
+      "spirit": "arcane",
+      "count": 6
+    },
+    {
+      "spirit": "eldritch",
+      "count": 6
+    }
+  ]
+}

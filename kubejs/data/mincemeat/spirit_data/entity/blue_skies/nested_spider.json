@@ -1,0 +1,14 @@
+{
+  "registry_name": "blue_skies:nested_spider",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 2
+    },
+    {
+      "spirit": "wicked",
+      "count": 1
+    }
+  ]
+}

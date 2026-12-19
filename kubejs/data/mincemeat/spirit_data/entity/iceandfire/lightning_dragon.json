@@ -1,0 +1,22 @@
+{
+  "registry_name": "iceandfire:lightning_dragon",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 8
+    },
+    {
+      "spirit": "infernal",
+      "count": 5
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    },
+    {
+      "spirit": "arcane",
+      "count": 3
+    }
+  ]
+}

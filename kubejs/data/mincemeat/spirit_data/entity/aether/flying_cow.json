@@ -1,0 +1,14 @@
+{
+  "registry_name": "aether:flying_cow",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 1
+    },
+    {
+      "spirit": "sacred",
+      "count": 2
+    }
+  ]
+}

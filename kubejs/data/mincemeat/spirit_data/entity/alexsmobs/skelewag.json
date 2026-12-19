@@ -1,0 +1,14 @@
+{
+  "registry_name": "alexsmobs:skelewag",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 2
+    },
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

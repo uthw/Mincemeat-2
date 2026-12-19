@@ -1,0 +1,18 @@
+{
+  "registry_name": "meetyourfight:dame_fortuna",
+  "primary_type": "arcane",
+  "spirits": [
+    {
+      "spirit": "arcane",
+      "count": 7
+    },
+    {
+      "spirit": "eldritch",
+      "count": 5
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

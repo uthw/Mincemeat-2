@@ -1,0 +1,10 @@
+{
+  "registry_name": "blue_skies:grittle_flatfish",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 1
+    }
+  ]
+}

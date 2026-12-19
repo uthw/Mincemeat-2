@@ -1,0 +1,14 @@
+{
+  "registry_name": "block_factorys_bosses:pile_of_bones",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 1
+    },
+    {
+      "spirit": "earthen",
+      "count": 1
+    }
+  ]
+}

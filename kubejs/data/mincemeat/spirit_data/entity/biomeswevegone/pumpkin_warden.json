@@ -1,0 +1,14 @@
+{
+  "registry_name": "biomeswevegone:pumpkin_warden",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 2
+    },
+    {
+      "spirit": "sacred",
+      "count": 2
+    }
+  ]
+}

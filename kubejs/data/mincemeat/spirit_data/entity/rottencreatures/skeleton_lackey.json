@@ -1,0 +1,10 @@
+{
+  "registry_name": "rottencreatures:skeleton_lackey",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "registry_name": "blue_skies:summoner",
+  "primary_type": "arcane",
+  "spirits": [
+    {
+      "spirit": "arcane",
+      "count": 8
+    },
+    {
+      "spirit": "wicked",
+      "count": 6
+    },
+    {
+      "spirit": "eldritch",
+      "count": 4
+    }
+  ]
+}

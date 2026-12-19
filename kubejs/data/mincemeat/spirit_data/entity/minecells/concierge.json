@@ -1,0 +1,18 @@
+{
+  "registry_name": "minecells:concierge",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 6
+    },
+    {
+      "spirit": "wicked",
+      "count": 6
+    },
+    {
+      "spirit": "earthen",
+      "count": 4
+    }
+  ]
+}

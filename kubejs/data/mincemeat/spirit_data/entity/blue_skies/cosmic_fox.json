@@ -1,0 +1,14 @@
+{
+  "registry_name": "blue_skies:cosmic_fox",
+  "primary_type": "arcane",
+  "spirits": [
+    {
+      "spirit": "arcane",
+      "count": 2
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}

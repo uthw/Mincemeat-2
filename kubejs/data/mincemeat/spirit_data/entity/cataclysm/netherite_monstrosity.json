@@ -1,0 +1,18 @@
+{
+  "registry_name": "cataclysm:netherite_monstrosity",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 8
+    },
+    {
+      "spirit": "earthen",
+      "count": 8
+    },
+    {
+      "spirit": "wicked",
+      "count": 5
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "registry_name": "opposing_force:fire_slime",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 2
+    },
+    {
+      "spirit": "aqueous",
+      "count": 1
+    }
+  ]
+}

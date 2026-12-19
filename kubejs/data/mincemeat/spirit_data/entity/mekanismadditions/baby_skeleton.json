@@ -1,0 +1,10 @@
+{
+  "registry_name": "mekanismadditions:baby_skeleton",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "registry_name": "souls_like_bosses:nightlord",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 10
+    },
+    {
+      "spirit": "wicked",
+      "count": 8
+    },
+    {
+      "spirit": "arcane",
+      "count": 6
+    }
+  ]
+}

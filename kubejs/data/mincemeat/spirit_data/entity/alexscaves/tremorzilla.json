@@ -1,0 +1,22 @@
+{
+  "registry_name": "alexscaves:tremorzilla",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 8
+    },
+    {
+      "spirit": "earthen",
+      "count": 8
+    },
+    {
+      "spirit": "eldritch",
+      "count": 6
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

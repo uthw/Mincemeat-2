@@ -1,0 +1,14 @@
+{
+  "registry_name": "deep_aether:baby_zephyr",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 1
+    },
+    {
+      "spirit": "aqueous",
+      "count": 1
+    }
+  ]
+}

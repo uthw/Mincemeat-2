@@ -1,0 +1,22 @@
+{
+  "registry_name": "fdbosses:malkuth",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 8
+    },
+    {
+      "spirit": "infernal",
+      "count": 5
+    },
+    {
+      "spirit": "aqueous",
+      "count": 5
+    },
+    {
+      "spirit": "eldritch",
+      "count": 4
+    }
+  ]
+}

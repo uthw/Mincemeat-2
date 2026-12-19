@@ -1,0 +1,14 @@
+{
+  "registry_name": "alexscaves:caramel_cube",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 1
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "registry_name": "block_factorys_bosses:yeti",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 9
+    },
+    {
+      "spirit": "earthen",
+      "count": 7
+    },
+    {
+      "spirit": "wicked",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "registry_name": "alexsmobs:banana_slug",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 1
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}

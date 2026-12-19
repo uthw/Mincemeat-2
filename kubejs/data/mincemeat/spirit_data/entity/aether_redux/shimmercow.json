@@ -1,0 +1,14 @@
+{
+  "registry_name": "aether_redux:shimmercow",
+  "primary_type": "arcane",
+  "spirits": [
+    {
+      "spirit": "arcane",
+      "count": 2
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}

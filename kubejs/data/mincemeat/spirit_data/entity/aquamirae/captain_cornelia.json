@@ -1,0 +1,22 @@
+{
+  "registry_name": "aquamirae:captain_cornelia",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 7
+    },
+    {
+      "spirit": "wicked",
+      "count": 5
+    },
+    {
+      "spirit": "arcane",
+      "count": 4
+    },
+    {
+      "spirit": "eldritch",
+      "count": 2
+    }
+  ]
+}

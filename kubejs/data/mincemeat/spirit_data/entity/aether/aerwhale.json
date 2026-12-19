@@ -1,0 +1,14 @@
+{
+  "registry_name": "aether:aerwhale",
+  "primary_type": "aerial",
+  "spirits": [
+    {
+      "spirit": "aerial",
+      "count": 4
+    },
+    {
+      "spirit": "sacred",
+      "count": 2
+    }
+  ]
+}

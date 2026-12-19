@@ -1,0 +1,10 @@
+{
+  "registry_name": "immersiveengineering:fusilier",
+  "primary_type": "wicked",
+  "spirits": [
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

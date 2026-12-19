@@ -1,0 +1,18 @@
+{
+  "registry_name": "iceandfire:sea_serpent",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 5
+    },
+    {
+      "spirit": "wicked",
+      "count": 3
+    },
+    {
+      "spirit": "eldritch",
+      "count": 2
+    }
+  ]
+}

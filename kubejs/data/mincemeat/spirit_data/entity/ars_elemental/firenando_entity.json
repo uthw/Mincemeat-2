@@ -1,0 +1,14 @@
+{
+  "registry_name": "ars_elemental:firenando_entity",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 2
+    },
+    {
+      "spirit": "arcane",
+      "count": 2
+    }
+  ]
+}

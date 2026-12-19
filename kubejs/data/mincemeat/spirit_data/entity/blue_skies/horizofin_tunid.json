@@ -1,0 +1,10 @@
+{
+  "registry_name": "blue_skies:horizofin_tunid",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 1
+    }
+  ]
+}

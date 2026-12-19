@@ -1,0 +1,14 @@
+{
+  "registry_name": "meetyourfight:rose_spirit",
+  "primary_type": "arcane",
+  "spirits": [
+    {
+      "spirit": "arcane",
+      "count": 1
+    },
+    {
+      "spirit": "earthen",
+      "count": 1
+    }
+  ]
+}

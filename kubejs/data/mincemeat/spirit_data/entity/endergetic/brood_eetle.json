@@ -1,0 +1,14 @@
+{
+  "registry_name": "endergetic:brood_eetle",
+  "primary_type": "eldritch",
+  "spirits": [
+    {
+      "spirit": "eldritch",
+      "count": 2
+    },
+    {
+      "spirit": "aerial",
+      "count": 2
+    }
+  ]
+}

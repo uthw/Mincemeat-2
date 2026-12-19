@@ -1,0 +1,14 @@
+{
+  "registry_name": "blue_skies:charscale_moki",
+  "primary_type": "aqueous",
+  "spirits": [
+    {
+      "spirit": "aqueous",
+      "count": 1
+    },
+    {
+      "spirit": "infernal",
+      "count": 1
+    }
+  ]
+}

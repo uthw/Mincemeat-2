@@ -1,0 +1,10 @@
+{
+  "registry_name": "blue_skies:stonelet",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 2
+    }
+  ]
+}

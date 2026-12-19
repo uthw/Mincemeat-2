@@ -1,0 +1,14 @@
+{
+  "registry_name": "block_factorys_bosses:flaming_skeleton_guard_sword",
+  "primary_type": "infernal",
+  "spirits": [
+    {
+      "spirit": "infernal",
+      "count": 2
+    },
+    {
+      "spirit": "wicked",
+      "count": 2
+    }
+  ]
+}

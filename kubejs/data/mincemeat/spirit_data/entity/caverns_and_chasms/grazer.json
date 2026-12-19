@@ -1,0 +1,14 @@
+{
+  "registry_name": "caverns_and_chasms:grazer",
+  "primary_type": "earthen",
+  "spirits": [
+    {
+      "spirit": "earthen",
+      "count": 2
+    },
+    {
+      "spirit": "sacred",
+      "count": 1
+    }
+  ]
+}
