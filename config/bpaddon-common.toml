@@ -55,25 +55,25 @@
 	#Range: 0.0 ~ 999.0
 	coral_blade_cost = 3.0
 	#Range: 0.0 ~ 999.0
-	cutlass_cost = 2.5
+	cutlass_cost = 3.0
 	#Range: 0.0 ~ 999.0
-	twin_blade_cost = 2.5
+	twin_blade_cost = 3.0
 	#Range: 0.0 ~ 999.0
-	battlestaff_cost = 5.5
+	battlestaff_cost = 5.0
 	#Range: 0.0 ~ 999.0
 	katana_cost = 2.0
 	#Range: 0.0 ~ 999.0
-	rapier_cost = 1.5
+	rapier_cost = 2.0
 	#Range: 0.0 ~ 999.0
-	wand_cost = 1.5
+	wand_cost = 2.0
 	#Range: 0.0 ~ 999.0
 	sickle_cost = 1.0
 	#Range: 0.0 ~ 999.0
 	claw_cost = 1.0
 	#Range: 0.0 ~ 999.0
-	dagger_cost = 0.8
+	dagger_cost = 1.0
 	#Range: 0.0 ~ 999.0
-	soul_knife_cost = 0.8
+	soul_knife_cost = 1.0
 	#Range: 0.0 ~ 999.0
 	fist_cost = 4.0
 
@@ -107,4 +107,21 @@
 	temperate_max_temperature = 0.2
 	#If false, user-selected spawn points (by clicking on the world preview) will not be overriden.
 	override_user_selected_spawn = false
+
+["OnlyFightOrFlight + Waystones Integration"]
+	#If true, players who are in combat (according to OnlyFightOrFlight) cannot interact with Waystones blocks.
+	prevent_waystones_in_combat = true
+
+["Traveloptics + Iron's Restrictions Integration"]
+	#If true, Traveloptics Echo curios will only imbue spells at levels within the player's unlocked rarity in Iron's Restrictions.
+	#Spells whose minimum rarity is higher than the player's unlocked rarity are excluded from the roll.
+	restrict_echo_spell_rarity = true
+	#If true, Traveloptics Echo curios will only imbue spells that the player has already learned.
+	require_known_echo_spells = false
+
+["Spartan Weaponry Integration"]
+	#Multiplier applied to the maximum durability of all Spartan Weaponry weapons (melee weapons, throwing weapons, longbows, and heavy crossbows).
+	#Does not affect Spartan Shields. Set to 1.0 to leave durability unchanged.
+	#Range: 0.01 ~ 100.0
+	durability_multiplier = 2.0
 
