@@ -2228,15 +2228,32 @@
 			description: [
 				"Some gems are exclusively found in the Nether or End."
 				""
-				"&nNether&r"
+				"&nNether:&r"
 				"Incandescent Inferno"
 				"Ravenous Blood Lord"
 				""
-				"&nEnd&r"
+				"&nEnd:&r"
 				"Endersurge"
 				"Mageslayer"
 				""
-				"&lYou can click on the gem to view their stats.&r"
+				"Other gems can only be obtained as plunder from specific foes."
+				""
+				"&aHydra Scale:&r Hydra"
+				"&eHallowed Relic:&r Lothric, Lord of Light"
+				"&4Hemophage Core:&r Melkor, Eraser of Time"
+				"&6Blood Tyrant:&r Ancient Remnant"
+				"&5Ruler of Abyss:&r The Leviathan"
+				"&dVoid Guardian:&r Ender Guardian"
+				"&7Withered Sentinel:&r The Harbinger"
+				"&4Infernal Overlord:&r Ignis"
+				"&4Guardian of Hell:&r Netherite Monstrosity"
+				"&bHowling Storm:&r Scylla"
+				"&3Fallen Warrior:&r Maledictus"
+				"&5Void Hunter:&r The Nightwarden"
+				"&6Ragnarok:&r Malkuth"
+				"&9Paradox:&r Void Worm"
+				""
+				"&lYou can click on a gem to view its stats at each rarity.&r"
 			]
 			id: "0D2B37062D31582A"
 			rewards: [{
@@ -3113,6 +3130,48 @@
 						}
 					}
 					title: "Ash of Yggdrasil"
+					type: "item"
+				}
+				{
+					id: "3B73BF4852EFB06F"
+					item: {
+						Count: 1
+						id: "itemfilters:weak_nbt"
+						tag: {
+							value: {
+								gem: "fallen_gems_affixes:hallowed_relic"
+							}
+						}
+					}
+					title: "Hallowed Relic"
+					type: "item"
+				}
+				{
+					id: "29563DA35D3FD18A"
+					item: {
+						Count: 1
+						id: "itemfilters:weak_nbt"
+						tag: {
+							value: {
+								gem: "fallen_gems_affixes:hemophage_core"
+							}
+						}
+					}
+					title: "Hemophage Core"
+					type: "item"
+				}
+				{
+					id: "1BE681F96B26BA88"
+					item: {
+						Count: 1
+						id: "itemfilters:weak_nbt"
+						tag: {
+							value: {
+								gem: "fallen_gems_affixes:paradox"
+							}
+						}
+					}
+					title: "Paradox Gem"
 					type: "item"
 				}
 			]
@@ -7878,7 +7937,7 @@
 			]
 			title: "Flying Collection"
 			x: 6.5d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			icon: {
