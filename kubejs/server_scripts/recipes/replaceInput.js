@@ -791,11 +791,6 @@ ServerEvents.recipes((event) => {
             "minecraft:bone",
             "supplementaries:doormat",
         ],
-        [
-            { output: "caverns_and_chasms:large_arrow" },
-            "minecraft:feather",
-            "minersdelight:gossypium",
-        ],
         [{ output: "minecraft:bread" }, "minecraft:wheat", "farmersdelight:wheat_dough"],
         [
             { output: "cataclysm:abyss_eye" },
@@ -1212,25 +1207,36 @@ ServerEvents.recipes((event) => {
             "immersiveengineering:component_steel",
         ],
         [{ output: "oritech:assembler_block" }, "minecraft:crafting_table", "quark:crafter"],
+        [{ output: "oritech:machine_core_1" }, "#minecraft:planks", "#forge:ingots/copper"],
+        [{ output: "oritech:machine_core_2" }, "#forge:ingots/copper", "#forge:ingots/nickel"],
         [
-            { output: "traveloptics:eye_of_moonlight" },
-            "alexscaves:cave_map",
-            "alexscaves:fissile_core",
+            { output: "oritech:steam_engine_block" },
+            "oritech:magnetic_coil",
+            "immersive_aircraft:engine",
+        ],
+        [{ output: "oritech:centrifuge_block" }, "#forge:ingots/steel", "#forge:rods/electrum"],
+        [{ output: "oritech:laser_arm_block" }, "#forge:ingots/electrum", "#forge:rods/electrum"],
+        [
+            { output: "oritech:accelerator_controller" },
+            "minecraft:dropper",
+            "supplementaries:cannon",
+        ],
+        [{ output: "oritech:reactor_energy_port" }, "minecraft:iron_ingot", "#forge:ingots/silver"],
+        [{ output: "oritech:energy_pipe" }, "#forge:ingots/electrum", "#forge:ingots/silver"],
+        [
+            { output: "oritech:reactor_fuel_port" },
+            "minecraft:chest",
+            "caverns_and_chasms:packing_container",
         ],
         [
-            { output: "traveloptics:eye_of_moonlight" },
-            "alexscaves:pearl",
-            "opposing_force:electric_charge",
+            { output: "fallen_gems_affixes:gem_case" },
+            "#forge:glass",
+            "forbidden_arcanus:runic_glass",
         ],
         [
-            { output: "traveloptics:eye_of_moonlight" },
-            "minecraft:poisonous_potato",
-            "mowziesmobs:naga_fang",
-        ],
-        [
-            { output: "traveloptics:eye_of_moonlight" },
-            "minecraft:blaze_powder",
-            "collectorsreap:lunar_pearl",
+            { output: "fallen_gems_affixes:gem_case" },
+            "minecraft:basalt",
+            "architects_palette:abyssaline",
         ],
     ];
 

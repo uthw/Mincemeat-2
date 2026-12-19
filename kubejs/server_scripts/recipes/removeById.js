@@ -216,7 +216,16 @@ ServerEvents.recipes((event) => {
         "oritech:crafting/manualresin",
         "oritech:crafting/centrifugealt",
         "oritech:packed_wheat",
-        "immersiveengineering:crafting/alloybrick"
+        "immersiveengineering:crafting/alloybrick",
+        "traveloptics:eye_of_moonlight",
+        "oritech:crafting/core3alt",
+        "oritech:crafting/core2alt",
+        "fallen_gems_affixes:fabled_reforging_table",
+        "fallen_gems_affixes:enchanting/sigil_of_ascension",
+        "fallen_gems_affixes:enchanting/sigil_of_severance",
+        "fallen_gems_affixes:sigil_of_elevation",
+        "fallen_gems_affixes:sigil_of_prismatic_conversion",
+        "fallen_gems_affixes:sigil_of_confluence",
     ];
 
     toRemove.forEach((recipeId) => {

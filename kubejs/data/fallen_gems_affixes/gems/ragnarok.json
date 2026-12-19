@@ -1,0 +1,51 @@
+{
+    "weight": 0,
+    "quality": 0,
+    "unique": true,
+    "min_rarity": "epic",
+    "bonuses": [
+        {
+            "type": "fallen_gems_affixes:con_cat_bonus",
+            "con_cat": [
+                {
+                    "modid": "celestisynth",
+                    "category": "celestial_melee"
+                },
+                {
+                    "modid": "celestisynth",
+                    "category": "celestial_ranged"
+                },
+                {
+                    "modid": "irons_spellbooks",
+                    "category": "staffs"
+                }
+            ],
+            "bonus": {
+                "type": "fallen_gems_affixes:boss_slayer",
+                "gem_class": {
+                    "key": "melee_ranged",
+                    "types": ["sword", "bow", "crossbow", "heavy_weapon", "trident"]
+                },
+                "entity_tag": "fallen_gems_affixes:boss_slayer",
+                "values": {
+                    "epic": 0.15,
+                    "mythic": 0.25,
+                    "ancient": 0.35
+                }
+            }
+        },
+        {
+            "type": "fallen_gems_affixes:boss_resistance",
+            "gem_class": {
+                "key": "armor",
+                "types": ["helmet", "chestplate", "leggings", "boots"]
+            },
+            "entity_tag": "fallen_gems_affixes:boss_slayer",
+            "values": {
+                "epic": 0.06,
+                "mythic": 0.09,
+                "ancient": 0.12
+            }
+        }
+    ]
+}
