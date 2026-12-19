@@ -3511,6 +3511,10 @@
 				""
 				"Waltz of the Slug: Found in dungeon and mineshaft chests"
 				""
+				"King's Lullaby: Found in pots in the Catacombs"
+				""
+				"The Flame Still Burns: Crafting recipe using disc fragments found in the Citadel"
+				""
 				"{@pagebreak}"
 				"Most discs can also drop from hostile mobs with backpacks."
 			]
@@ -4069,6 +4073,16 @@
 				{
 					id: "1A374A7020F7F9AD"
 					item: "opposing_force:waltz_of_the_slug_disc"
+					type: "item"
+				}
+				{
+					id: "29E71B728A5C119D"
+					item: "irons_spellbooks:music_disc_dead_king_lullaby"
+					type: "item"
+				}
+				{
+					id: "22718045D50F197E"
+					item: "irons_spellbooks:music_disc_flame_still_burns"
 					type: "item"
 				}
 			]
@@ -6042,17 +6056,13 @@
 					id: "70FAF9B7FDDAC660"
 					item: {
 						Count: 1
-						ForgeCaps: {
-							"celestisynth:celestisynthitemstackcapabilities": {
-								cs.aquaSkin: 0
-							}
-						}
 						id: "irons_spellbooks:scroll"
 						tag: {
-							ISB_Spells: {
+							"irons_spellbooks:spell_container": {
 								data: [{
 									id: "traveloptics:aerial_collapse"
 									index: 0
+									level: 0
 								}]
 								maxSpells: 1
 								mustEquip: 0b
@@ -6105,6 +6115,52 @@
 								data: [{
 									id: "traveloptics:primordial_steed"
 									index: 0
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "2808EEA61849ED8C"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [{
+									id: "traveloptics:catalytic_blast_acid"
+									index: 0
+									level: 0
+									locked: 1b
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1F68952920FFD284"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [{
+									id: "traveloptics:beast_beneath"
+									index: 0
+									level: 0
+									locked: 1b
 								}]
 								maxSpells: 1
 								mustEquip: 0b
@@ -6507,6 +6563,29 @@
 								data: [{
 									id: "traveloptics:extinction"
 									index: 0
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "240E2A212D5894CA"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [{
+									id: "traveloptics:catalytic_blast_fire"
+									index: 0
+									level: 0
+									locked: 1b
 								}]
 								maxSpells: 1
 								mustEquip: 0b
@@ -8956,6 +9035,29 @@
 								data: [{
 									id: "traveloptics:tsunami"
 									index: 0
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1602CD390E5A502C"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [{
+									id: "traveloptics:catalytic_blast_aqua"
+									index: 0
+									level: 0
+									locked: 1b
 								}]
 								maxSpells: 1
 								mustEquip: 0b
