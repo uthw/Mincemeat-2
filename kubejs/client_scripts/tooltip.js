@@ -34,9 +34,6 @@ ItemEvents.tooltip((event) => {
         "malum:ring_of_manaweaving",
         Text.red("Temporarily disabled as this item can crash your game"),
     );
-    event.add("starcatcher:vanilla_bobber", Text.yellow("This item does not work"));
-    event.add("starcatcher:vanilla_hook", Text.yellow("The Vanilla-Flavored Bobber does not work"));
-    
     event.add("torchmaster:megatorch", Text.green("Radius: 64 blocks"));
     event.add("torchmaster:dreadlamp", Text.green("Radius: 64 blocks"));
 
