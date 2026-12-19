@@ -1,0 +1,34 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "immersiveengineering:shader_bag_common",
+          "weight": 35
+        },
+        {
+          "type": "minecraft:item",
+          "name": "immersiveengineering:shader_bag_uncommon",
+          "weight": 25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "immersiveengineering:shader_bag_rare",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "immersiveengineering:shader_bag_epic",
+          "weight": 13
+        },
+        {
+          "type": "minecraft:item",
+          "name": "immersiveengineering:shader_bag_ie_masterwork",
+          "weight": 7
+        }
+      ]
+    }
+  ]
+}

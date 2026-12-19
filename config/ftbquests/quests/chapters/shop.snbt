@@ -381,7 +381,7 @@
 			}]
 			title: "Enchanted Book (Level 45) (6 Emerald)"
 			x: 5.0d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["520A629F81C286FF"]
@@ -422,7 +422,7 @@
 			}]
 			title: "Enchanted Book (Level 60) (8 Diamond)"
 			x: 5.0d
-			y: 3.0d
+			y: 2.0d
 		}
 		{
 			icon: {
@@ -436,6 +436,7 @@
 				}
 			}
 			id: "55A29F71DD647B7D"
+			invisible: true
 			rewards: [{
 				command: "/loot give @p loot mincemeat:ancient_tome"
 				elevate_perms: true
@@ -462,7 +463,7 @@
 			}]
 			title: "Random Ancient Tome (3 Emerald)"
 			x: 5.0d
-			y: 1.0d
+			y: 4.0d
 		}
 		{
 			icon: "l2artifacts:random_1"
@@ -1109,6 +1110,28 @@
 			title: "Scroll of Memory (7 Iron)"
 			x: -1.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["26C8D9822EF6663C"]
+			description: ["Shaders can be applied to equipment from Immersive Engineering."]
+			icon: "immersiveengineering:shader_bag_epic"
+			id: "6C4597FD5195E0FA"
+			rewards: [{
+				command: "/loot give @p loot mincemeat:shader_grabbag"
+				icon: "immersiveengineering:shader_bag_epic"
+				id: "707B2F9B6BBA2273"
+				title: "Random Shader Grabbag"
+				type: "command"
+			}]
+			tasks: [{
+				count: 3L
+				id: "46DF9C31B7E54102"
+				item: { Count: 3, id: "lightmanscurrency:coin_iron" }
+				type: "item"
+			}]
+			title: "Random Shader Grabbag (3 Iron)"
+			x: 9.0d
+			y: 2.0d
 		}
 	]
 	title: "Shop"
