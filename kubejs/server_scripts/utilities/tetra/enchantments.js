@@ -15,7 +15,7 @@ let tweaks = [
             "ensorcellation:frost_aspect",
             "reliquary:severing",
             "apotheosis:capturing",
-            "apothoesis:scavenger",
+            "apotheosis:scavenger",
             "apotheosis:bane_of_illagers",
             "celestisynth:pulsation",
             "ensorcellation:vorpal",
@@ -26,7 +26,6 @@ let tweaks = [
             "enigmaticlegacy:nemesis",
             "majruszsenchantments:slippery_curse",
             "allurement:ascension_curse",
-            "allurement:mercy_curse",
             "allurement:fleeting_curse",
             // treasure
             "allurement:reforming",
@@ -49,7 +48,7 @@ let tweaks = [
             "ensorcellation:frost_aspect",
             "reliquary:severing",
             "apotheosis:capturing",
-            "apothoesis:scavenger",
+            "apotheosis:scavenger",
             "apotheosis:bane_of_illagers",
             "celestisynth:pulsation",
             "ensorcellation:vorpal",
@@ -60,7 +59,6 @@ let tweaks = [
             "enigmaticlegacy:nemesis",
             "majruszsenchantments:slippery_curse",
             "allurement:ascension_curse",
-            "allurement:mercy_curse",
             "allurement:fleeting_curse",
             // treasure
             "allurement:reforming",
@@ -80,7 +78,6 @@ let tweaks = [
             "majruszsenchantments:fatigue_curse",
             "majruszsenchantments:slippery_curse",
             "allurement:ascension_curse",
-            "allurement:mercy_curse",
             "allurement:fleeting_curse",
             "ensorcellation:excavating",
             "apotheosis:miners_fervor",
@@ -97,7 +94,6 @@ let tweaks = [
             "majruszsenchantments:fatigue_curse",
             "majruszsenchantments:slippery_curse",
             "allurement:ascension_curse",
-            "allurement:mercy_curse",
             "allurement:fleeting_curse",
             "enderio:shimmer",
             "apotheosis:life_mending",
@@ -158,7 +154,7 @@ let tweaks = [
             "apotheosis:bane_of_illagers",
             "celestisynth:pulsation",
             "ensorcellation:vorpal",
-    
+
             // curses
             "majruszsenchantments:breaking_curse",
             "majruszsenchantments:incompatibility_curse",

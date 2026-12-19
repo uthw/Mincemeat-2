@@ -62,6 +62,9 @@ WorldgenEvents.remove((event) => {
 
             "malum:brilliant_stone",
             "malum:brilliant_deepslate",
+
+            "caverns_and_chasms:spinel_ore",
+            "caverns_and_chasms:deepslate_spinel_ore",
         ];
     });
 });

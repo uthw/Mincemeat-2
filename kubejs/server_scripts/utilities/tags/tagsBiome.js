@@ -112,7 +112,6 @@ ServerEvents.highPriorityData((event) => {
             values: [
                 "#biomeswevegone:snowy",
                 "#c:snowy",
-                "#c:is_snowy",
                 "#forge:snowy",
                 "#forge:is_snowy",
                 "biomeswevegone:shattered_glacier",

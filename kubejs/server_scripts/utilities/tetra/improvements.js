@@ -41,5 +41,7 @@ ServerEvents.highPriorityData((event) => {
         ],
     ];
 
-    event.addJson(`tetra:improvements/${tweaks[0].path}`, tweak);
+    tweaks.forEach((tweak) => {
+        event.addJson(`tetra:improvements/${tweak[0].path}`, tweak[0]);
+    });
 });
