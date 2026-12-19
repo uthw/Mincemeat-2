@@ -47,13 +47,13 @@ sayYesDoIt = true
 	#Allow certain mobs/entities to not trigger in-combat regardless if player attacks or is attacked by them. (If mobBlacklist has any valid entries, this list is ignored)
 	#Written the same as blockWhitelist.
 	#
-	mobWhitelist = []
+	mobWhitelist = ["dummmmmmy:target_dummy"]
 	#
 	#Make only certain mobs/entities trigger in-combat effects. This will cause all other mobs/entities
 	#to never trigger combat effects regardless if you attack them or been attacked by them.
 	#Written the same as blockBlacklist.
 	#
-	mobBlacklist = ["dummmmmmy:target_dummy"]
+	mobBlacklist = []
 
 [Performance]
 	#
