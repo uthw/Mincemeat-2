@@ -104,7 +104,26 @@ JEIEvents.hideItems((event) => {
         "fallen_gems_affixes:sigil_of_elevation",
         "fallen_gems_affixes:sigil_of_prismatic_conversion",
         "fallen_gems_affixes:sigil_of_confluence",
-        "fallen_gems_affixes:fabled_material"
+        "fallen_gems_affixes:fabled_material",
+
+        // Duplicate BWG worldgen blocks
+        "biomeswevegone:aloe_vera",
+        "biomeswevegone:barrel_cactus",
+        "biomeswevegone:flowering_barrel_cactus",
+        "biomeswevegone:carved_barrel_cactus",
+        "biomeswevegone:beach_grass",
+        "biomeswevegone:tall_beach_grass",
+        "biomeswevegone:water_silk",
+        "biomeswevegone:yucca_fruit",
+        "biomeswevegone:snowdrops",
+        "biomeswevegone:foxglove",
+        "biomeswevegone:delphinium",
+        "biomeswevegone:crocus",
+        "biomeswevegone:rose",
+        "biomeswevegone:winter_rose",
+        "biomeswevegone:cyan_rose",
+        "biomeswevegone:blue_rose_bush",
+        "biomeswevegone:cattail_sprout"
     ];
 
     items.forEach((item) => {
@@ -113,7 +132,7 @@ JEIEvents.hideItems((event) => {
 });
 
 JEIEvents.hideFluids((event) => {
-    const fluids = [
+    let fluids = [
         "cofh_core:honey",
         "cofh_core:honey_flowing",
         "brewinandchewin:honey",
