@@ -54,6 +54,10 @@ const bossQuestIds = [
     "0CB83266473448BA",
     "6CF6F267F94630C3",
     "29AD2885D3FC8F09",
+    "4F8B32DBFB063B36",
+    "57FCCB6672066F53",
+    "6763BA52A94FD4E4",
+    "12F545B6004CE6CE",
 ];
 
 const endBosses = [

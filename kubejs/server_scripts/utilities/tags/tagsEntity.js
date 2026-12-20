@@ -94,10 +94,13 @@ const bossesAndMinions = [
     "block_factorys_bosses:underworld_knight",
     "block_factorys_bosses:yeti",
 
-    "netherman:azazel",
-
     "souls_like_bosses:nightlord",
     "souls_like_bosses:melkor",
+    "souls_like_bosses:abyss_watcher",
+    "souls_like_bosses:soul_of_cinder",
+    "souls_like_bosses:lothric",
+
+    "traveloptics:zaevorath",
 ];
 
 ServerEvents.tags("entity_type", (event) => {
