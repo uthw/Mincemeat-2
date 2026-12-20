@@ -121,3 +121,12 @@ config/fancymenu/customizablemenus.txt
 *.gz
 *cache*
 bivrik/
+config/collections_of_optimizations/warm-classes.txt
+config/euphoria_patcher/.data.json
+config/euphoria_patcher/settings.toml
+config/embeddium-fingerprint.json
+kubejs/startup_scripts/worldgen/removals.js
+.slothfullllll
+whatslaggin
+*.bak
+*_backup*
