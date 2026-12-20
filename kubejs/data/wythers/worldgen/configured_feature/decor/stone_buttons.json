@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "weight": 1,
+          "data": {
+            "Name": "dungeonnowloading:cobblestone_pebbles",
+            "Properties": {
+              "pile": "1"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "dungeonnowloading:cobblestone_pebbles",
+            "Properties": {
+              "pile": "2"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "dungeonnowloading:cobblestone_pebbles",
+            "Properties": {
+              "pile": "3"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "dungeonnowloading:cobblestone_pebbles",
+            "Properties": {
+              "pile": "4"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

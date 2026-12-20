@@ -1,0 +1,57 @@
+{
+  "feature": {
+    "type": "minecraft:ore",
+    "config": {
+      "size": 64,
+      "discard_chance_on_air_exposure": 0,
+      "targets": [
+        {
+          "target": {
+            "predicate_type": "minecraft:block_match",
+            "block": "caverns_and_chasms:rhyolite"
+          },
+          "state": {
+            "Name": "create:scoria"
+          }
+        },
+        {
+          "target": {
+            "predicate_type": "minecraft:block_match",
+            "block": "forbidden_arcanus:darkstone"
+          },
+          "state": {
+            "Name": "create:scoria"
+          }
+        },
+        {
+          "target": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "forbidden_arcanus:darkstone_slab",
+              "Properties": {
+                "type": "double",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "state": {
+            "Name": "create:scoria"
+          }
+        }
+      ]
+    }
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 100
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
+    }
+  ]
+}
