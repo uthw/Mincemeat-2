@@ -232,7 +232,7 @@
 				value: 1L
 			}]
 			title: "Corrupted Champion"
-			x: 6.0d
+			x: 7.5d
 			y: -4.5d
 		}
 		{
@@ -630,7 +630,7 @@
 				value: 1L
 			}]
 			title: "Umvuthi, The Sunbird"
-			x: -12.0d
+			x: -13.5d
 			y: -1.0d
 		}
 		{
@@ -712,7 +712,7 @@
 				value: 1L
 			}]
 			title: "Leviathan"
-			x: 16.5d
+			x: 21.0d
 			y: -4.0d
 		}
 		{
@@ -741,7 +741,7 @@
 				value: 1L
 			}]
 			title: "Ancient Remnant"
-			x: 15.0d
+			x: 18.0d
 			y: -4.0d
 		}
 		{
@@ -770,7 +770,7 @@
 				value: 1L
 			}]
 			title: "The Harbinger"
-			x: 12.0d
+			x: 15.0d
 			y: -4.0d
 		}
 		{
@@ -794,8 +794,8 @@
 				type: "structure"
 			}]
 			title: "Find the Stronghold"
-			x: 17.5d
-			y: 1.0d
+			x: 19.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["67EDF8A2B69A158D"]
@@ -2065,7 +2065,7 @@
 				item: "minecraft:ender_eye"
 				type: "item"
 			}]
-			x: 13.5d
+			x: 16.5d
 			y: 2.0d
 		}
 		{
@@ -2088,7 +2088,7 @@
 				item: "cataclysm:mech_eye"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 15.0d
 			y: 0.5d
 		}
 		{
@@ -2106,7 +2106,7 @@
 				item: "cataclysm:abyss_eye"
 				type: "item"
 			}]
-			x: 16.5d
+			x: 21.0d
 			y: 0.5d
 		}
 		{
@@ -2123,7 +2123,7 @@
 				item: "cataclysm:desert_eye"
 				type: "item"
 			}]
-			x: 15.0d
+			x: 18.0d
 			y: 0.5d
 		}
 		{
@@ -2140,7 +2140,7 @@
 				item: "cataclysm:cursed_eye"
 				type: "item"
 			}]
-			x: 16.5d
+			x: 19.5d
 			y: 0.5d
 		}
 		{
@@ -2244,7 +2244,7 @@
 				type: "item"
 			}]
 			title: "Dusk Key"
-			x: 7.5d
+			x: 9.0d
 			y: 0.5d
 		}
 		{
@@ -2273,7 +2273,7 @@
 				value: 1L
 			}]
 			title: "Berserker"
-			x: -13.5d
+			x: -12.0d
 			y: -1.0d
 		}
 		{
@@ -2335,7 +2335,7 @@
 				title: "Umvuthana Grove"
 				type: "structure"
 			}]
-			x: -12.0d
+			x: -13.5d
 			y: 0.5d
 		}
 		{
@@ -2391,7 +2391,7 @@
 				title: "Pink Salt Shrine"
 				type: "structure"
 			}]
-			x: -13.5d
+			x: -12.0d
 			y: 0.5d
 		}
 		{
@@ -2762,7 +2762,7 @@
 				}
 				type: "item"
 			}]
-			x: -13.5d
+			x: -12.0d
 			y: -2.5d
 		}
 		{
@@ -2865,7 +2865,7 @@
 				title: "Dead Tree"
 				type: "structure"
 			}]
-			x: 6.0d
+			x: 7.5d
 			y: 1.0d
 		}
 		{
@@ -2904,7 +2904,7 @@
 				}
 			]
 			title: "Bone Staff"
-			x: 6.5d
+			x: 8.0d
 			y: -1.5d
 		}
 		{
@@ -2935,7 +2935,7 @@
 				title: "Ruins"
 				type: "structure"
 			}]
-			x: 6.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -2980,7 +2980,7 @@
 				}
 			]
 			title: "Necessary Sacrifices"
-			x: 5.5d
+			x: 7.0d
 			y: -1.5d
 		}
 		{
@@ -3012,7 +3012,7 @@
 				title: "Lich Prison"
 				type: "structure"
 			}]
-			x: 6.0d
+			x: 7.5d
 			y: -3.0d
 		}
 		{
@@ -3067,7 +3067,7 @@
 				title: "Bone Staff"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 7.5d
 			y: -5.5d
 		}
 		{
@@ -3088,7 +3088,7 @@
 				value: 1L
 			}]
 			title: "Rosalyne"
-			x: 7.5d
+			x: 9.0d
 			y: -1.0d
 		}
 		{
@@ -3112,7 +3112,7 @@
 				}
 				type: "item"
 			}]
-			x: 7.0d
+			x: 8.5d
 			y: -3.5d
 		}
 		{
@@ -3130,7 +3130,7 @@
 				item: "meetyourfight:wilted_ideals"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 9.5d
 			y: -3.5d
 		}
 		{
@@ -3147,7 +3147,7 @@
 				item: "meetyourfight:blossoming_mind"
 				type: "item"
 			}]
-			x: 7.5d
+			x: 9.0d
 			y: -2.5d
 		}
 		{
@@ -3165,7 +3165,7 @@
 				item: "meetyourfight:tomb_planter"
 				type: "item"
 			}]
-			x: 7.5d
+			x: 9.0d
 			y: -4.5d
 		}
 		{
@@ -3193,7 +3193,7 @@
 				value: 1L
 			}]
 			title: "Maledictus"
-			x: 16.5d
+			x: 19.5d
 			y: -4.0d
 		}
 		{
@@ -3218,7 +3218,7 @@
 				title: "Sunken City"
 				type: "structure"
 			}]
-			x: 16.5d
+			x: 21.0d
 			y: -1.0d
 		}
 		{
@@ -3261,7 +3261,7 @@
 				}
 			]
 			title: "Blessed Amethyst Crab Meat"
-			x: 16.5d
+			x: 21.0d
 			y: -2.0d
 		}
 		{
@@ -3293,7 +3293,7 @@
 				item: "cataclysm:abyssal_sacrifice"
 				type: "item"
 			}]
-			x: 16.5d
+			x: 21.0d
 			y: -3.0d
 		}
 		{
@@ -3324,7 +3324,7 @@
 				title: "Cursed Pyramid"
 				type: "structure"
 			}]
-			x: 15.0d
+			x: 18.0d
 			y: -1.0d
 		}
 		{
@@ -3347,7 +3347,7 @@
 				item: "cataclysm:sticky_gloves"
 				type: "item"
 			}]
-			x: 15.0d
+			x: 18.0d
 			y: -2.0d
 		}
 		{
@@ -3386,7 +3386,7 @@
 				}
 			]
 			title: "Necklace of the Desert"
-			x: 15.0d
+			x: 18.0d
 			y: -3.0d
 		}
 		{
@@ -3408,7 +3408,7 @@
 				item: "minecraft:nether_star"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 15.0d
 			y: -2.5d
 		}
 		{
@@ -3432,7 +3432,7 @@
 				title: "Ancient Factory"
 				type: "structure"
 			}]
-			x: 12.0d
+			x: 15.0d
 			y: -1.0d
 		}
 		{
@@ -3461,7 +3461,7 @@
 				title: "Frosted Prison"
 				type: "structure"
 			}]
-			x: 16.5d
+			x: 19.5d
 			y: -1.0d
 		}
 		{
@@ -3489,7 +3489,7 @@
 				to_observe: "cataclysm:cursed_tombstone"
 				type: "observation"
 			}]
-			x: 16.5d
+			x: 19.5d
 			y: -2.5d
 		}
 		{
@@ -3512,7 +3512,7 @@
 				item: "cataclysm:mechanical_fusion_anvil"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 15.0d
 			y: -5.5d
 		}
 		{
@@ -3535,7 +3535,7 @@
 				item: "cataclysm:wrath_of_the_desert"
 				type: "item"
 			}]
-			x: 12.5d
+			x: 15.5d
 			y: -7.0d
 		}
 		{
@@ -3575,7 +3575,7 @@
 				}
 				type: "item"
 			}]
-			x: 11.5d
+			x: 14.5d
 			y: -7.0d
 		}
 		{
@@ -3615,7 +3615,7 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
+			x: 13.5d
 			y: -6.5d
 		}
 		{
@@ -3655,7 +3655,7 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
+			x: 16.5d
 			y: -6.5d
 		}
 		{
@@ -3678,7 +3678,7 @@
 				item: "cataclysm:the_immolator"
 				type: "item"
 			}]
-			x: 10.0d
+			x: 13.0d
 			y: -7.5d
 		}
 		{
@@ -3701,7 +3701,7 @@
 				item: "cataclysm:gauntlet_of_bulwark"
 				type: "item"
 			}]
-			x: 11.0d
+			x: 14.0d
 			y: -8.0d
 		}
 		{
@@ -3730,7 +3730,7 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
+			x: 15.0d
 			y: -8.0d
 		}
 		{
@@ -3753,7 +3753,7 @@
 				item: "cataclysm:void_assault_shoulder_weapon"
 				type: "item"
 			}]
-			x: 13.0d
+			x: 16.0d
 			y: -8.0d
 		}
 		{
@@ -3777,7 +3777,7 @@
 				item: "cataclysm:gauntlet_of_maelstrom"
 				type: "item"
 			}]
-			x: 14.0d
+			x: 17.0d
 			y: -7.5d
 		}
 		{
@@ -4343,7 +4343,7 @@
 				}
 			]
 			title: "Sky Arena"
-			x: 18.0d
+			x: 21.0d
 			y: 2.0d
 		}
 		{
@@ -4507,7 +4507,7 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
+			x: 16.5d
 			y: 0.5d
 		}
 		{
@@ -4543,7 +4543,7 @@
 				title: "Acropolis"
 				type: "structure"
 			}]
-			x: 13.5d
+			x: 16.5d
 			y: -1.0d
 		}
 		{
@@ -4576,7 +4576,7 @@
 				type: "observation"
 			}]
 			title: "Acropolis Sanctum"
-			x: 13.5d
+			x: 16.5d
 			y: -3.0d
 		}
 		{
@@ -4604,7 +4604,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 13.5d
+			x: 16.5d
 			y: -4.0d
 		}
 		{
@@ -4631,7 +4631,7 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
+			x: 16.5d
 			y: -2.0d
 		}
 		{
@@ -4662,7 +4662,7 @@
 				title: "Temple of Duality"
 				type: "structure"
 			}]
-			x: 10.5d
+			x: 13.5d
 			y: 0.5d
 		}
 		{
@@ -4685,7 +4685,7 @@
 				type: "observation"
 			}]
 			title: "Main Room"
-			x: 10.5d
+			x: 13.5d
 			y: -1.0d
 		}
 		{
@@ -4744,7 +4744,7 @@
 				}
 			]
 			title: "Duality Puzzle Cheat Sheet"
-			x: 10.5d
+			x: 13.5d
 			y: 1.5d
 		}
 		{
@@ -4774,7 +4774,7 @@
 				item: "dungeonnowloading:redstone_idol"
 				type: "item"
 			}]
-			x: 10.5d
+			x: 13.5d
 			y: -2.5d
 		}
 		{
@@ -4819,7 +4819,7 @@
 				type: "item"
 			}]
 			title: "Scorcher/Soul Scorcher"
-			x: 10.0d
+			x: 13.0d
 			y: -5.5d
 		}
 		{
@@ -4843,7 +4843,7 @@
 				}
 				type: "item"
 			}]
-			x: 11.0d
+			x: 14.0d
 			y: -5.5d
 		}
 		{
@@ -4871,7 +4871,7 @@
 				}
 			]
 			title: "Fairkeeper Ouros and Boros"
-			x: 10.5d
+			x: 13.5d
 			y: -4.0d
 		}
 		{
@@ -5165,7 +5165,7 @@
 				item: "fdbosses:eye_of_chesed"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 15.0d
 			y: 3.5d
 		}
 		{
@@ -5192,7 +5192,7 @@
 				title: "Chesed"
 				type: "advancement"
 			}]
-			x: 12.0d
+			x: 15.0d
 			y: 5.0d
 		}
 		{
@@ -5209,7 +5209,7 @@
 				item: "fdbosses:eye_of_malkuth"
 				type: "item"
 			}]
-			x: 15.0d
+			x: 18.0d
 			y: 3.5d
 		}
 		{
@@ -5236,7 +5236,7 @@
 				title: "Malkuth"
 				type: "advancement"
 			}]
-			x: 15.0d
+			x: 18.0d
 			y: 5.0d
 		}
 		{
@@ -5496,7 +5496,7 @@
 				title: "Tree of Light"
 				type: "structure"
 			}]
-			x: 9.0d
+			x: 10.5d
 			y: 0.5d
 		}
 		{
@@ -5516,7 +5516,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 9.0d
+			x: 10.5d
 			y: -1.0d
 		}
 		{
@@ -5546,7 +5546,375 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3C64DA5B6BB4C78A"]
+			description: [
+				"To obtain a Lunar Pearl, look to the ocean floor and find a Tide Clam."
+				""
+				"The Ancient Laboratory you're looking for can only be found in Toxic Caves."
+			]
+			hide_until_deps_complete: true
+			id: "0CFA94CAE7ED148F"
+			tasks: [{
+				id: "448D02F007D7E9F6"
+				item: "traveloptics:eye_of_moonlight"
+				type: "item"
+			}]
+			x: 22.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0CFA94CAE7ED148F"
+				"79FD01CE061B0FF7"
+			]
+			dependency_requirement: "one_completed"
+			hide_until_deps_complete: true
+			id: "14BBA47AE99F6B5E"
+			tasks: [{
+				icon: "alexscaves:acidic_radrock"
+				id: "6092C47E008C4FAE"
+				structure: "traveloptics:ancient_laboratory"
+				title: "Ancient Laboratory"
+				type: "structure"
+			}]
+			x: 22.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["14BBA47AE99F6B5E"]
+			id: "12F545B6004CE6CE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FED52154E81819C"
+				table_id: 4519848194868148161L
+				type: "choice"
+			}]
+			tasks: [{
+				entity: "traveloptics:zaevorath"
+				icon: "traveloptics:catalytic_weapon_parts"
+				id: "7F8042B7D41709E8"
+				title: "Zaevorath"
+				type: "kill"
+				value: 1L
+			}]
+			x: 22.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["67EDF8A2B69A158D"]
+			id: "33C391584379C1A3"
+			tasks: [{
+				icon: "minecraft:mangrove_roots"
+				id: "65661AFF1D46B069"
+				structure: "souls_like_bosses:catacombs_of_carthus"
+				title: "Catacombs of Carthus"
+				type: "structure"
+			}]
+			x: -19.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["33C391584379C1A3"]
+			id: "4F8B32DBFB063B36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "764FAAD15F97D6F1"
+				table_id: 4519848194868148161L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "souls_like_bosses:defeat_aw"
+				criterion: ""
+				id: "686DCBA1C10BC7DD"
+				title: "Abyss Watchers"
+				type: "advancement"
+			}]
+			x: -19.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F8B32DBFB063B36"]
+			id: "062155B230F27068"
+			tasks: [{
+				id: "6054E9B755D42211"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"fallen_gems_affixes:augment_capability": {
+							Augments: [{
+								Test: "test"
+							}]
+						}
+					}
+					id: "souls_like_bosses:farron_greatsword"
+					tag: {
+						Damage: 0
+						HideFlags: 36
+						display: {
+							Lore: [
+								"{\"text\":\"Farron’s Undead Legion vowed to partake of wolf blood.\",\"italic\":false,\"color\":\"dark_gray\"}"
+								"{\"text\":\"They acted in the dark, seeking out any sign of the Abyss,\",\"italic\":false,\"color\":\"dark_gray\"}"
+								"{\"text\":\"fighting a constant war with its abominations.\",\"italic\":false,\"color\":\"dark_gray\"}"
+								"{\"text\":\"Their crusade led them into the Deep Dark, searching for an abyssal creature born of sculk.\",\"italic\":false,\"color\":\"dark_gray\"}"
+								"{\"text\":\"Before finding it, they too became corrupted by its utter blackness.\",\"italic\":false,\"color\":\"dark_gray\"}"
+								"{\"text\":\"Bound by their oath and cursed by undeath, they now remain trapped\",\"italic\":false,\"color\":\"dark_gray\"}"
+								"{\"text\":\"in battle against their brethren for eternity.\",\"italic\":false,\"color\":\"dark_gray\"}"
+								"{\"text\":\"\"}"
+								"{\"text\":\"Deals increased damage against the Warden.\",\"italic\":false,\"color\":\"dark_aqua\"}"
+							]
+							Name: "{\"text\":\"Farron Greatsword\",\"italic\":false,\"color\":\"gray\"}"
+						}
+						fire_resistant: { }
+					}
+				}
+				type: "item"
+			}]
+			x: -19.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["67EDF8A2B69A158D"]
+			id: "1926EA84DB59442E"
+			tasks: [{
+				icon: "minecraft:polished_basalt"
+				id: "2FB3EDE7A01F9D3E"
+				structure: "souls_like_bosses:kiln_of_the_first_flame"
+				title: "Kiln of the First Flame"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1926EA84DB59442E"]
+			id: "57FCCB6672066F53"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4386C3DF9097663D"
+				table_id: 4519848194868148161L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "souls_like_bosses:defeat_soc"
+				criterion: ""
+				id: "3149DE223AD8398E"
+				title: "Soul of Cinder"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6763BA52A94FD4E4"]
+			id: "3E8C780817111FE1"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "souls_like_bosses:teleport_miracle"
+					tag: {
+						HideFlags: 32
+						Unbreakable: 1b
+						display: {
+							Lore: [
+								"{\"text\":\"A miracle once gifted to Lothric,\",\"italic\":false,\"color\":\"gold\"}"
+								"{\"text\":\"allowing swift passage across great distances.\",\"italic\":false,\"color\":\"gold\"}"
+								"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+								"{\"text\":\"Bound to the power of sunlight, it cannot be casted\",\"italic\":false,\"color\":\"gold\"}"
+								"{\"text\":\"in realms scorched by endless flame.\",\"italic\":false,\"color\":\"gold\"}"
+								"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+								"{\"text\":\"  Right-click to teleport.\",\"italic\":false,\"color\":\"dark_aqua\"}"
+							]
+							Name: "{\"text\":\"Teleport Miracle\",\"italic\":false,\"color\":\"yellow\"}"
+						}
+						fire_resistant: 1b
+						teleport_scroll: 1b
+					}
+				}
+				id: "20AA9F3EE29CC455"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "souls_like_bosses:teleport_miracle"
+								tag: {
+									HideFlags: 32
+									Unbreakable: 1b
+									display: {
+										Lore: [
+											"{\"text\":\"A miracle once gifted to Lothric,\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"allowing swift passage across great distances.\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"Bound to the power of sunlight, it cannot be casted\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"in realms scorched by endless flame.\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"  Right-click to teleport.\",\"italic\":false,\"color\":\"dark_aqua\"}"
+										]
+										Name: "{\"text\":\"Teleport Miracle\",\"italic\":false,\"color\":\"yellow\"}"
+									}
+									fire_resistant: 1b
+									teleport_scroll: 1b
+								}
+							}
+							{
+								Count: 1b
+								id: "souls_like_bosses:spinning_strike_miracle"
+								tag: {
+									HideFlags: 32
+									display: {
+										Lore: [
+											"{\"text\":\"Unleashes a spinning attack of Lothrics Greataxe that\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"damages all nearby foes over time.\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"Lothric, crippled by age and the cost of\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"rekindling the flame, still commands the\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"sunlight with unbroken mastery.\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"  Right-click to activate.\",\"italic\":false,\"color\":\"dark_aqua\"}"
+										]
+										Name: "{\"text\":\"Spinning Strike Miracle\",\"italic\":false,\"color\":\"yellow\"}"
+									}
+								}
+							}
+							{
+								Count: 1b
+								id: "souls_like_bosses:light_wave_miracle"
+								tag: {
+									HideFlags: 32
+									display: {
+										Lore: [
+											"{\"text\":\"Once, Lothric rekindled the first flame,\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"a spark of hope in a dying world.\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"But now, upon his return, the world is\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"still crumbling. He sees only hollowness\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"and ruin, a world in a broken age,\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"beyond rekindling.\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"Perhaps it is better to let the flame\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"fade, to let it rest.\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"gold\"}"
+											"{\"text\":\"  Right-click to unleash a wave of light.\",\"italic\":false,\"color\":\"dark_aqua\"}"
+										]
+										Name: "{\"text\":\"Light Wave Miracle\",\"italic\":false,\"color\":\"yellow\"}"
+									}
+								}
+							}
+						]
+					}
+				}
+				title: "Miracle"
+				type: "item"
+			}]
+			title: "Lothric Reward"
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["77FF63D79DC11345"]
+			id: "6763BA52A94FD4E4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7992758840FAE87C"
+				table_id: 4519848194868148161L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "souls_like_bosses:defeat_lothric"
+				criterion: ""
+				id: "62BEF4527A8324F9"
+				title: "Lothric, Lord of Light"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["67EDF8A2B69A158D"]
+			id: "77FF63D79DC11345"
+			tasks: [{
+				icon: "minecraft:chiseled_stone_bricks"
+				id: "1195EC56377C8927"
+				structure: "souls_like_bosses:lothric_castle"
+				title: "Lothric Castle"
+				type: "structure"
+			}]
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["57FCCB6672066F53"]
+			id: "1AC9094E3E2F3B2A"
+			tasks: [{
+				id: "681C4E6C7951F70B"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								ForgeCaps: {
+									"fallen_gems_affixes:augment_capability": {
+										Augments: [{
+											Test: "test"
+										}]
+									}
+								}
+								id: "souls_like_bosses:firelink_greatsword"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:fire_aspect"
+										lvl: 2
+									}]
+									display: {
+										Lore: [
+											"{\"text\":\"As the fire began to fade, Lord Gwyn felt fear of the coming darkness.\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"In his desperation, he chose to sacrifice himself to the flame.\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"His act prolonged the Age of Fire, making him the first Lord of Cinder.\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"Thus began the age-old ritual — the linking of fire.\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"Right-Click + Offhand: Summon Crystal Soulmasses\",\"italic\":false,\"color\":\"dark_aqua\"}"
+											"{\"text\":\"Sneak + Right-Click + Offhand: Release Soul Stream\",\"italic\":false,\"color\":\"dark_aqua\"}"
+										]
+										Name: "{\"text\":\"Firelink Greatsword\",\"italic\":false,\"color\":\"gold\"}"
+									}
+								}
+							}
+							{
+								Count: 1b
+								id: "souls_like_bosses:sunlight_spear_miracle"
+								tag: {
+									HideFlags: 32
+									Unbreakable: 1b
+									display: {
+										Lore: [
+											"{\"text\":\"Miracle of Gwyn, Lord of Sunlight.\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"Hurls a sunlight spear.\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"The tales of Gwyn's Archdragon hunts\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"describe the inception of the Age of Fire.\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"\",\"italic\":false,\"color\":\"red\"}"
+											"{\"text\":\"Right-click to throw sunlight spear,.\",\"italic\":false,\"color\":\"dark_aqua\"}"
+										]
+										Name: "{\"text\":\"Sunlight Spear Miracle\",\"italic\":false,\"color\":\"gold\"}"
+									}
+								}
+							}
+						]
+					}
+				}
+				title: "Soul of Cinder Reward"
+				type: "item"
+			}]
+			x: 6.0d
 			y: -2.5d
 		}
 	]

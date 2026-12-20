@@ -1715,6 +1715,17 @@ ServerEvents.recipes((event) => {
                 D: "minecraft:hopper",
             },
         ],
+        [
+            "traveloptics:eye_of_moonlight",
+            [" A ", "BCD", " E "],
+            {
+                A: "alexscaves:fissile_core",
+                B: "collectorsreap:lunar_pearl",
+                C: "minecraft:ender_eye",
+                D: "outer_end:azure_bud",
+                E: "mowziesmobs:naga_fang"
+            }
+        ],
     ];
 
     recipes.forEach((recipe, index) => {

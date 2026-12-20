@@ -557,31 +557,12 @@
 				type: "item"
 			}]
 			subtitle: "&4Feel the burn!"
-			tasks: [
-				{
-					count: 10L
-					id: "4BAD7A407EB7C691"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "48A8A895B1434C0E"
-					item: {
-						Count: 1
-						id: "minecraft:flint_and_steel"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					advancement: "minecraft:story/enter_the_nether"
-					criterion: ""
-					id: "4150281EB0BE9E7C"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "minecraft:story/enter_the_nether"
+				criterion: ""
+				id: "4150281EB0BE9E7C"
+				type: "advancement"
+			}]
 			title: "Going Deeper"
 			x: 9.5d
 			y: -4.5d
@@ -752,13 +733,13 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["520A629F81C286FF"]
+			dependencies: ["086E8054D516AFF4"]
 			description: [""]
 			icon: {
 				Count: 1
 				ForgeCaps: {
 					"cold_sweat:item_insulation": {
-						Insulation: [ ]
+						insulation: [ ]
 					}
 				}
 				id: "cataclysm:ignitium_helmet"
@@ -2472,6 +2453,7 @@
 		}
 		{
 			dependencies: ["4A534475AE962F18"]
+			description: ["[ \"For one last sorcerous boss, you'll have to return to the \", { \"text\": \"overworld\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0CFA94CAE7ED148F\" } }, \".\" ]"]
 			id: "3C64DA5B6BB4C78A"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2802,7 +2784,17 @@
 		}
 		{
 			dependencies: ["086E8054D516AFF4"]
+			description: [
+				"Melkor's Keep is a large tower you can find in Soul Sand Valleys. While the structure itself is very tall, the interesting part is at the bottom, since that's where you'll find Melkor sitting in their throne."
+				""
+				"The Eraser of Time is a title Melkor earned by presumably wasting the time of countless adventurers who failed to defeat them. Therefore, let's make sure you don't join that cohort."
+				""
+				"Melkor mostly attacks by poking with a menacing-looking trident. Due to the nature of these attacks, they can be sidestepped easily. The more concerning thing Melkor does, however, is turn into a fire wheel and roll around the arena. If you have enough stamina, you can cleverly roll to avoid this attack. Otherwise, your shield can help you mitigate damage."
+				""
+				"Melkor goes into phase two at half health. At this point, their attacks will get some much-needed upgrades and they'll begin using new fire wave and geyser attacks with some fancy visuals. The waves are once again very narrow and are unlikely to pose a threat. That is, unless all you do is run towards the boss and wildly swing your sword."
+			]
 			id: "55A37148CDC50EBB"
+			subtitle: "Melkor, Waster of Time"
 			tasks: [{
 				icon: "minecraft:polished_blackstone_bricks"
 				id: "067BE45D65F2C982"
@@ -2822,6 +2814,7 @@
 				table_id: 4519848194868148161L
 				type: "choice"
 			}]
+			subtitle: "My soul didn't like this boss."
 			tasks: [{
 				entity: "souls_like_bosses:melkor"
 				icon: {
