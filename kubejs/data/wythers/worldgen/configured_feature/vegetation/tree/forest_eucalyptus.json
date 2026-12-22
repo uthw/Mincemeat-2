@@ -25,7 +25,7 @@
               "trunk_provider": {
                 "type": "minecraft:simple_state_provider",
                 "state": {
-                  "Name": "biomeswevegone:rainbow_eucalyptus_log",
+                  "Name": "biomeswevegone:white_mangrove_log",
                   "Properties": {
                     "axis": "y"
                   }
@@ -43,7 +43,7 @@
                   {
                     "weight": 10,
                     "data": {
-                      "Name": "biomeswevegone:rainbow_eucalyptus_leaves",
+                      "Name": "biomeswevegone:white_mangrove_leaves",
                       "Properties": {
                         "distance": "7",
                         "persistent": "false",
@@ -123,7 +123,7 @@
               "trunk_provider": {
                 "type": "minecraft:simple_state_provider",
                 "state": {
-                  "Name": "biomeswevegone:rainbow_eucalyptus_log",
+                  "Name": "biomeswevegone:white_mangrove_log",
                   "Properties": {
                     "axis": "y"
                   }
@@ -141,7 +141,7 @@
                   {
                     "weight": 10,
                     "data": {
-                      "Name": "biomeswevegone:rainbow_eucalyptus_leaves",
+                      "Name": "biomeswevegone:white_mangrove_leaves",
                       "Properties": {
                         "distance": "7",
                         "persistent": "false",
@@ -220,7 +220,7 @@
           "trunk_provider": {
             "type": "minecraft:simple_state_provider",
             "state": {
-              "Name": "biomeswevegone:rainbow_eucalyptus_log",
+              "Name": "biomeswevegone:white_mangrove_log",
               "Properties": {
                 "axis": "y"
               }
@@ -238,7 +238,7 @@
               {
                 "weight": 10,
                 "data": {
-                  "Name": "biomeswevegone:rainbow_eucalyptus_leaves",
+                  "Name": "biomeswevegone:white_mangrove_leaves",
                   "Properties": {
                     "distance": "7",
                     "persistent": "false",
