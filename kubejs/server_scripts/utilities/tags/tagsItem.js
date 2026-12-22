@@ -96,7 +96,10 @@ ServerEvents.tags("item", (event) => {
         ["rarcompat:mimificable", "ramcompat:tendon_lump"],
         ["forge:workbench", "vct:hexerei_witch_hazel_crafting_table"],
         ["darkutils:plate_base", "darkutils:blank_plate"],
-        ["darkutils:plate_base", "architects_palette:warpstone"]
+        ["darkutils:plate_base", "architects_palette:warpstone"],
+        ["curios:ring", "curios:rings"],
+        ["curios:brooch", "curios:bundle"],
+        ["curios:charm", "curios:talisman"]
     ];
 
     add.forEach((addition) => {
