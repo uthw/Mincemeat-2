@@ -1238,6 +1238,11 @@ ServerEvents.recipes((event) => {
             "minecraft:basalt",
             "architects_palette:abyssaline",
         ],
+        [
+            { output: "create:tree_fertilizer" },
+            "#forge:gems/sulfur",
+            Ingredient.of("#forge:gems/sulfur").or("#forge:straw"),
+        ]
     ];
 
     replacements.forEach((replacement) => {

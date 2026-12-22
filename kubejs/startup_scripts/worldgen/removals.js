@@ -65,6 +65,9 @@ WorldgenEvents.remove((event) => {
 
             "caverns_and_chasms:spinel_ore",
             "caverns_and_chasms:deepslate_spinel_ore",
+
+            "thermal:sulfur_ore",
+            "thermal:deepslate_sulfur_ore",
         ];
     });
 });
