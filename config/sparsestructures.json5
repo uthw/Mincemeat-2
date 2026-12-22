@@ -210,6 +210,10 @@
     {
       "structure": "souls_like_bosses:lothric_castle",
       "factor": 2
+    },
+    {
+      "structure": "ars_additions:nexus_tower",
+      "factor": 3
     }
     // add the structures you want to modify in the format:
     // {
