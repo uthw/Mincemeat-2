@@ -18,7 +18,7 @@
 				""
 				"To the bottom left and right, you can find the magic and tech progression, respectively."
 				""
-				"You can click the checkmarks to note when you're done with tech/magic mods and ready to move on (note one mod will often require previous mods, being \"locked\" behind it)."
+				"You can click the checkmarks to note when you're done with tech/magic mods and ready to move on (note one mod will often require previous mods, being \"locked\" behind them)."
 			]
 			disable_toast: true
 			icon: {
@@ -81,7 +81,7 @@
 				title: "Ender IO"
 				type: "checkmark"
 			}]
-			x: 1.5d
+			x: 2.5d
 			y: 2.0d
 		}
 		{
@@ -167,27 +167,31 @@
 				type: "checkmark"
 			}]
 			title: "Immersive Engineering"
-			x: 1.0d
-			y: 3.5d
+			x: 1.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["477A58774B7737C5"]
-			icon: "thermal:dynamo_stirling"
+			dependencies: ["2904C99C489F8F05"]
+			icon: "thermal:upgrade_augment_3"
 			id: "7465B255410F6220"
 			tasks: [{
 				id: "1CB93E459752893E"
 				title: "Thermal Series, Part 1"
 				type: "checkmark"
 			}]
-			x: 0.5d
-			y: 3.0d
+			x: 1.0d
+			y: 2.5d
 		}
 		{
-			dependencies: ["2740EA95B624F9C1"]
-			description: [""]
+			dependencies: [
+				"2740EA95B624F9C1"
+				"2904C99C489F8F05"
+			]
+			dependency_requirement: "one_completed"
+			description: ["*The progression beyond this point is a lot less linear because I haven't finished it yet."]
 			icon: "thermal:machine_smelter"
 			id: "7EFD8A908E3EC4D3"
-			subtitle: "*The progression beyond this point is a lot less linear because I haven't finished it yet."
+			subtitle: "This section starts once you get Invar, which can be obtained through IE or Oritech."
 			tasks: [{
 				id: "3A6DB147F206C820"
 				title: "Thermal Series, Part 2"
@@ -217,8 +221,8 @@
 				title: "Industrial Foregoing"
 				type: "checkmark"
 			}]
-			x: 2.0d
-			y: 3.5d
+			x: 2.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7EFD8A908E3EC4D3"]
@@ -306,8 +310,8 @@
 				title: "Little Logistics and Contraptions"
 				type: "checkmark"
 			}]
-			x: 0.5d
-			y: 2.0d
+			x: -1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["1FFE9767A7118551"]
@@ -329,8 +333,8 @@
 				title: "Mekanism"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: 3.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["1ED85CB72D0B51D3"]
@@ -481,7 +485,7 @@
 				title: "Actually Additions"
 				type: "checkmark"
 			}]
-			x: 2.5d
+			x: 3.5d
 			y: 1.0d
 		}
 		{
@@ -525,6 +529,18 @@
 			}]
 			x: -1.5d
 			y: -3.0d
+		}
+		{
+			dependencies: ["477A58774B7737C5"]
+			icon: "oritech:fragment_forge_block"
+			id: "2904C99C489F8F05"
+			tasks: [{
+				id: "660F7DEAB449E124"
+				title: "Oritech"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 3.0d
 		}
 	]
 	title: "Progression"
