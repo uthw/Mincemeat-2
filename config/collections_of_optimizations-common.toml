@@ -1375,7 +1375,7 @@
 	#Build the path of a file inside a zipped resource pack by joining three strings instead of running String.format, which every lookup into every zipped pack did. Same path.
 	fastZipPackPaths = true
 	#Run the slow one-time setup of a few client classes at the title screen instead of in the middle of play. Supplementaries word-wraps its whole Bee Movie easter egg text the first time any of its signs is drawn, which froze the game for about 20 ms when walking up to the first sign. Client.
-	warmHeavyClassInit = true
+	warmHeavyClassInit = false
 	#Skip event listeners that would return straight away. Forge hands every render stage, tick phase and living entity tick to every listener, and most of them open with a check like 'if this is not my stage, return' or 'if this is not a player, return'. Each listener's opening checks are read once from its class file and the bus only calls the listeners those checks let through, in the same order. Listeners from classes another mod patched are always called. Both sides.
 	guardedEvents = true
 	#Skip a short list of tick listeners on the client that only ever do something on the server. Forge posts every living entity tick and player tick on both sides, so a server side mod listener runs for every mob your client ticks too, twenty times a second, even though the first thing it checks deep inside is whether the world is a server world. Each listener on the list was read and does nothing at all on the client, so it is simply not called there. It still runs on the server exactly as before. Needs guardedEvents. Client.
