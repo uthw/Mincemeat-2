@@ -2807,6 +2807,7 @@
 		}
 		{
 			dependencies: ["55A37148CDC50EBB"]
+			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to obtain a reward.\" ]"]
 			id: "29AD2885D3FC8F09"
 			rewards: [{
 				exclude_from_claim_all: true

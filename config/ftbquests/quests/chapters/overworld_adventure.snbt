@@ -232,8 +232,8 @@
 				value: 1L
 			}]
 			title: "Corrupted Champion"
-			x: 7.5d
-			y: -4.5d
+			x: 10.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["67EDF8A2B69A158D"]
@@ -1981,7 +1981,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -18.0d
+			x: -19.5d
 			y: -1.0d
 		}
 		{
@@ -2490,7 +2490,7 @@
 				title: "Catacombs (Iron's Spellbooks)"
 				type: "structure"
 			}]
-			x: -18.0d
+			x: -19.5d
 			y: 0.5d
 		}
 		{
@@ -2553,7 +2553,7 @@
 				}
 			]
 			title: "Dead King's Spoils"
-			x: -18.0d
+			x: -19.5d
 			y: -2.5d
 		}
 		{
@@ -2865,8 +2865,8 @@
 				title: "Dead Tree"
 				type: "structure"
 			}]
-			x: 7.5d
-			y: 1.0d
+			x: 10.5d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -2904,8 +2904,8 @@
 				}
 			]
 			title: "Bone Staff"
-			x: 8.0d
-			y: -1.5d
+			x: 11.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["67EDF8A2B69A158D"]
@@ -2935,8 +2935,8 @@
 				title: "Ruins"
 				type: "structure"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 10.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["67EDF8A2B69A158D"]
@@ -2980,8 +2980,8 @@
 				}
 			]
 			title: "Necessary Sacrifices"
-			x: 7.0d
-			y: -1.5d
+			x: 10.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -3012,8 +3012,8 @@
 				title: "Lich Prison"
 				type: "structure"
 			}]
-			x: 7.5d
-			y: -3.0d
+			x: 10.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["5FD7C7EDDE0E119C"]
@@ -3067,8 +3067,8 @@
 				title: "Bone Staff"
 				type: "item"
 			}]
-			x: 7.5d
-			y: -5.5d
+			x: 10.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["52703C0374BD3492"]
@@ -4104,7 +4104,7 @@
 				type: "structure"
 			}]
 			title: "Labyrinth"
-			x: -16.5d
+			x: -18.0d
 			y: 0.5d
 		}
 		{
@@ -4140,7 +4140,7 @@
 				type: "item"
 			}]
 			title: "Chaos Spawner"
-			x: -16.5d
+			x: -18.0d
 			y: -2.5d
 		}
 		{
@@ -4222,7 +4222,7 @@
 				}
 			]
 			title: "Spawner Gear"
-			x: -16.0d
+			x: -17.5d
 			y: -4.0d
 		}
 		{
@@ -4262,7 +4262,7 @@
 				}
 			]
 			title: "Chaos Arsenal"
-			x: -17.0d
+			x: -18.5d
 			y: -4.0d
 		}
 		{
@@ -4296,7 +4296,7 @@
 				}
 				type: "item"
 			}]
-			x: -16.5d
+			x: -18.0d
 			y: -1.0d
 		}
 		{
@@ -4482,7 +4482,7 @@
 				}
 			]
 			title: "Hollow"
-			x: -16.5d
+			x: -18.0d
 			y: -5.5d
 		}
 		{
@@ -4752,7 +4752,7 @@
 			description: [
 				"Once you obtain the Idol, make your way back to the large room you found earlier, get near the Serpent Caller, and right click the idol. This will summon Ouros and Boros, the bosses for this dungeon."
 				""
-				"Being the only dual boss fight in the modpack, these snakes present a unique challenge. Boros slithers on the ground and uses close range attacks to deal damage. Be sure to target its head and get a hit or two in while its mouth is open."
+				"Being (formerly) the only dual boss fight in the modpack, these snakes present a unique challenge. Boros slithers on the ground and uses close range attacks to deal damage. Be sure to target its head and get a hit or two in while its mouth is open."
 				""
 				"Meanwhile, Ouros attacks from above with projectiles. These attacks can be countered by shooting them with arrows or breaking them with pickaxes, depending on the attack."
 				""
@@ -5496,7 +5496,7 @@
 				title: "Tree of Light"
 				type: "structure"
 			}]
-			x: 10.5d
+			x: 7.5d
 			y: 0.5d
 		}
 		{
@@ -5516,11 +5516,12 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 10.5d
+			x: 7.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["6CF6F267F94630C3"]
+			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to obtain this item.\" ]"]
 			id: "182C525FE9F05B14"
 			rewards: [{
 				count: 3
@@ -5546,7 +5547,7 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
+			x: 7.5d
 			y: -2.5d
 		}
 		{
@@ -5606,6 +5607,15 @@
 		}
 		{
 			dependencies: ["67EDF8A2B69A158D"]
+			description: [
+				"The Catacombs of Carthus are a poorly-maintained chamber located deep underground. They are home of the Abyss Watchers, a familiar boss consisting of several knights who keep coming back when killed."
+				""
+				"You don't need to do anything special to summon this boss; it will be there when you arrive. You may want to take care of any skeletons or other foes lingering in the rafters prior to the boss fight."
+				"{@pagebreak}"
+				"The Watchers have straightforward attack patterns, and you can simply sidestep to dodge many of them. Once the first one is down, you'll have to take on two at once. More of the same, there's just another one that's joined the fray."
+				""
+				"Once you're through with that, you'll be back to fighting a singular Watcher, but this one has enhanced fire attacks which require more careful movement to avoid damage. The fight is over once this Watcher is slain."
+			]
 			id: "33C391584379C1A3"
 			tasks: [{
 				icon: "minecraft:mangrove_roots"
@@ -5614,7 +5624,7 @@
 				title: "Catacombs of Carthus"
 				type: "structure"
 			}]
-			x: -19.5d
+			x: -16.5d
 			y: 0.5d
 		}
 		{
@@ -5626,6 +5636,7 @@
 				table_id: 4519848194868148161L
 				type: "choice"
 			}]
+			subtitle: "Illusory wall ahead"
 			tasks: [{
 				advancement: "souls_like_bosses:defeat_aw"
 				criterion: ""
@@ -5633,11 +5644,12 @@
 				title: "Abyss Watchers"
 				type: "advancement"
 			}]
-			x: -19.5d
+			x: -16.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["4F8B32DBFB063B36"]
+			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to obtain this item.\" ]"]
 			id: "062155B230F27068"
 			tasks: [{
 				id: "6054E9B755D42211"
@@ -5673,11 +5685,18 @@
 				}
 				type: "item"
 			}]
-			x: -19.5d
+			x: -16.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["67EDF8A2B69A158D"]
+			description: [
+				"The Kiln of the First Flame is an arena rarely found in mountainous regions. It houses the Soul of Cinder, who is the final boss of its source material, so you'll want to take this one seriously."
+				""
+				"Unlike most bosses, the Soul of Cinder cuts to the chase and starts the battle with flashy attacks such as orbs and laser beams. Depleting all of its HP causes the transition to phase 2, giving it even more spectacular attacks. Like most fights at this point, playing in third person lets you see what's going on during this fight more easily."
+				""
+				"When defeated, you'll be able to choose whether to link the First Flame (the fire in the center of the arena) or extinguish it."
+			]
 			id: "1926EA84DB59442E"
 			tasks: [{
 				icon: "minecraft:polished_basalt"
@@ -5686,7 +5705,7 @@
 				title: "Kiln of the First Flame"
 				type: "structure"
 			}]
-			x: 6.0d
+			x: 12.0d
 			y: 0.5d
 		}
 		{
@@ -5705,11 +5724,12 @@
 				title: "Soul of Cinder"
 				type: "advancement"
 			}]
-			x: 6.0d
+			x: 12.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["6763BA52A94FD4E4"]
+			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to choose a reward.\" ]"]
 			id: "3E8C780817111FE1"
 			tasks: [{
 				icon: {
@@ -5813,7 +5833,7 @@
 				type: "item"
 			}]
 			title: "Lothric Reward"
-			x: 12.0d
+			x: 6.0d
 			y: -2.5d
 		}
 		{
@@ -5832,11 +5852,18 @@
 				title: "Lothric, Lord of Light"
 				type: "advancement"
 			}]
-			x: 12.0d
+			x: 6.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["67EDF8A2B69A158D"]
+			description: [
+				"Despite its size, this gargantuan keep doesn't house much other than a main hall in which you can find Lothric. The doors will open right up for you. Then, you may simply walk forward to challenge him."
+				""
+				"Lothric is skilled in the magical arts and incorporates teleportation as his main tactic. Due to his tendency to warp all over the arena, chances are you won't get many hits in at a time."
+				""
+				"At 1/4 health, Lothric begins attacking much more quickly and gains a special move where he summons waves of light from below you. Luckily, the fight is over when his health bar is depleted (unlike most of the bosses from this mod), meaning you won't have to endure this state for long."
+			]
 			id: "77FF63D79DC11345"
 			tasks: [{
 				icon: "minecraft:chiseled_stone_bricks"
@@ -5845,11 +5872,12 @@
 				title: "Lothric Castle"
 				type: "structure"
 			}]
-			x: 12.0d
+			x: 6.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["57FCCB6672066F53"]
+			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to choose a reward.\" ]"]
 			id: "1AC9094E3E2F3B2A"
 			tasks: [{
 				id: "681C4E6C7951F70B"
@@ -5914,8 +5942,30 @@
 				title: "Soul of Cinder Reward"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 12.0d
 			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4F8B32DBFB063B36"
+				"6CF6F267F94630C3"
+				"6763BA52A94FD4E4"
+				"57FCCB6672066F53"
+				"29AD2885D3FC8F09"
+			]
+			dependency_requirement: "one_completed"
+			description: ["This crafting station is used to exchange boss souls from certain fallen bosses into powerful weapons."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "1D966687B1C1BE4C"
+			subtitle: "It won't set your respawn point"
+			tasks: [{
+				id: "490E433992B8AA43"
+				item: "souls_like_bosses:bonfire"
+				type: "item"
+			}]
+			x: -16.5d
+			y: -4.0d
 		}
 	]
 	title: "Overworld Adventure"
