@@ -2128,6 +2128,35 @@
 			x: -5.0d
 			y: -2.0d
 		}
+		{
+			description: [
+				"The cavefish is a tiny species of fish that is commonly found in underground lakes alongside critters like catfish and glow squids."
+				""
+				"You may pay the cavefish no mind, since it's not out to get you and there's not much that can be done with it. You can kill them for a quick snack, but be warned they may temporarily reduce your vision."
+				""
+				"Cavefish can also be used to craft potions of blindness, in case you planned on cooking some blinding stew."
+			]
+			id: "22235A43F0EBC183"
+			invisible: true
+			subtitle: "Underground and Monsters Reject"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "alexsmobs:tab_icon"
+					tag: {
+						DisplayEntityType: "caverns_and_chasms:cavefish"
+					}
+				}
+				id: "35DF599C27B6463E"
+				observe_type: 5
+				timer: 0L
+				title: "Cavefish"
+				to_observe: "caverns_and_chasms:cavefish"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: 7.0d
+		}
 	]
 	title: "Aquatic Creatures"
 }

@@ -1642,6 +1642,13 @@
 			y: 4.5d
 		}
 		{
+			description: [
+				"Spawner carriers are large, mossy golems who reside in the Labyrinth. These constructs use the monster spawners on their back to spawn mobs. Each carrier can only spawn one type of mob."
+				""
+				"Spawner carriers are hostile and will not stand idle while their summoned mobs do all the work. They have a ground slam attack which sends victims high into the air, so be cautious of that."
+				""
+				"In theory, you could capture the spawn egg of one of these mobs and put it into a spawner to enact spawnerception. However, I'm not sure how that would be useful."
+			]
 			id: "5E37A1D2BC241AB0"
 			invisible: true
 			tasks: [{
