@@ -55,7 +55,6 @@ const bossesAndMinions = [
     "alexscaves:hullbreaker",
 
     "graveyard:lich",
-    "graveyard:ghoul",
 
     "cataclysm:the_prowler",
     "cataclysm:the_harbinger",
@@ -74,7 +73,6 @@ const bossesAndMinions = [
     "conjurer_illager:conjurer",
 
     "galosphere:berserker",
-    "galosphere:preserved",
 
     "cataclysm:scylla",
     "cataclysm:clawdian",
