@@ -122,7 +122,8 @@
 	    ["atmospheric:sparse_rainforest_basin", 62, 83, "F"],
 	    ["environmental:marsh", 60, 80, "F"],
 	    ["netherexp:black_ice_glaciers", 45.0, 45.0, "F"],
-	    ["minecraft:plains", 59, 82, "F"]
+	    ["minecraft:plains", 59, 82, "F"],
+	    ["minecraft:beach", 68, 93, "F"]
 	]
 
 [Blocks]
