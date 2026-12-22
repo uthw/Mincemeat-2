@@ -1,0 +1,14 @@
+{
+    "structures": [
+        {
+            "structure": "souls_like_bosses:lothric_castle",
+            "weight": 1
+        }
+    ],
+    "placement": {
+        "type": "minecraft:random_spread",
+        "salt": 184946379,
+        "spacing": 110,
+        "separation": 74
+    }
+}

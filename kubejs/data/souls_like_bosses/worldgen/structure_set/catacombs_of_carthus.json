@@ -1,0 +1,14 @@
+{
+    "structures": [
+        {
+            "structure": "souls_like_bosses:catacombs_of_carthus",
+            "weight": 1
+        }
+    ],
+    "placement": {
+        "type": "minecraft:random_spread",
+        "salt": 184946377,
+        "spacing": 75,
+        "separation": 74
+    }
+}

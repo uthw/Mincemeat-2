@@ -1,0 +1,14 @@
+{
+    "structures": [
+        {
+            "structure": "souls_like_bosses:kiln_of_the_first_flame",
+            "weight": 1
+        }
+    ],
+    "placement": {
+        "type": "minecraft:random_spread",
+        "salt": 184946378,
+        "spacing": 75,
+        "separation": 74
+    }
+}
