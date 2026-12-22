@@ -1,0 +1,169 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "biomeswevegone:willow_log",
+              "Properties": {
+                "axis": "y"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "hexerei:willow_log",
+            "Properties": {
+              "axis": "y"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "biomeswevegone:willow_trapdoor",
+              "Properties": {
+                "facing": "east",
+                "half": "bottom",
+                "open": "false",
+                "powered": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "hexerei:willow_trapdoor",
+            "Properties": {
+              "facing": "east",
+              "half": "bottom",
+              "open": "false",
+              "powered": "false",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "biomeswevegone:willow_trapdoor",
+              "Properties": {
+                "facing": "east",
+                "half": "top",
+                "open": "true",
+                "powered": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "hexerei:willow_trapdoor",
+            "Properties": {
+              "facing": "east",
+              "half": "top",
+              "open": "true",
+              "powered": "false",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "biomeswevegone:willow_trapdoor",
+              "Properties": {
+                "facing": "north",
+                "half": "top",
+                "open": "true",
+                "powered": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "hexerei:willow_trapdoor",
+            "Properties": {
+              "facing": "north",
+              "half": "top",
+              "open": "true",
+              "powered": "false",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "biomeswevegone:willow_trapdoor",
+              "Properties": {
+                "facing": "south",
+                "half": "top",
+                "open": "true",
+                "powered": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "hexerei:willow_trapdoor",
+            "Properties": {
+              "facing": "south",
+              "half": "top",
+              "open": "true",
+              "powered": "false",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "biomeswevegone:willow_trapdoor",
+              "Properties": {
+                "facing": "west",
+                "half": "top",
+                "open": "true",
+                "powered": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "hexerei:willow_trapdoor",
+            "Properties": {
+              "facing": "west",
+              "half": "top",
+              "open": "true",
+              "powered": "false",
+              "waterlogged": "false"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
