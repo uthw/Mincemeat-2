@@ -234,7 +234,7 @@
     },
     // Magpie.
     magpie: {
-      enabled: true,
+      enabled: false,
       spawn: {
         weight: 8,
         minGroup: 2,
