@@ -1242,6 +1242,11 @@ ServerEvents.recipes((event) => {
             { output: "create:tree_fertilizer" },
             "#forge:gems/sulfur",
             Ingredient.of("#forge:gems/sulfur").or("#forge:straw"),
+        ],
+        [
+            {},
+            "iceandfire:frost_lily",
+            "yungscavebiomes:frost_lily"
         ]
     ];
 
