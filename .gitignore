@@ -122,11 +122,15 @@ config/fancymenu/customizablemenus.txt
 *cache*
 bivrik/
 config/collections_of_optimizations/warm-classes.txt
-config/euphoria_patcher/.data.json
-config/euphoria_patcher/settings.toml
 config/embeddium-fingerprint.json
 kubejs/startup_scripts/worldgen/removals.js
 .slothfullllll
 whatslaggin
 *.bak
 *_backup*
+config/collections_of_optimizations/warm-flywheel.txt
+config/collections_of_optimizations/xaero_block_colors.txt
+config/slothfullllll-classes-client-late.txt
+config/slothfullllll-classes-client.txt
+config/euphoria_patcher/
+config/euphoria_patcher/
