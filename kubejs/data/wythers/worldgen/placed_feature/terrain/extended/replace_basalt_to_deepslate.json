@@ -8,7 +8,7 @@
         {
           "target": {
             "predicate_type": "minecraft:block_match",
-            "block": "caverns_and_chasms:rhyolite"
+            "block": "minecraft:smooth_basalt"
           },
           "state": {
             "Name": "create:scoria"
@@ -17,7 +17,7 @@
         {
           "target": {
             "predicate_type": "minecraft:block_match",
-            "block": "forbidden_arcanus:darkstone"
+            "block": "minecraft:blackstone"
           },
           "state": {
             "Name": "create:scoria"
@@ -27,7 +27,7 @@
           "target": {
             "predicate_type": "minecraft:blockstate_match",
             "block_state": {
-              "Name": "forbidden_arcanus:darkstone_slab",
+              "Name": "minecraft:blackstone_slab",
               "Properties": {
                 "type": "double",
                 "waterlogged": "false"
