@@ -36,7 +36,7 @@
 		"soundEvent": "minecraft:block.powder_snow.fall"
 	},
 	"leadSnappingSoundEffect": {
-		"shouldPlay": true,
+		"shouldPlay": false,
 		"pitch": 1.0,
 		"volume": 0.5,
 		"id": "leadSnapping",
