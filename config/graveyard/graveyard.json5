@@ -451,7 +451,7 @@
   },
   chronicle: {
     // Show the chronicle button in the inventory. Client setting.
-    inventoryButton: true,
+    inventoryButton: false,
     // Show a toast for each found chronicle page. Client setting.
     toasts: true,
     // Add chronicle pages to chest loot.
