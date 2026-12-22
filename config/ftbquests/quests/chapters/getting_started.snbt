@@ -4258,6 +4258,18 @@
 			x: 12.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["5D43A2BA54C9EC1C"]
+			description: ["The gem case stores thousands of gems, letting you organize them easily without cluttering your storage system. It also streamlines the process of gem upgrading, allowing you to improve rarities of gems from within its interface."]
+			id: "013F7D17949FE6F0"
+			tasks: [{
+				id: "79BE888BAF324E8D"
+				item: "fallen_gems_affixes:gem_case"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.5d
+		}
 	]
 	title: "Getting Started"
 }
