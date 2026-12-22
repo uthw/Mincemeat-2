@@ -1,0 +1,114 @@
+# This file stores configuration options for the IrisAdditions mod
+# Made for version 1.6.5+mc1.20.1-forge
+# Thank you for using IrisAdditions - SpacEagle17
+
+[features]
+	# Lets shaders use block textures on Distant Horizons terrain. Needs Distant Horizons 3.3.0 or newer. Changing this needs the shaders to be reloaded.
+	# Default = true
+	distantHorizonsTexturesSupport = true
+
+	# Lets Distant Horizons show the real shapes of blocks such as plants and fences, with shaders which use its block textures. Needs Distant Horizons 3.4.0 or newer.
+	# Default = true
+	distantHorizonsModelsSupport = true
+
+	# Scrolls shaderpack names which are too long for the list, instead of cutting them off.
+	# Default = true
+	scrollingPackNames = true
+
+	# Lets F1 hide and show the GUI of the shader pack screen, like its button does.
+	# Default = true
+	hideGUIKeybind = true
+
+	# Lets shaders turn off the sky, stars, rain and snow, like in newer Iris
+	# Default = true
+	skyAndWeatherProperties = true
+
+	# Shows the description of a shader setting after hovering over it for half as long.
+	# Default = true
+	shorterHoverTime = true
+
+	# Lets shaders recognise Distant Horizons clouds by the cloud renderStage, like in newer Iris. Changing this needs the shaders to be reloaded.
+	# Default = true
+	dhCloudRenderStage = true
+
+	# Lets shaders recognise particles and weather by the IDs in their particle.properties, like in newer Iris. Changing this needs the game to be restarted.
+	# Default = true
+	particleProperties = true
+
+	# Lets shaders use 32 colortex's instead of 16. Changing this needs the game to be restarted.
+	# Default = true
+	moreColorBuffers = true
+
+	# Lets shaders use 12 SSBOs instead of 8. Changing this needs the shaders to be reloaded.
+	# Default = true
+	moreStorageBuffers = true
+
+	# Lets shaders refer to whole groups of blocks, such as all leaves, like in newer Iris. Changing this needs the shaders to be reloaded.
+	# Default = true
+	blockTagSupport = true
+
+	# Lets the shader settings listed in the realtime.properties of a shaderpack change without reloading the shaders. Changing this needs the shaders to be reloaded.
+	# Default = true
+	realtimeSettings = true
+
+	# Adds shader uniforms of newer Iris versions. Changing this needs the shaders to be reloaded.
+	# Default = true
+	uniformBackports = true
+
+	# Lets shaders recognise more things, such as name tags or the death rays of the Ender Dragon. Changing this needs the shaders to be reloaded.
+	# Default = true
+	entityIdBackports = true
+
+	# Adds shader programs of newer Iris versions. Changing this needs the shaders to be reloaded.
+	# Default = true
+	programBackports = true
+
+[fixes]
+	# Stops the shader settings from jumping back to the main screen when hiding the GUI after applying changes.
+	# Default = true
+	hideGUIMenuJumpFix = true
+
+	# Fixes blocks drawn outside of chunks, such as ones from mods, having a light level of 1 in at_midBlock.w. Changing this needs the game to be restarted.
+	# Default = true
+	atMidBlockLightLevelFix = true
+
+	# Shows the selected shader pack in the middle of the shader pack list when opening it.
+	# Default = true
+	selectedPackCenteredFix = true
+
+	# Stops empty values in the properties files from counting as entries, which spams the log with duplicate warnings in debug mode. Changing this needs the shaders to be reloaded.
+	# Default = true
+	idMapEmptyEntryFix = true
+
+	# Checks folder shader packs for their shaders folder right away instead of searching all of their files, which is slow for large ones.
+	# Default = true
+	folderPackCheckFix = true
+
+	# Shows one short warning line in the log for a custom uniform the shader pack can't use, instead of a long stack trace. For example for biomes of newer Minecraft versions.
+	# Default = true
+	customUniformLogFix = true
+
+	# Fixes some shader packs not loading on AMD integrated graphics on Linux, because too little VRAM was detected. Changing this needs the shaders to be reloaded.
+	# Default = true
+	amdVramCheckFix = true
+
+	# Fixes water having weird occasional different shaded squares with Distant Horizons and Shaders
+	# Default = true
+	dhWaterCullingFix = true
+
+	# Fixes held blocks with a lowered light level in the blockstate, such as light blocks, counting as full brightness in shaders.
+	# Default = true
+	heldLightLevelFix = true
+
+	# Fixes holding a translucent block, such as stained glass, changing how shaders read the block textures.
+	# Default = true
+	blockAtlasMipmapsFix = true
+
+	# Fixes entities getting a stale item ID, which happens with mods that render items through the Fabric Rendering API, from Indium or Sodium.
+	# Default = true
+	staleItemIdFix = true
+
+[debug]
+	# Option that enables or disables debug logging. Alternatively, one can also set the JVM argument -DebugIrisAdditions=true/false which takes priority over this setting.
+	# Default = false
+	doDebugLogging = false
