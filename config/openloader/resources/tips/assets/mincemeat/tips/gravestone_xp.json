@@ -5,6 +5,6 @@
         "color": "aqua"
     },
     "tip": {
-        "text": "When you die, 25% of your experience will be gone forever with the remaining 75% dropping on the ground. This is different from vanilla Minecraft, where up to around 7 levels' worth of experience is dropped."
+        "text": "When you die, 25% of your experience will be gone forever with the remaining 75% staying with you. This is different from vanilla Minecraft, where up to around 7 levels' worth of experience is dropped."
     }
 }

@@ -1,10 +1,10 @@
 {
     "title": {
-        "text": "FindMe Tip",
+        "text": "Sophisticated Item Actions Tip",
         "bold": true,
         "color": "yellow"
     },
     "tip": {
-        "text": "If you misplace an item, press the Y key while hovering over it in the inventory or JEI to cause nearby containers that have that item to emit particles."
+        "text": "If you misplace an item, press the ' (apostrophe) key while hovering over it in the inventory or JEI to cause nearby containers that have that item to emit particles."
     }
 }

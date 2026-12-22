@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Starcatcher Tip",
+        "bold": true,
+        "color": "yellow"
+    },
+    "tip": {
+        "text": "There are constellations in the night sky. Each constellation corresponds to a fish you haven't caught yet. Observing constellations through a spyglass lets you view journal entries for those fish."
+    }
+}

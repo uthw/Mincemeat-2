@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Living Wind Tip",
+        "bold": true,
+        "color": "yellow"
+    },
+    "tip": {
+        "text": "The speed and direction of the wind affects your paraglider and aircraft, so be sure to consider this before traveling. You can use a wind vane to determine this information."
+    }
+}
