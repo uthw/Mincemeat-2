@@ -31,7 +31,7 @@
 	#Range: 0.0 ~ 999.0
 	anchor_cost = 6.0
 	#Range: 0.0 ~ 999.0
-	claymore_cost = 6.0
+	claymore_cost = 5.0
 	#Range: 0.0 ~ 999.0
 	double_axe_cost = 6.0
 	#Range: 0.0 ~ 999.0
