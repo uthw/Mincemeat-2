@@ -13,10 +13,11 @@
     "use_advanced_staging_buffers": true,
     "use_modern_gl_paths": false,
     "disable_incompatible_mod_warnings": false,
-    "cpu_render_ahead_limit": 3
+    "cpu_render_ahead_limit": 3,
+    "share_chunk_sections_in_singleplayer": true
   },
   "performance": {
-    "chunk_builder_threads": 4,
+    "chunk_builder_threads": 6,
     "always_defer_chunk_updates_v2": true,
     "animate_only_visible_textures": true,
     "use_entity_culling": true,

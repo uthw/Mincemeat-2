@@ -1,0 +1,107 @@
+
+#WhatsLaggin records why the client stutters and writes a ranked plain-text report to
+#config/whatslaggin/reports. Every recording costs a little performance; the defaults are
+#tuned to stay under a couple of percent.
+[recording]
+	#Master switch. False disables every recording, including the automatic ones.
+	enabled = true
+	#Keep recording for the whole session so '/whatslaggin profiler dump' always has data
+	#and the watchdog can catch a stutter that happens once an hour. Costs a few percent
+	#and grows memory slowly over a long session.
+	alwaysRecording = false
+	#Delete older reports beyond this many. 0 keeps every report forever.
+	#Range: 0 ~ 10000
+	keepReports = 40
+
+#Automatic recordings. These exist because the worst modded stutters happen before you
+#can type a command: during launch and while a world loads.
+[automatic]
+	#Record from the moment this mod is constructed until the title screen appears.
+	#Catches resource reload, model baking, texture stitching and every mod's setup work.
+	#Whatever the JVM did before mod construction is not visible from inside the game; add
+	#-XX:StartFlightRecording=duration=120s,filename=launch.jfr to the launcher JVM arguments
+	#if you need the part before that too.
+	profileLaunch = true
+	#Write the launch report when the title screen opens instead of after launchMaxSeconds.
+	launchStopOnMainMenu = true
+	#Hard stop for the launch recording, in case the title screen never appears.
+	#Range: 10 ~ 3600
+	launchMaxSeconds = 600
+	#Record again from world join. This is where mods build caches, load chunks, run their
+	#first server ticks and hand the render thread a queue of work.
+	profileWorldLoad = true
+	#How long the world-load recording runs after joining.
+	#Range: 5 ~ 900
+	worldLoadSeconds = 45
+
+#The watchdog writes a report by itself the first time a frame takes too long, so a stutter
+#that happens once every ten minutes still gets captured. Needs a recording to be running,
+#so it turns on alwaysRecording behaviour while it is enabled.
+[watchdog]
+	watchdog = false
+	#A frame this long or longer triggers a report. 50ms is a visible hitch, 250ms is a freeze.
+	#Range: 20 ~ 60000
+	spikeMillis = 250
+	#Minimum gap between two watchdog reports.
+	#Range: 5 ~ 86400
+	cooldownSeconds = 120
+	#Stop after this many watchdog reports in one session.
+	#Range: 1 ~ 1000
+	maxReports = 5
+
+#Always on and nearly free: one sleeping thread that wakes once a second. When the game window
+#stops drawing frames for 10 seconds (30 while loading or saving), or the server stops ticking for
+#30 seconds, it writes logs/whatslaggin-freeze-<date>.txt with what the stuck thread was doing,
+#which mod owns that code, and a dump of every thread with its locks. At most 5 files per session.
+[freeze]
+	#Write a freeze report when the game or the server hangs.
+	enabled = true
+
+#Always on and nearly free: counts frames over 50 ms and keeps the worst ones, so
+#/whatslaggin report can write a short report for a player without a recording running.
+[hitches]
+	#Keep the hitch log that /whatslaggin report reads.
+	enabled = true
+
+#Stack sampling: which method the render thread was actually in.
+[sampling]
+	#Milliseconds between render-thread stack samples. 5 is a good balance; 1 sees very short
+	#stalls and costs noticeably more; 10 is nearly free but misses one-frame spikes.
+	#Range: 1 ~ 1000
+	intervalMillis = 5
+	#Also time the integrated server tick, its entities and its block entities.
+	profileServer = true
+
+#Java Flight Recorder: allocation by mod, lock waits, file I/O and class loading on the render
+#thread, safepoints, and CPU on background threads. This explains stutters a CPU sampler cannot.
+[jfr]
+	enabled = true
+	#Start Flight Recorder once while the game loads, so the first recording starts without a pause.
+	#Off by default: on Java 17, starting it even once makes every later garbage collector remark
+	#pause about 15 ms longer for the rest of the session.
+	warmUp = false
+	#CPU samples for every thread, taken by the JVM itself. Used for background threads and
+	#the launch report; the render thread uses the denser stack sampler above.
+	executionSamples = true
+	#Which mod allocates what, and from where. The usual root cause of GC stutter.
+	allocation = true
+	#Contended locks on the render and server thread: another thread holding a lock they need.
+	locks = true
+	#File reads and writes on the render and server thread.
+	io = true
+	#First-time class loading, which stalls the render thread the first time a code path runs.
+	classLoading = true
+	#Safepoints and VM operations: the time every thread spends stopped, invisible to samplers.
+	safepoints = true
+	#Record where exceptions are thrown. The rate is always measured; turn this on when the
+	#report says exceptions are frequent and you want to know who throws them.
+	exceptions = false
+	#Ignore lock, I/O and class-load events shorter than this. 0 records everything and costs more.
+	#Range: 0 ~ 1000
+	thresholdMillis = 1
+	#Milliseconds between JVM CPU samples across all threads.
+	#Range: 1 ~ 1000
+	executionSampleMillis = 10
+	#Allocation sample rate, in JFR throttle syntax. Higher sees more sites and costs more.
+	allocationThrottle = "300/s"
+

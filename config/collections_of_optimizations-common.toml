@@ -25,6 +25,8 @@
 	threadSafeCaches = true
 	#Answer other mods' capability questions on living entities without looking up the entity's curio slots first. Every time any mod asks any living entity for any capability, Curios is asked too, and before it even checks whether the question is about its own inventory it looks up the slot layout for that entity type. For every capability that is not the Curios inventory the answer is always nothing, whether the entity has slots or not. With this on that same nothing comes back straight away, and questions about the Curios inventory go through the normal lookup. Turn it off for stock behaviour.
 	skipForeignCapabilityLookup = true
+	#Keep a mob's set of worn curios until its curio inventory actually changes instead of rebuilding it every tick. Zombies, skeletons and other mobs that Artifacts gives curio slots to had the set rebuilt on every tick. Players still rebuild every tick.
+	lastingMobPresence = true
 
 #Artifacts patches.
 [artifacts]
@@ -62,6 +64,8 @@
 	leanLogScan = true
 	#Keep the boat plate log list instead of rescanning the whole item registry on every result lookup. Rebuilt whenever tags reload.
 	cacheLogItems = true
+	#Display entities download each player skin twice, the second time on the render thread while you join a world. Keep the first download in memory so the render thread only decodes it. Client.
+	reuseSkinDownload = true
 
 #Better Combat patches.
 [bettercombat]
@@ -74,6 +78,12 @@
 [citadel]
 	#Draw Citadel model boxes (Alex's Mobs, Alex's Caves and every other Citadel model) through Embeddium's bulk vertex writer, the same path Embeddium gives vanilla models. Stock allocates a vector per quad and per vertex and pushes every vertex through the per-vertex BufferBuilder path, which is several times slower and much slower again with a shader pack.
 	fastModelRender = true
+	#Stop Citadel firing an event for every water block the chunk builder meshes. Citadel builds a new event object and sends it through the whole Forge event bus every time the game asks which render layer a fluid block goes in, so a mod could swap it. In this pack only Alex's Mobs listens, and it only ever changes lava while you have Lava Vision. With this on the event still fires for lava exactly as before, but is skipped for every other fluid while Alex's Mobs is the only listener. If any other mod starts listening it fires for everything again. Client side only. Turn it off for stock behaviour.
+	skipNonLavaFluidRenderEvent = true
+	#Send Citadel's animation and entity data updates only to the players that can see the mob, instead of to every player on the server. A player who does not have the mob loaded ignored them anyway. Server.
+	trackingOnlyBroadcast = true
+	#Cap Citadel's pathfinding queue at 256 waiting jobs. Stock lets it grow without limit when many Alex's Mobs and Alex's Caves mobs ask for paths at once, so the paths that finally arrive are minutes old. A mob whose job is refused gets no new path for a second, then asks again. The search itself, including its node limit, is untouched. Server.
+	boundedPathQueue = true
 
 #CoFH Core patches.
 [cofh]
@@ -89,6 +99,12 @@
 	bigOutlinePickInterval = 5
 	#Build the collision boxes of Create contraptions and trains in one pass. Stock adds every block's shape to the running total one block at a time, and each addition rebuilds everything before it, so a few hundred blocks cost seconds of background work and a large pile of garbage every time a contraption is assembled, loaded or changed. With this on the same block shapes are gathered in the same order and merged in a single pass, giving the same list of boxes in the same order, and anything unusual, such as two edges a hair apart, falls back to Create's own code. Only applies to the Create version it was checked against. Turn it off for stock behaviour.
 	singlePassContraptionCollision = true
+	#Free each contraption's client render world when the contraption goes away. Every moving contraption the client renders gets its own small copy of a world, and Flywheel builds a visualization manager for it the moment a block entity is placed in that copy. Flywheel only lets go of a manager when its world unloads, and these copies never unload, so every contraption you have ever seen stays in memory with its blocks, its block entities, the real world it points to and the manager's buffers, until the next resource reload. With this on the copy is treated as unloaded when its contraption entity leaves the client, which is exactly what Flywheel does for a real world. Client.
+	releaseContraptionRenderLevels = true
+	#Skip the behaviours of a Create block that have nothing to tick. Every tick every Create machine, shaft and cog walks all of its behaviours and calls their tick, and for most behaviours that tick only counts down a timer that leads to nothing because they never react to it. With this on only behaviours that actually do something on tick or on their slow tick are called, in the same order; the rest are skipped. Both sides.
+	skipIdleBehaviourTicks = true
+	#Create works out its wood cutting recipes by checking every item in the game against a few patterns, on the main thread, every time a world is opened. The answer only depends on which items exist, so work it out once in the background when loading finishes and reuse it.
+	cacheRuntimeData = true
 
 #XaeroLib patches.
 [xaerolib]
@@ -96,6 +112,8 @@
 	cacheConfigProfile = true
 	#Answer the server-enforcement check once per client tick. Stock runs a second full config read inside every config read.
 	cacheEnforcementCheck = true
+	#Keep the map colour Xaero's minimap and world map work out for each block texture in a small file and reuse it next time. Without it, the first time each kind of block shows up in a session the map reads that block's texture out of its mod file on the render thread, a few milliseconds each, which is a stutter when you walk into a new structure. The file starts over by itself when mods or resource packs change.
+	persistBlockColors = true
 
 #Xaero's World Map patches.
 [xaeroworldmap]
@@ -117,6 +135,22 @@
 	orphanUploadPbo = true
 	#Open Xaero's World Map reflected fields once instead of paying the access check on every read. Stock reads the per-chunk clean flag through an unopened Field for every chunk it writes, and toggles setAccessible on and off around every scheduled task queue read.
 	openReflectedFields = true
+	#Give new map tiles a shared empty height table and make each tile its own copy only when a height is first written. The map writer makes tiles for every chunk around you before it knows the chunk can be drawn, and each one used to allocate two 8 KB height tables straight away, which at high render distance was over 100 MB per second of garbage on the render thread. Tiles that get drawn behave exactly as before. Takes effect on the next launch.
+	lazyTileHeights = true
+	#Skip the world map's texture upload benchmark. For the first few hundred map texture uploads of every launch, of each of seven kinds, Xaero's World Map waits for the graphics card to finish all queued work twice per upload just to time it, and the timings are only ever shown in a debug line. Each wait stalls the frame for as long as the card takes to drain, which is what made the map stutter while you explore early in a session. Uploads themselves are unchanged. Client.
+	skipUploadBenchmark = true
+	#Mark a map region's other cave layers as outdated once per frame instead of once for every chunk written into it. In singleplayer every region is world save data, so stock looks up and flags the same region in every loaded cave layer for each chunk the map writer visits, which is about half of the writer's render thread time and grows with every cave depth you have mapped. The flags only ever get set, so the map is identical. Client.
+	markLayersOnce = true
+	#A block change, a light update or a chunk loading or unloading made the map redraw that chunk and all eight around it on the render thread. The map does not read across chunk borders, so only the chunk that changed is redrawn. Looks the same. Client.
+	markOnlyChangedChunk = true
+	#Every chunk that loads made the map work out the colour of all 4096 pixels of its 4x4 chunk square again on the render thread. A square that keeps changing is redrawn at most this often in milliseconds, so freshly explored land can take that long to show up on the map. 0 disables. Client.
+	#Range: 0 ~ 10000
+	tileRefreshMillis = 1500
+	#How many already mapped chunks the map writer may walk past per millisecond. Stock keeps walking through every loaded chunk until it finds one to update or has used 8.7 % of the frame, so with a large loaded area it always takes that 8.7 %, even standing still. 16 still visits 4000 loaded chunks four times a second. The world map screen is never limited. 0 restores the stock behaviour. Client.
+	#Range: 0 ~ 10000
+	skippedChunksPerMilli = 16
+	#Only write chunks inside your render distance into the world map. In singleplayer Xaero ignores its own writing distance and maps everything the game keeps loaded, so with CheapRD far terrain the writer walks four times the area and takes its full frame share all the time. Far chunks still get mapped once you get closer. The world map screen is never limited. Client.
+	writeWithinRenderDistance = true
 
 #GeckoLib patches.
 [geckolib]
@@ -135,6 +169,10 @@
 	#Let mobs that are only a few pixels tall on your screen redo their animation once per game tick instead of on every frame. 0 turns this off, which is the default. Any other number is the on screen height in pixels below which a mob counts as small, worked out from its size, its distance, your field of view, zoom and window height, so it follows spyglasses and resolution instead of a fixed block distance. 24 is about where a two block tall mob sits at 60 blocks at 1080p. A small mob reuses its own pose from earlier in the same tick, never another mob's, so nothing ever pops into the wrong pose, and it moves on to the next pose as soon as the next tick starts, so it is at most one tick behind. Bosses, players, the entity you are looking through, anything riding or being ridden, mobs in the middle of an animation change or a triggered animation, and animations with sound, particle or script keyframes are always animated every frame, so no sound or effect is ever skipped. Head turning and other per frame tweaks a mod adds on top still run every frame. This is the useful part of GeckoLib Animation Optimizer done without its bug where distant mobs of the same kind borrow each other's poses, and it stands down if that mod is installed.
 	#Range: 0 ~ 256
 	holdDistantPosePixels = 0
+	#Write each GeckoLib cube's vertices straight into the render buffer in one batch through Embeddium's vertex writer, instead of one vertex call per corner. Renderers that change how a quad is written keep their own path.
+	fastCubeWrite = true
+	#Keep one copy of equal keyframe data instead of one per keyframe. GeckoLib reads every keyframe of every animation file into its own objects: a number object per axis, a keyframe object per axis and an empty easing list per keyframe. A big pack ends up with over two million of each, most of them equal (zero, the same angle, the same step), and all of it stays in memory for the whole session, which makes the collector start its cleanup cycles sooner. With this on equal numbers and equal keyframes without easing arguments are created once and shared while animation files load. They are never changed after loading, so every pose is what it was. The lookup tables are dropped a few seconds after loading ends. Client.
+	shareAnimationData = true
 
 #Saint's Dragons patches.
 [saintsdragons]
@@ -155,6 +193,12 @@
 	singleBufferLookup = true
 	#End only the render layers that were actually drawn into instead of walking every fixed buffer on each flush.
 	skipIdleLayers = true
+	#Reuse the small buffer lists ImmediatelyFast keeps for each mob and item texture instead of building new ones every frame. Every texture that is not one of the fixed render layers gets a fresh list when something draws with it and the list is thrown away when the batch is drawn, which in a village or a structure full of mobs is tens of megabytes of garbage per second and more frequent garbage collection pauses. With this on a drawn list is emptied and kept for the next texture, the draw order stays exactly the same. Client. Turn it off for stock behaviour.
+	reuseFallbackSets = true
+	#Remember the draw order of each batched layer instead of working it out again inside the sort every time a batch is drawn. The order only depends on the layer's texture and name, which never change, and working it out cut texture paths into new strings, so drawing the batched entities of a busy scene made megabytes of garbage a second. Same order as before.
+	memoLayerOrder = true
+	#Hand out spare batch buffers from where the last one was found instead of walking the whole pool from the start every time. Each mob texture drawn in a frame takes its own buffer from the pool, and every request stepped over all the buffers already handed out that frame, so a fight with many mob types spent more time searching the pool the more it had already drawn. Same buffers, same cleanup. Client.
+	poolCursor = true
 
 #ModernFix patches.
 [modernfix]
@@ -190,6 +234,14 @@
 	cacheNbtPerTick = true
 	#Stop the animation expression parser throwing a stack trace for every variable name it reads. Each piece of an animation expression in a model file, a bone angle formula, a condition, a variable, is first handed to the number parser, and anything that is not a number, which is nearly every name like head_rx or is_hurt, makes it throw a NumberFormatException that the parser catches to learn that the piece is a variable. A model pack with a few hundred animated models builds hundreds of thousands of those at launch, each one copying the loading thread's deep call stack. With this on a piece is only handed to the real number parser when its first character, after any spaces and sign, could start a number at all, which are a digit, a dot, or the N and I of NaN and Infinity, and everything else gets one shared exception with no stack that the same catch block handles in the same way. Every number the real parser accepts, including 1f, .5, hex floats, NaN and Infinity, still goes through it unchanged. Client.
 	parseTokensWithoutExceptions = true
+	#Compile the handful of regular expressions EMF checks every animation variable against once instead of on every check, and walk animation text with a plain character loop instead of a stream, while models load.
+	compiledPatterns = true
+	#Answer the misses of the model file existence check from the list EMF already made. EMF lists every model file under emf/cem and optifine/cem once per resource reload, but for every file that is not in that list it still asked each resource pack in turn, hundreds of packs on disk, whether the file exists, and nearly every such question is a miss. With this on those misses are answered from the list, and files are found exactly as before. Client.
+	indexedResourceExists = true
+	#Keep each compiled animation class EMF makes and hand the same class back whenever a model with the same animations is built again. EMF turns the animation formulas of every animated model into a small class with its own class loader each time that model is built, and models are built again at runtime, for example statues and other blocks or mobs that make a fresh model. Every rebuilt model left a dead class behind, and each time the garbage collector found a dead class it had to sweep the whole compiled code cache during its remark pause, which turned a 35 ms pause into a 70 ms freeze every minute or so. With this on the bytes of each new animation class are compared with the classes already made and an identical class is reused, so no animation class ever dies and the remark pause stays short. Animations run the same code as before. Client.
+	reuseCompiledAnimations = true
+	#Write the boxes of resource pack mob models straight into the vertex buffer the way Embeddium already does for vanilla models. EMF replaces the models of most vanilla mobs and moved every corner of every box three times over through the slow path. Looks the same. Client.
+	fastModelRender = true
 
 #Shoulder Surfing Reloaded patches.
 [shouldersurfing]
@@ -244,6 +296,10 @@
 	#Maximum times per second the minimap redraws its map contents. Anything below the client frame rate leaves a visibly stale minimap, so this is off by default. 0 restores the stock every frame behaviour. Client.
 	#Range: 0 ~ 260
 	renderFpsCap = 0
+	#Rebuild the radar entity lists right after the frame that holds the client tick instead of inside the tick. Sorting every loaded entity into its radar category is one of the larger parts of the client tick near villages and farms, and the tick frame is the slow one. The lists are rebuilt from the same tick, one frame later. Client.
+	deferRadarUpdate = true
+	#Skip the radar entity lists while the minimap is hidden and no screen is open. The radar sorts every loaded entity into its categories each tick, and with the minimap turned off nothing reads the result. The world map still gets them while it is open. Client.
+	skipHiddenRadar = true
 
 #Xaero's + Waystones compatibility patches.
 [w2w2]
@@ -268,7 +324,7 @@
 [terrablender]
 	#Cache TerraBlender's per-block namespace lookup for the duration of a biome.
 	cacheNamespaceRule = true
-	#Give every chunk generation worker its own copy of TerraBlender's region noise cache instead of one cache behind a lock. The lock is taken on every biome region lookup during world generation and sixteen workers fight over it; the cached function is pure, so per thread copies return the same values.
+	#Give every chunk generation worker its own copy of TerraBlender's region noise cache in front of the shared one behind a lock. The lock is taken on every biome region lookup during world generation and sixteen workers fight over it. Values missing from a worker's copy still come from the shared cache, because working them out uses each layer's shared random state and must stay under the lock.
 	threadLocalAreaCache = true
 	#Build a TerraBlender namespace's surface rules only when a chunk first needs them. For every chunk's surface pass TerraBlender builds the full surface rule tree of every mod that registered surface rules, hundreds of objects each, although a chunk usually only ever reaches one or two of them. With this on, a namespace whose rules are made only of vanilla rule types is built the first time a block in that chunk actually asks for it, with the very same call. Vanilla's rule conditions work out their answer from the chunk's current position whenever they are first asked, so building them later gives the same blocks. A namespace containing any other mod's rule types is built up front as before, and if any other mod changes the vanilla rule classes this patch has not checked, everything is built up front and the log says why once. Turn it off for stock behaviour.
 	lazyNamespaceRules = true
@@ -332,6 +388,8 @@
 	skipUnwatchedEffectSync = true
 	#Skip the 50 block miracle blight particle scan, run twice every client tick, while no entity anywhere is miracle blighted. Client.
 	skipIdleBlightScan = true
+	#Only send that capability sync packet for the four effects Brutality tracks (miracle blight, enraged, the void, light bound). Every other effect added, removed or expired on anything, including the ones curios refresh on players every tick, used to broadcast the entity's whole Brutality data to every player.
+	effectSyncOwnEffectsOnly = true
 
 #Mutant Monsters patches.
 [mutantmonsters]
@@ -468,6 +526,8 @@
 	pruneAngeredGuardians = true
 	#Answer SuperpositionHandler.hasCurio out of the per tick curio contents already cached for the entity instead of walking the curios inventory again. Every question resolves the curios capability, walks every slot of every slot type and allocates an Optional and a triple, and it is asked dozens of times per player per tick by Enigmatic Legacy and its addons, worst of all by Covenant of the Seven whose twenty odd tick handlers each open with two or three of them, plus another eleven per frame from its two hud overlays. The cached contents are rebuilt whenever the entity ticks and whenever Curios reports an equip, unequip or slot change, so the answer is the same one the walk would have given, except for a curio swapped and asked about again inside the same tick, which is seen on the next tick instead.
 	cachedCurioLookup = true
+	#Enigmatic Legacy walks every item in the game once per creative tab to find its own items each time the tabs are built (world join, JEI start, creative inventory). Group its items by tab once instead. Same items, same order.
+	groupCreativeTabMembers = true
 
 #Traveloptics patches.
 [traveloptics]
@@ -475,6 +535,8 @@
 	leanClimbCurioScan = true
 	#Check that the entity is a spell casting mob before reading its effect map in the Blackout and Casting handlers.
 	leanCastEffectChecks = true
+	#Hand Traveloptics' armour, weapon and mob models the same resource location every time they ask for their model, animation or texture file instead of building and validating a new one on every frame for every piece worn, held or shown. Client.
+	reuseModelLocations = true
 
 #Celestial Enchantments patches.
 [celestialenchantments]
@@ -506,6 +568,11 @@
 	leanWaistWarmerScan = true
 	#Stop the Suspicious Mushroom and Rose of Temptation handlers from attaching an empty ForgeData tag to every entity in the world.
 	skipUnsetPersistentData = true
+	#Skip the Rose of Temptation cleanup that scans every mob within 32 blocks of every player every tick. Each lured mob already clears its own speed boost on its own tick when it runs out.
+	skipRoseCleanupScan = true
+	#Ticks between new paths for mobs lured by the Rose of Temptation. A mob that has lost its path still gets a new one right away. The mod built a fresh path for every lured mob every tick. 1 restores that.
+	#Range: 1 ~ 40
+	roseRepathInterval = 10
 
 #Blood Magic patches.
 [bloodmagic]
@@ -565,6 +632,12 @@
 	cacheModPresence = true
 	#Skip the max posture calculation for mobs with no posture damage. Soulslike Weaponry works out every mob's max posture from its scaled hitbox every tick, but a mob at 0 posture can never break.
 	skipIdlePostureMax = true
+	#Remember that an entity has no despawn timer until the mod sets one, instead of looking it up in the entity's saved data on every tick.
+	rememberNoDespawnTimer = true
+	#Skip Soulslike Weaponry's posture, bleed and frost check for a mob that has none of the three built up. Stock looks up the mob's stats seven times, three entity tags and its saved data on every tick of every living thing. The check still runs in full on the tick where the mod's own frost timer fires, so nothing about the mod changes. Players are never skipped.
+	skipIdleBuildupTick = true
+	#Send a player's max posture, frost buildup and their target's posture bar only when the values change. Stock keeps sending all three to every player, about 70 packets a second each, even when nobody is fighting. The bars show the same values at the same time.
+	sendBarsOnChange = true
 
 #Kind of Nice Weapon patches.
 [konweapon]
@@ -590,6 +663,8 @@
 	disableWaystoneIcons = false
 	#Send the minimap to the GPU in at most four pieces instead of 225 tiny ones, and skip tiles whose picture has not changed. Every time you cross a chunk border or a map region finishes redrawing, the minimap is rebuilt by uploading its 15 by 15 chunk tiles one 16 pixel square at a time, about seven GL calls each, even though neighbouring tiles come from the same region picture and most of them did not change at all. With this on, each run of tiles that comes from one region picture goes up as a single rectangle, and a tile is skipped when the texture already holds exactly that piece of that picture and the region has not been redrawn since. While a region is still being drawn in the background every rebuild uploads it like before, so the minimap and the chunk claim screen look exactly the same, they just cost less. Turn it off for stock behaviour.
 	coalesceMinimapUploads = true
+	#Read a map region file from disk before taking FTB Chunks' one shared map lock, not while holding it. The minimap on your screen takes that same lock every frame, so each region read (about 100 ms of unzipping five pictures) froze the game, four or more times right after joining a world and again whenever you reach a new region. The finished data is handed over under the lock, and if two threads read the same region at once the first one wins.
+	readOutsideLock = true
 
 #Regions Unexplored patches.
 [regionsunexplored]
@@ -609,6 +684,8 @@
 	skipEmptyLookup = true
 	#Skip Cable Facades' recursion guard when no facade can exist. Cable Facades hooks six of the hottest block state methods, the shape, collision shape, occlusion shape, light block, skylight and solid render checks, and every call first reads and writes a thread local recursion guard before it even looks for a facade. Those methods run for every block of every chunk mesh and every light update, on every meshing thread. On the client, when no facade has ever been placed or received, the facade lookup can only come back empty, so with this on the guard reads as already held and the hook returns straight away, which is the same result the full path gives. Server worlds keep the full path, and the moment the client sees any facade every hook goes back to the full path too.
 	skipGuardWhenEmpty = true
+	#Answer a facade lookup on a server level with a single read once the level has no facades at all. The skipGuardWhenEmpty patch only covers the client, so the server side still read and wrote a thread local recursion guard and built a chunk position for every shape, light and collision question, from block ticks, mob movement and light updates, before finding there was nothing there. With this on, the facade data of the level is remembered, and while it holds no facade the question is answered right away with the vanilla result. As soon as any facade is added the full path is used again.
+	cacheServerFacadeData = true
 
 #Tooltip Overhaul patches.
 [tooltipoverhaul]
@@ -619,6 +696,8 @@
 [endinglibrary]
 	#Skip building the capability name fallback on every camera capability lookup when the registered capability is already resolved.
 	leanCameraCapLookup = true
+	#Run Ending Library's forced entity capability tick without a lambda per capability. For every entity on every level tick Ending Library walks all of the entity's auto capabilities and hands each one a new capturing lambda, although only capabilities that can force a tick matter. With this on, the capabilities are walked in the same order with a plain loop and only the present ones that can force a tick are called, with the same entity, so every forced tick still happens exactly as before.
+	inlineForceTick = true
 
 #Punchy patches.
 [punchy]
@@ -638,6 +717,8 @@
 	memoAnimationMerge = true
 	#Remember whether an item is a spear by its class and by its registry name instead of lowercasing both names every time Punchy picks a tool kind. Client.
 	memoSpearChecks = true
+	#Remember Punchy's item blacklist answer for the exact stack in each hand, and its spear charge check for each animation type. With TaCZ installed the per-item memo above stays off because guns are matched by their data, so Punchy rebuilt the key list, cut strings and compiled wildcard patterns for both hands every frame. The answer is reused only while the same stack with the same data is held.
+	cacheBlacklistMatch = true
 
 #L2 Hostility patches.
 [l2hostility]
@@ -645,6 +726,8 @@
 	skipTraitlessCapLookup = true
 	#Make L2 Hostility's curio item check do only the work its answer needs. Every Fallen Traits relic hook, the trait items and many L2 items ask whether an entity wears a given curio, often around ten times per combat hit. Each ask resolved the curio inventory three times, ran a full first match search whose result was thrown away, and built a new tag key for every slot type it walked. With this on the inventory is resolved once, the unused search is skipped and each slot type's tag key is built once and reused. The answer is the same. Turn it off for stock behaviour.
 	leanCurioItemCheck = true
+	#Ray trace the player's line of sight to a mob once per game tick for L2Hostility's level and trait name plate, instead of once per mob per frame.
+	namePlateSightPerTick = true
 
 #Ice and Fire patches.
 [iceandfire]
@@ -745,6 +828,8 @@
 	memoClimateSample = true
 	#Remember which Elysium sound transformer applies to each block. Elysium searched its whole transformer registry with a fresh stream every time any block was asked for its sound, which happens constantly while chunks are meshed and entities walk. The answer is worked out again after a world change or a tag reload.
 	cacheSoundTransformers = true
+	#With TerraBlender installed, ElysiumAPI works out every overworld and nether biome lookup itself to see whether one of its biome replacers applies, and when none does it lets the lookup carry on, so TerraBlender works out the same biome a second time: the climate sample, the region choice and the biome tree search all run twice. ElysiumAPI also asked the mod loader whether TerraBlender is installed, copied its replacer registry into a new list and built a new random generator and set on every lookup. With this on the biome is worked out once, with the same TerraBlender call, and handed back directly, and the replacers are checked without the throwaway objects. Same biomes, same replacements. Server.
+	resolveBiomeOnce = true
 
 #Balm patches.
 [balm]
@@ -768,6 +853,12 @@
 	memoInteractionBoxScales = true
 	#Let Pehkui keep its already existing per tick scale cache on the client too. Pehkui only fills that cache on the server, so every client side scale read walks the whole modifier chain again. WARNING: if a mod changes an entity's scale without going through Pehkui's own setters, the visual size can lag by one tick. Turn this off if you see entities stuck at the wrong size.
 	cacheClientScales = true
+	#Walk a fixed copy of the scale type list when every entity ticks its scales, instead of stepping through the linked nodes of the registry map for every entity on every tick. Same types, same order. The copy is rebuilt if the number of scale types changes.
+	snapshotTickTypes = true
+	#When a scale is not changing, return it as it is instead of working out the in-between value of a change that is not happening. Every entity drawn asks for its model width and height scale with the frame's partial tick every frame, and each ask ran the easing function with a boxed float and an Optional even for a mob that was never resized. The value returned is the same number.
+	steadyBaseScale = true
+	#Keep every built in scale type in Pehkui's per entity lookup array. Pehkui only does that for 9 of them, so every other scale read locks a synchronized map, for every entity, every tick, on both sides.
+	cacheEveryScaleType = true
 
 #Relics patches.
 [relics]
@@ -804,6 +895,8 @@
 [morehitboxes]
 	#Skip More Hitboxes' multipart pass over the result of every entity box query when the result holds no multipart. The pass allocates a hash set and re-tests the predicate for each hit, and almost every query returns none.
 	skipAbsentMultiPartFilter = true
+	#More Hitboxes walks every multipart mob in the world on every typed entity search and ran a slow list scan before the cheap box check. Check the box first, so the list scan only runs for parts that are actually inside the search.
+	boxFirstPartQuery = true
 
 #Tons Of Enchants patches.
 [tonsofenchants]
@@ -832,6 +925,8 @@
 	oneRangeCheck = true
 	#Skip the blocked chest and sitting cat check for a chest ticker whose chest is not underwater.
 	dryChestTicker = true
+	#Run the Subtle Effects entity and block tickers right after the frame that holds the client tick instead of inside the tick. They only spawn particles and sounds, see the same world state and still run exactly once per tick, at most one frame later. Client.
+	deferTickers = true
 
 #Ars Energistique patches.
 [arseng]
@@ -849,6 +944,8 @@
 [quark]
 	#Stop attaching a persistent data compound to every animal in the world.
 	skipPigLitterTagChurn = true
+	#Do not give every item stack its own empty map. Quark adds a field to every item stack that holds the attribute lines it captured for its tooltips, and fills it with a new HashMap when the stack is created. Only a stack whose tooltip is being drawn ever uses it, and the tooltip code replaces the map with a fresh one first. A big pack keeps over 700,000 item stacks alive (recipes, loot tables, quest and recipe viewers), so that is 700,000 empty maps, plus one more for every stack the game copies. With this on the map is only created when Quark first asks for it. Tooltips are what they were.
+	lazyCapturedAttributes = true
 
 #Zeta patches. Zeta is Quark's module and event framework.
 [zeta]
@@ -856,6 +953,8 @@
 	leanStructureReplacement = true
 	#Build one Zeta event wrapper per dispatch instead of one per listener.
 	shareEventWrappers = true
+	#Quark's big stone clusters and underground styles visit every cluster source in the surrounding five by five chunks for every chunk generated, and for each one read the block and run its replace rules for every block of the chunk across the cluster's height, before checking whether the block is inside the cluster's ellipsoid at all. Most sources cannot reach the chunk and most of the box is outside the ellipsoid. Skip a chunk outright when even its closest column is outside the ellipsoid, and check the ellipsoid first for the rest, with the same arithmetic, so the block read only happens where the cluster can reach. Everything inside keeps the original order, so the same blocks are placed.
+	clusterBoundsFirst = true
 
 #Dungeon Crawl patches.
 [dungeoncrawl]
@@ -882,6 +981,10 @@
 	memoCurioFilter = true
 	#Run the camera shake entity scan once per tick instead of once per frame. Client.
 	cacheShakeScan = true
+	#Find the mobs with an enchanting tether once per tick instead of every frame. Goety walks every entity in the world and looks up each one's enchanter every frame to draw tether beams that almost never exist. A tether that starts this tick shows up on the next one. Client.
+	tickListEnchantBeams = true
+	#Look for a servant's owner in the servant's own dimension first. The stock lookup walks every loaded dimension in a fixed order, several times per servant per tick, so with 25 dimensions a servant next to its owner in the Nether still asked the other dimensions first.
+	sameLevelOwnerLookup = true
 
 #L_Ender's Cataclysm patches.
 [cataclysm]
@@ -951,11 +1054,15 @@
 [eeeabsmobs]
 	#Run the camera shake entity scan once per tick instead of once per frame. Client.
 	cacheShakeScan = true
+	#Look each EEEAB's Mobs capability up once instead of twice. Every living entity asks for four of them each tick on both sides, and each lookup walks every capability attached to the entity.
+	singleCapabilityLookup = true
 
 #From The Shadows patches.
 [fromtheshadows]
 	#Run the camera shake entity scan once per tick instead of once per frame. Client.
 	cacheShakeScan = true
+	#Skip From The Shadows' per tick armor handler for entities that are not wearing a plague doctor mask. For every living entity every tick the handler built two lists, walked the hand and armor slots and compared the armor against the mask, and everything it does after that, curing a harmful effect, removing the plague and wearing the mask down, only happens while a mask is worn. With this on, an entity with no mask piece in any armor slot skips the handler, which is exactly what the handler would have done anyway.
+	skipUnmaskedTick = true
 
 #GTBCS Spell Lib patches.
 [gtbcs]
@@ -1048,6 +1155,8 @@
 	releaseLevelMaps = true
 	#Skip the crow crop-circling and pumpkin-avoid block scans (up to 67k block reads each) when no chunk section in range can hold a matching block.
 	crowScanPrecheck = true
+	#Send the multipart hurt and visual flag updates only to the players that can see the mob, instead of to every player on the server. Server.
+	trackingOnlyBroadcast = true
 
 #Alex's Caves patches.
 [alexscaves]
@@ -1059,6 +1168,22 @@
 	cacheShakeScan = true
 	#Find nearby attracting and repelling magnets with one point of interest search instead of two for every magnetic entity on every tick. Server.
 	singleMagnetQuery = true
+	#Look up the biomes around the camera once per tick for Alex's Caves' sky, fog and light colours. It asked for the same 216 biome spots six times every tick, one round per colour. The colours come out exactly the same. Client.
+	biomeSampleTickCache = true
+	#Alex's Caves replaces the whole entity movement collision step to add magnet block collisions, which also throws away Radium's faster entity collision lookup. Every moving entity then checks every nearby entity, item drops included, on both client and server. Keep Alex's Caves' step but ask Radium for the entity collisions, the same way Radium does for unmodified movement. Same collisions, far fewer entity checks.
+	radiumEntityCollisions = true
+	#When every cave biome is set to disabled_completely in alexscaves_biome_generation, skip Alex's Caves' cave biome placement check on every biome lookup in every dimension. It can never place anything then. Worldgen.
+	skipDisabledBiomeHook = true
+	#Skip Alex's Caves' cave biome placement check on every biome lookup in dimensions that none of the alexscaves_biome_generation files list under dimensions. It can never place a cave biome there, and it was taking about a quarter of the worldgen time in space dimensions like the Moon. Worldgen.
+	skipUnlistedDimensionHook = true
+	#Send the effect visual and held item updates only to the players that can see the entity, instead of to every player on the server. Cave map updates and everything else still go to everyone. Server.
+	trackingOnlyBroadcast = true
+	#Tremorsaurus, Tremorzilla and Luxtructosaurus roars look for every living thing around them on every tick of the roar. Reuse that list for up to three ticks, and look again on the tick the roar stops mobs' movement. Mobs that walk into range are scared up to three ticks later, and removed ones are skipped. Server.
+	scareScanReuse = true
+	#End a cave map search right away when its biome is disabled_completely and the map is used outside the Alex's Caves dimensions, instead of sampling up to cave_map_search_attempts spots that can never match. Server.
+	skipDeadCaveMaps = true
+	#With Dimensions of Alex's Caves installed, underground cabin chests keep rolling cave tablet and cave book loot for every cave, even the ones disabled_completely in the overworld, since the caves are still reachable through their dimensions.
+	cabinLootWithDimensions = true
 
 #Architectury API patches.
 [architectury]
@@ -1199,6 +1324,155 @@
 	deferBlockedTickContainers = true
 	#Structure placement keeps asking the world generator how high the ground is at a column, and every answer builds a small slice of terrain over the full world height, which costs one to four milliseconds. The same column is often asked again, from a different worker thread or for another structure. With this on, each world generator remembers the last 32768 answers for its seed and height range and returns them instead of building the slice again. The answer only depends on the generator, the seed, the column and the height range, so it is the same number. Turn it off for stock behaviour.
 	shareColumnHeights = true
+	#When a world is opened Forge re-applies the registry ids saved in it and rebuilds every registry, even when the ids are exactly the ones the game already uses. Skip that when every saved id, alias and owner matches the running game. Anything different takes the normal path.
+	skipIdenticalRegistrySnapshot = true
+	#Build the biome lookup trees TerraBlender and vanilla make on every world load with each node's sort keys worked out once instead of on every comparison. The trees come out identical.
+	fastBiomeTreeSort = true
+	#Search the biome lookup trees from flat number arrays instead of walking linked node objects. Same visiting order and same answers as vanilla, every tree checks itself against the vanilla search when it is built and keeps the vanilla search if they ever disagree.
+	flatBiomeSearch = true
+	#Reuse one random number generator per thread for the surface rules' gradient bands (the bedrock, deepslate and similar fades). Vanilla builds a new generator, three objects, for every block it checks there, only to read one number from it. The reused one is reseeded the same way and gives the same number, checked against vanilla at startup.
+	reuseGradientRandom = true
+	#Let a closed world's biome data go. Every biome lookup tree remembers, for each thread, the last biome it found, and that memory holds the biome, which reaches the whole world generation registry of its world. The game's worker threads outlive the world, so after you close a singleplayer world they keep its registries in memory until they happen to look up a biome again. With this on the memory points at the biome weakly. A tree holds all of its biomes, so while the tree can still be searched the memory is never cleared and every lookup starts from the same biome as before, ties included; once the tree is gone the biome and its registries can be freed. Takes effect for trees built after the config loads.
+	weakBiomeSearchSlot = true
+	#Packs whose overworld or nether keeps its biome list inside level.dat (thousands of entries in big packs) encode that whole list again on the server thread at every autosave, /save and world close, entry by entry through the game's codecs. While the list is the very same list holding the very same entries, written against the same biome registry, hand back a copy of the encoding made at the last save instead. The first two reuses are also encoded fresh and compared, and any difference turns this off for good, so level.dat holds exactly the same data. Server.
+	reuseBiomeListEncoding = true
+	#Forge grows each registry's holder list by exactly one slot per registered entry, copying the whole list every time. Grow it in bigger steps instead. The list holds the same entries, only its spare room differs.
+	geometricHolderGrowth = true
+	#After each registry is filled at startup Forge refreshes every registry object reference in the game just to update the ones for that registry. Keep them sorted by registry so each refresh only touches its own. References Forge cannot place are still refreshed every time.
+	indexedObjectHolders = true
+	#A loading chunk asked for the same sections around it to be redrawn about 1600 times, once for every section of sky light, block light and blocks. Ask once per section. Looks the same. Client.
+	markLoadedChunkOnce = true
+	#When a world is closed, drop the references other mods keep to it (Citadel, Copycats, KubeJS, Opposing Force, Xaero's config library, Simply Swords, Subtle Effects). Without this the last world stays in memory on the title screen and next to the new world after rejoining.
+	releaseClosedWorld = true
+	#Goety Awaken looks for its Nameless One boss around the player in every fog and level render pass. Look once per tick instead.
+	goetyAwakenBossScanOncePerTick = true
+	#Almost Unified compares every unified recipe with every recipe of the same type on each data pack load to find duplicates. Only compare recipes whose compared fields are the same, the duplicates found are identical.
+	almostUnifiedGroupedDuplicateCheck = true
+	#KubeJS walks every file in kubejs/data for each folder a data pack load lists. Look the files up in a sorted index instead.
+	kubejsIndexedGeneratedPack = true
+	#Recipe filters like {input: [...]} test every listed item against every ingredient of every recipe. For plain ingredients look each ingredient item up in a set of the listed items instead. Same matches.
+	kubejsIngredientMatchItemSet = true
+	#Skip the KubeJS file probes. While the game starts KubeJS opens every file in kubejs/assets and kubejs/data one by one only to warn about upper case letters or odd characters in their names, and when a world loads it opens every file in kubejs/data again just to ask whether it can be read, both times on a single thread while the game waits. With a few thousand files that is several seconds each time, far more with an antivirus that scans every opened file. With this on both probes are skipped; the files are still read exactly as before when the data loads, and a file that cannot be read is still reported then. Only the file name warnings are gone.
+	kubejsSkipFileNameScan = true
+	#Immersive Aircraft searches for aircraft around every aimed ray (the crosshair every frame, every flying projectile every tick). Skip that search while the world has no aircraft loaded.
+	immersiveAircraftSkipEmptyVehicleSearch = true
+	#Every frame the game blends the glowing-outline image over the whole screen, even when nothing glows and the image is still fully transparent from its clear. That changes no pixel but still costs the GPU a full-screen pass. Skip only that one draw call when the image was cleared to fully transparent and nothing has bound it since. Every GL state change around the draw still happens, so the screen and the GL state are exactly what they would have been. Steps aside while a shader pack is in use. Client.
+	skipEmptyOutlineOverlay = true
+	#Answer folder listings of a mod jar (every tag, recipe, loot table and model folder, on every data pack load and resource reload) from its file index instead of walking the jar again. The index is kept for the whole session, Forge makes new pack objects for every load. Needs indexModFiles.
+	indexModFileListing = true
+	#Answer whether a feature may grow in a biome from the biomes of the chunk sections around it. The exact biome, which hashes eight corners, is only looked up where those biomes disagree. Same answer. Needs placeFeaturesWithoutStreams.
+	featureBiomeMasks = true
+	#Move a chunk section to a bigger block palette by translating each palette entry once instead of looking up all 4096 blocks one by one. Same palette and same blocks.
+	copyPalettesByEntry = true
+	#List the distinct blocks or biomes of a chunk section with a bit mask instead of searching a growing array for every entry. Same values in the same order.
+	listPaletteWithMask = true
+	#Check the faces of glow lichen, sculk veins and other multiface blocks with a plain loop instead of building a stream for every check. World generation and block updates of sculk veins run this for every block they touch. Same answer.
+	multifaceWithoutStreams = true
+	#Give every structure piece the same block position objects for the same spots inside the piece instead of a new one per block. Loaded structure pieces hold millions of these, almost all of them repeats, so the pieces take noticeably less memory and loading new ones makes less garbage. Positions read the same.
+	shareTemplatePositions = true
+	#Answer which mod jar holds a file from one lookup across every jar that shares the namespace, instead of asking each jar in turn. Forge puts all mod resources into one pack and checks a file against every mod that ships assets in that namespace, about 150 jars for minecraft, so every texture, model or sound a mod probes for and does not find costs a search in each of them. Entity Texture Features probes a few dozen files the first time it sees a mob texture, which froze the game for 20 to 40 ms when walking into a village. The jar that answers is still asked for the file, so results are the same. Needs indexModFiles.
+	indexDelegatingPacks = true
+	#Build the path of a file inside a zipped resource pack by joining three strings instead of running String.format, which every lookup into every zipped pack did. Same path.
+	fastZipPackPaths = true
+	#Run the slow one-time setup of a few client classes at the title screen instead of in the middle of play. Supplementaries word-wraps its whole Bee Movie easter egg text the first time any of its signs is drawn, which froze the game for about 20 ms when walking up to the first sign. Client.
+	warmHeavyClassInit = true
+	#Skip event listeners that would return straight away. Forge hands every render stage, tick phase and living entity tick to every listener, and most of them open with a check like 'if this is not my stage, return' or 'if this is not a player, return'. Each listener's opening checks are read once from its class file and the bus only calls the listeners those checks let through, in the same order. Listeners from classes another mod patched are always called. Both sides.
+	guardedEvents = true
+	#Skip a short list of tick listeners on the client that only ever do something on the server. Forge posts every living entity tick and player tick on both sides, so a server side mod listener runs for every mob your client ticks too, twenty times a second, even though the first thing it checks deep inside is whether the world is a server world. Each listener on the list was read and does nothing at all on the client, so it is simply not called there. It still runs on the server exactly as before. Needs guardedEvents. Client.
+	skipServerOnlyListenersOnClient = true
+	#Find nearby players and spellcasting mobs for Iron's Spellbooks' per-tick cast particles by walking the client's loaded entity list instead of every entity section in a 128 block box. Same entities, same box test. Client.
+	ironsspellbooksFlatSpellcasterScan = true
+	#Remember which classes the game loads in the first minutes of play and load them again in the background from the title screen on the next launch, until a few seconds into the world. A class that is loaded for the first time while you play stalls the frame or the server tick while mods patch it, which is most of the stutter right after joining. Only loads them, no class is initialised early. The list lives in config/collections_of_optimizations/warm-classes.txt. Client.
+	warmClasses = false
+	#Skip keyframe animations whose weight has faded to nothing. Every keyframe mob runs its walk cycle on every frame scaled by how fast it is moving, and mods that blend idle, sit or sleep animations run every one of them scaled by a fade weight, switched on or not. Neither weight ever gets back to zero once it has been used: it decays until it sticks at the smallest float there is, so a mob that has ever walked works out every bone of its walk animation forever while standing still, on the processor's slow path for tiny numbers, and adds nothing visible. Animations applied with a weight below one millionth are skipped, which moves a bone by less than a ten thousandth of a model pixel. Only animations made purely of the vanilla position, rotation and scale channels are skipped, since those only ever add the weighted value to the part. Client.
+	skipFadedKeyframeAnimations = true
+	#Milliseconds between refreshes of the text on the F3 debug screen. Vanilla rebuilds every line on every frame drawn, which means looking up chunks, entities and the integrated server and formatting dozens of strings, and the mods that add their own lines run again each time too. The text is rebuilt at most this often instead and the last copy is shown in between, so lines from other mods stay and keep updating. The FPS line only changes once a second anyway. 0 rebuilds on every frame. Client.
+	#Range: 0 ~ 1000
+	debugScreenRefreshMs = 100
+	#Give every model part one reusable rotation instead of a new quaternion each time it is posed. Vanilla allocates one per rotated part of every entity model every frame, and Embeddium still runs that code for each part it draws. The quaternion is fully overwritten before use and never kept, so the result is identical. Client.
+	reuseModelPartRotation = true
+	#Villager and zombie villager outfits are drawn as up to three extra passes of the whole villager model (biome, profession, level badge), each walking every bone and transforming every vertex again with the exact same pose. Walk the model once, keep the finished vertices, and copy them into the other outfit textures. Pixels are identical; models from mods that draw bones themselves are detected and left alone.
+	replayVillagerLayers = true
+	#While ticking block entities, ask whether a chunk is block-ticking once per run of block entities in that chunk instead of once per block entity. The answer comes from chunk ticket levels, which only change between ticks, so the result is identical. Big storage rooms and factories tick thousands of block entities per tick, mostly grouped by chunk.
+	memoBlockTickChunk = true
+	#Terrain height lookups (structure placement, meteorites, spawn checks) each build the noise for one 4x4 block cell from scratch, so asking for the 16 columns of the same cell computes the same corner noise 16 times. Keep the last few cells per worker thread and only redo the cheap part per column. Same heights as before.
+	reuseNoiseColumnCells = true
+	#Before letting anyone in, vanilla waits for all 441 spawn chunks to be loaded and ticking, which on a new world means generating them first (10 seconds on a fast PC, much longer on a slow one) and on an existing world means loading them even when nobody stands there. Start once the 7x7 core around spawn is ticking instead; the rest of the spawn chunks keep loading in the background with the same ticket, so spawn chunk farms and anything else that relies on them work exactly as before. Server.
+	earlyStart = true
+	#Remember the biome picked at each biome cell for the noise biome source. While generating, every chunk asks again for the biomes just outside its own edges, which are the edge biomes its neighbours already worked out, and each answer is a full climate sample plus a search over every biome in the pack. Answers come from the same biome source, so biomes are identical.
+	cacheBiomeLookups = true
+	#Raycasts that ignore fluids test each block shape against boxes worked out once per shape, instead of building a fresh list of boxes, moved copies of them and several vectors for every block the ray crosses. Same hit, same point, same face. Needs dryRaycast. Turn it off for stock behaviour.
+	leanRaycast = true
+	#Spread the work of incoming packets over frames instead of doing all of it in one. Vanilla handles every packet that arrived since the last frame before drawing it, so when a batch of chunks lands at a high render distance one frame takes several milliseconds longer than the rest and the game stutters even at a high frame rate. With this on each frame handles packets for about half a millisecond plus a little more for every packet still waiting, so a backlog still clears within a few frames. Packets run in the same order, at most a frame later. Off while the world is still loading. Client.
+	budgetFrameTasks = true
+	#Spread the light setup of newly received chunks over frames the same way. Vanilla turns on the light of up to a tenth of the waiting chunks every frame, and all of them at once when a thousand are waiting, which at a high render distance is the biggest stall when you fly or turn into new terrain. With this on each frame stops after about half a millisecond plus a little more for every chunk still waiting, never doing more than vanilla would. Client.
+	budgetLightPolls = true
+	#Spawn the ambient block particles of a client tick, such as torch smoke, leaf litter, fireflies and dripping water, at the start of the next frame instead of inside the tick. The tick already makes one frame out of every twenty a few milliseconds longer than the rest, which is what makes a high frame rate feel uneven, and the particle scan around the player is one of the larger parts of it. The same scan runs with the same position, at most one frame later. Client.
+	deferAmbientParticles = true
+	#On the client, remember when a block entity Immersive Optimization is slowing down is next allowed to tick and skip it until then, instead of looking it up and asking again every tick. At a high render distance the client holds thousands of ticking block entities and most of them are far enough away to tick only every few ticks, yet each one was visited every tick. They tick on exactly the same ticks as before. Removed block entities leave the list in one pass instead of one shift per removal, at most a second later for far ones. Client.
+	scheduleClientBlockEntities = true
+	#On the server, stop visiting block entities whose chunk is not ticking blocks. With a big render distance most loaded chunks only hold still, yet every block entity in them was looked at every tick just to be told no. They are set aside per chunk and handed back the moment the chunk ticks again (or Immersive Optimization lets it tick), with nothing lost. They can tick in a different order relative to block entities of other chunks than before. Server.
+	parkServerBlockEntities = true
+	#Only look through parked block entities again when the server's list of block ticking chunks has changed, and once a second as a safety net. Which chunks tick blocks only changes when that list changes, so a parked block entity still wakes up on the same tick its chunk starts ticking again, but standing still no longer checks every parked chunk on every tick. Needs parkServerBlockEntities.
+	unparkOnTickingChange = true
+	#Once the server has started, load and link the classes of the mobs that spawn at night (read from every biome's monster spawn list) and the goal classes they create, on a low priority background thread. The first time a mob class is used the game has to verify it and mods patch it while the server tick waits, which showed up as the worst tick of the first night. Only loads classes: nothing is initialised and no mob is ever created. Server.
+	serverMobWarmup = true
+	#Build the mipmaps of the block, item and other atlas sprites on several threads. The game builds them for a whole atlas one sprite after another in a single task while the loading screen waits, which is several seconds of one core with a big pack. Each sprite is still mipmapped exactly as before and the textures come out bit for bit the same, only different sprites are handled at the same time. Client.
+	parallelMipmaps = true
+	#Read the language files (every mod's lang/en_us.json and the selected language) on a background thread while the resources reload, instead of on the main thread once everything else has finished. Same files in the same order, so the translations are identical; if the selected language, the resource packs or the text direction turn out different from what was prepared, or the work is not finished yet, the game reads them the old way. Client.
+	prepareLanguage = true
+	#Write one line to the log for every concentric ring structure set (strongholds and mod copies of them) saying how long its ring positions took to be ready after world generation asked for them, and, if a thread had to wait for them, how long and which thread. Only logs, changes nothing. Server.
+	logRingPositionTiming = true
+	#Strongholds and the mod copies of them make the first chunk that is asked whether it holds one wait for the whole ring list, which on a new world is several seconds of a world generation thread (or the spawn preparation) doing nothing. Each ring position starts from a guess that the biome search can move by at most seven chunks, so a chunk far from every guess is answered at once and a chunk near one waits only for those few positions. The answers are the same as with the whole list; the first answers after the list is ready are checked against it, and if one ever differs the early answers switch themselves off and say so in the log. Server.
+	ringEarlyAnswer = true
+	#Dropped items that lie still on the ground stop running their whole tick. They keep counting down their despawn timer and pickup delay, still merge with neighbours on the same ticks, can be picked up by players and hoppers as usual, and wake up on the same tick as before when the block under them goes, a block appears in them, water or lava reaches them, or anything pushes them. Stacks of items that run their own code every tick are left alone. Server.
+	sleepIdleItems = true
+	#When a lying item falls asleep, merge it once with identical sleeping items within a block of it, by the game's own merge rules (stack size, owner, pickup delay, items that never despawn are left alone). The game only merges items within half a block, so the drops under a farm stay many separate items that every client has to draw. Needs sleepIdleItems. Server.
+	mergeSettledItems = true
+	#Experience orbs that lie still on the ground stop running their whole tick. They keep ageing, wake up for the once a second check that makes them merge and look for a player, and wake up when the block under them goes, or water, lava or a push reaches them. Server.
+	sleepIdleOrbs = true
+	#Arrows stuck in a block stop running their whole tick. They keep their despawn and pickup timers and wake up on the same tick as before when the block they are stuck in changes or they catch fire. Server.
+	sleepIdleArrows = true
+	#Armor stands that stand still and have nothing wrong with them stop running their whole living entity tick. They wake up when a player uses or hits one, when its equipment or data changes, when it is moved, or when the block under it, water or fire changes. Server.
+	sleepIdleArmorStands = true
+	#Spread the client tick of mobs you cannot see over the next few frames instead of doing all of them inside the one frame that runs the tick. The client tick already makes one frame out of every twenty several milliseconds longer than the rest, and with many mobs around most of that is mob ticks, so those frames are the 1% lows. Only mobs that were not drawn on the last frame, such as ones behind you or hidden behind walls, are spread; every mob on screen ticks on time as before, so animations play exactly as without this. Every mob still ticks once per tick, all of them before the next tick starts. The player, the camera, riders and ridden mobs tick as before. Client.
+	spreadEntityTicks = true
+	#When the game runs far faster than a mob's pose needs to change, build each mob's model once every few frames and draw the same model again in between, moved to where the mob and the camera are this frame. At several hundred frames per second most of the frame goes into posing and building the same mobs again and again, and a screen can only show a new pose once per refresh, so each mob is rebuilt at least once per monitor refresh (at least 120 times a second) and only the frames in between reuse it. Below about twice the refresh rate, and with a shader pack, every frame builds every mob as before. Players, leashed or glowing mobs and any mob whose renderer draws outside the shared buffers are always built every frame. Client.
+	reuseEntityMeshes = true
+	#The same as reuseEntityMeshes for block entities with a renderer, such as chests, banners, signs, statues and notice boards: each is built at least once per monitor refresh, and once two builds in a row come out the same it is drawn again from that build on the frames in between. Anything that moves from frame to frame, like a spinning core, an opening chest or a mob spawner, is built every frame. Castles and villages hold hundreds of them, and drawing them is most of what a frame does there. Client.
+	reuseBlockEntityMeshes = true
+	#With reuseEntityMeshes on, a mob shorter than this many pixels on your screen gets a new pose half as often, and one under half this height a third as often. It still moves smoothly every frame; only its limbs and animation step a little less often, which is hard to see at that size. Worked out from the mob's size, its distance, your field of view and window height. Below twice the refresh rate every mob gets a new pose every frame. 0 turns this off. Client.
+	#Range: 0 ~ 2000
+	reuseSmallMobPixels = 120
+	#With spreadEntityTicks on, spread the client ticks of dropped items, experience orbs, arrows and thrown items the same way. Each of these is drawn from values its tick interpolates between, so drawing it exactly where its tick starts it shows the same position, spin and bob. After a fight there can be dozens of drops on the ground, each moving on the client every tick. Client.
+	spreadMoreEntityTicks = true
+	#With spreadEntityTicks on, also spread the client ticks of block entities that have no block entity renderer, such as most machines, over the next few frames. Nothing on screen is drawn from their tick state, so ticking them a frame or two later cannot show; their sounds and particles start a few milliseconds later. Block entities with a renderer, like chests and campfires, tick as before. Client.
+	spreadBlockEntityTicks = true
+	#Run the mods' end-of-client-tick and end-of-player-tick handlers on the client over the next few frames instead of all inside the frame that runs the tick. Over a hundred mods hook the end of the client tick or the player tick, and together they add a millisecond or more to that one frame. The handlers run in the same order as before, each once per tick, and all of them finish before the next tick starts; most run one or two frames, a few milliseconds, later than before. Off by default: some mods advance animation clocks there (Punchy's first-person arms, Create's spinning parts, camera effects), and running them late makes those jitter. Client.
+	spreadClientTickListeners = false
+	#Fancy World Animations draws every swinging lantern and chain in the loaded world from scratch each frame. Write those blocks straight into the block buffer in its own layout, all at once at the end, instead of one quad at a time through the generic model path. The picture is identical. Not used with a shader pack. Client.
+	fastFancyWorldAnimations = true
+	#Fancy World Animations swings every lantern and chain up to 256 blocks away, which costs most of the frame in villages and castles. Lanterns and chains farther than this many blocks are drawn as normal still blocks with the rest of the terrain, which costs nothing per frame; closer ones swing as before. At this distance the swing is about a pixel. 0 swings all of them. Client.
+	#Range: 0 ~ 256
+	fancyWorldAnimationsSwingDistance = 64
+	#Run the next frame's client tick and queued tasks right before the finished frame is handed to the screen instead of right after. Handing over the frame makes the game wait until the graphics card has drawn it, and the tick that followed left the graphics card idle while it ran. Now the tick runs while the card is still drawing, so the wait and the tick overlap. The tick, its order and what it sees are the same; it only starts a fraction of a millisecond earlier. Client.
+	preSwapTicks = true
+	#Hand the finished frame's last drawing commands to the graphics card on their own, right before the frame is shown and right before the client tick that runs there. The driver otherwise keeps them back and sends them together with the request to show the frame, and on AMD cards that left the card waiting at the end of every frame. The picture is exactly the same. Client.
+	flushBeforeSwap = true
+	#Copy the finished picture to the window with the graphics card's own copy instead of drawing it as a full-screen picture with a shader. Only when the picture and the window are the same size, which is the normal case. Same pixels. Client.
+	framebufferBlit = true
+	#Give back the graphics memory of an off-screen picture that a mod threw away without releasing it. Normally that memory stays taken until the game closes. Only frees what the graphics card confirms belongs to that picture, and writes a line to the log naming it. Costs nothing while no mod leaks. Client.
+	freeLeakedRenderTargets = true
+	#Remember the text form of every resource id after it is built once. Overlays, textures, sounds and many mods turn the same ids into text every frame, and each time that built a new string and hashed it again.
+	cacheResourceLocationString = true
+	#Remember whether a client entity is fire immune for the rest of the tick. The fire overlay and particle mods ask every entity this every frame, and in this pack each answer runs through several mods' checks, including a pet enchantment lookup and a persistent data read. The answer is at most one tick old, and only on the client, where it only decides whether flames are drawn. Client.
+	clientFireImmuneMemo = true
+	#Remember the last two chunk ticking levels the server looked up. Every entity and block entity asks the chunk ticket tracker each tick whether its chunk is close enough to tick, which is a hash map lookup each time even though most of them sit in the same few chunks. With this on the last two answers are kept and thrown away whenever any chunk's level changes, so the answers are always current. Server.
+	tickingLevelMemo = true
+	#Unload the entities of chunks that left view distance from a copy of the waiting list instead of walking the live list. Unloading an entity fires events other mods listen to, and if one of them loads or keeps a chunk while the list is being walked, the list changes under the walk and the server crashes in a fastutil iterator. Seen once after a long distance teleport at a high view distance. Same chunks unload in the same tick; a chunk that came back into view during the walk is left loaded. Server.
+	snapshotEntityUnloads = true
+	#Answer an attribute lookup that already has an instance, or that the entity can never have, without going through the map's compute call. Every attribute read on every living entity, which the game does constantly for movement, combat and gear, went through HashMap.computeIfAbsent with a lambda that builds the attribute instance, even though the instance is almost always there already. With this on, an existing instance is returned straight from the map, and an attribute the entity type does not have at all is answered with nothing straight away, which is the same answer the stock path ends up with without storing anything. Anything else still takes the stock path.
+	fastAttributeInstanceLookup = true
 
 #Create: Solar patches.
 [createsolar]
@@ -1270,6 +1544,10 @@
 	fastEnchantLookup = true
 	#Prune the collar swap cooldown map through its own iterator. The stock loop removes entries straight off the map while it is iterating the key set, which throws a ConcurrentModificationException and takes the level tick with it whenever two or more pets have a pending cooldown and the expiring one is not the last in iteration order. Timings are untouched.
 	safeCollarPrune = true
+	#Answer Domestication Innovation's is-tamed question with a plain no for entities that can never be tamed. The check runs against every entity the mod's handlers see and went through a chain of type checks each time. With this on, whether an entity type can be tamed at all is worked out once per type and remembered, an entity type that is none of the animals the mod handles gets the no straight away, and every other entity still takes the stock check.
+	skipImpossibleTamedCheck = true
+	#Find the Healing Aura pets near a hurt mob from a list of the pets that actually have Healing Aura instead of scanning every entity in a 32 by 8 by 32 box. The stock scan runs on every single hit to any mob, which made it a quarter of the server tick in big fights. Pets join the list when they load in or when their upgrades change, so the same pets get found.
+	indexedHealers = true
 
 #More Artifacts patches.
 [moreartifacts]
@@ -1290,6 +1568,12 @@
 	#Milliseconds to reuse Simply Swords' parsed config values before reading the json5 files off disk again. Config.safeValueFetch runs a Files.exists check, a full file read and a Gson parse on every single getBoolean, getInt, getFloat and getDouble call, and those sit in weapon tick and hit handlers, so holding one unique weapon is dozens of file reads and parses per second per side. The values are the same, an edit made to a config file while the game is running is picked up up to this many milliseconds later, and the unsynchronised HashMaps the parse writes into stop being rewritten from both logical sides at once. 0 restores the stock read every call behaviour.
 	#Range: 0 ~ 60000
 	configRereadInterval = 1000
+	#Check an entity's active effects against Simply Swords' incapacitating effect list with a plain loop instead of a stream. The stock check builds a stream, a mapped stream and a registry lookup lambda for every call, and weapon hit and tick handlers ask it for every entity they touch, on both sides. With this on, an entity with no effects, or a list with nothing registered, is answered immediately and otherwise each effect is checked against the same list in the same way. The answer is always the same.
+	fastIncapacitatedCheck = true
+	#Keep the empty per thread capture list of the pity loot code instead of throwing it away after every loot roll. The stock code removes the thread local whenever the list is empty, so the next loot table of every roll built a brand new ArrayDeque. The list is already empty when that happens, so keeping it is the same as starting with a fresh one.
+	reusePityLootDeque = true
+	#Skip the Hivemind swarm check while no Simply Swords bee exists in a dimension. The stock check walks every entity in every dimension once per tick looking for a swarm bee. With this on, bees are counted as they enter and leave the world, and the full check only runs while at least one is present, so swarms behave exactly the same.
+	skipSwarmScanWithoutBees = true
 
 #Celestisynth patches.
 [celestisynth]
@@ -1306,6 +1590,8 @@
 	skipEmptyLightScan = true
 	#Wrap Hexerei's connected texture block models the first time each one is asked for instead of all at once while the models are baked. Hexerei looks up every block state model of its connected blocks when the model event fires, which with ModernFix's dynamic resources forces every one of them to be baked at launch, over a second and a half. With this on, each swap is queued and runs the first time that model is read, replaced or removed, with the same base model and the same wrapper, and everything else that touches those entries finishes the queued swap first. Only applies with ModernFix dynamic resources. Client. Turn it off for stock behaviour.
 	lazyModelSwaps = false
+	#Skip Hexerei's owl chunk loading tick while no owl is keeping any chunk loaded. Every server tick it looked the saved data up in the overworld's data storage and walked its owl chunk table, which is empty unless an owl is currently delivering. With this on, the saved data is remembered per world and the walk is skipped while its chunk table is empty, which is when the walk does nothing. The moment an owl registers a chunk the stock tick runs again.
+	skipEmptyOwlChunkTick = true
 
 #Covenant of the Seven patches.
 [covenantoftheseven]
@@ -1469,6 +1755,8 @@
 	#How many ticks between annihilation spell power bonus refreshes. The mod recomputes this bonus off the living tick event for every living entity in the world every two ticks, and every one of those calls resolves three attributes off the entity, each of which allocates a lambda on the way into the attribute map, reads two values back out and looks up the existing modifier, all to arrive at the same number it arrived at a tenth of a second ago. Nothing but a gear change can move it. Raising this to ten ticks cuts four fifths of that work and means a bonus that changes when you swap a piece of gear lands within half a second instead of a tenth. Set it to 2 for the stock rate.
 	#Range: 2 ~ 200
 	annihilationBonusInterval = 10
+	#Flameborn Drift looks for spinning casters by pulling every entity within 64 blocks of the player through a box query each tick. With this on it walks the loaded entity list and only box-tests the ones that are actually spin attacking, so the same casters get their particles and nobody else is touched.
+	spinningOnlyDriftScan = true
 
 #Meet Your Fight patches.
 [meetyourfight]
@@ -1543,6 +1831,8 @@
 	#Let a limpet look for players to be scared of this many ticks apart instead of every tick. Every limpet that is not already fleeing asks the level for every player inside an eight by eight by eight block box every single tick, allocating a capturing filter and a consumer each time, purely to push its scared timer back up to one hundred ticks. Since the timer only counts down one per tick, refreshing it ten times a second is a hundred times more often than it needs to be. With this at ten a limpet can take up to half a second longer to notice a player walking up to it, and once it is scared it stays scared exactly as long as before. Set to 1 for stock behaviour.
 	#Range: 1 ~ 200
 	limpetScareScanInterval = 10
+	#Every inventory slot read and every equipment read asks Species whether a disguise is being ticked on this thread, through a thread local. With this on it first looks at the counter of disguises being ticked anywhere, which is zero almost always. Same result.
+	skipIdleDisguiseCheck = true
 
 #Cooking for Blockheads patches.
 [cookingforblockheads]
@@ -1592,6 +1882,8 @@
 	fixWantLootingCheck = true
 	#Skip the Draugr Necromancer's minion count while it has nothing to fight. The necromancer's summon goal asks the world for every living entity in a hundred and twenty eight by thirty two by a hundred and twenty eight block box around it and counts the ones it owns, and it does that before checking whether it even has a living target, is not already casting, and is off cooldown, so an idle necromancer pays that whole sweep every other tick for a result it then ignores. With this on the sweep is skipped while the necromancer has no living target or is already casting, which are cases where the goal could never start anyway, and it runs exactly as before otherwise. Turn it off for stock behaviour.
 	leanNecromancerSummonCheck = true
+	#Reset the pose of the Goety Cataclysm servant models, the Draugr Necromancer, the Flare Bomb and the Storm Serpent with a plain loop. They are copies of the newer Cataclysm models and rebuild a chain of Java streams over every part of the model, every frame, only to put each part back to its starting pose. With this on the same parts are reset the same way by walking the model directly. Client. Turn it off for stock behaviour.
+	leanPoseReset = true
 
 #Qliphoth Awakening (FD Bosses) patches.
 [fdbosses]
@@ -1639,6 +1931,8 @@
 [transmog]
 	#Look the transmogged appearance up by the tag it is stored in instead of hashing that tag every time. Transmog keeps the appearance item you picked as a full item stack written into the real item's NBT, and every time anything needs to draw that item it asks the mod to turn that NBT back into an item stack. The mod does cache the result, but it keys the cache on the hash code of the appearance NBT, so every single lookup walks the whole appearance compound, tag by tag, to compute that number, boxes it into an Integer and allocates a lambda, and then does it again for the next lookup. A player wearing transmogged armour pays that for every armour slot on every frame, and the item renderer asks three separate times for every item it draws, so a few people in transmogged gear on screen is thousands of full NBT walks a second. Two smaller problems come with it: the cache is one shared access ordered LinkedHashMap touched from the render thread and the server thread with no locking, which is the kind of map that can corrupt itself or spin forever when two threads read it at once, and because the key is only a hash code, two different appearances that happen to hash the same silently render as each other. With this on the lookup is keyed on the stored NBT compound itself, per thread, so a repeat lookup is a single reference compare with no walking, no boxing and no allocation, nothing is shared across threads, and a hash collision cannot swap two appearances any more. The appearance you see is unchanged. Turn it off for stock behaviour.
 	identityAppearanceCache = true
+	#Remember for the rest of the frame whether an equipped item carries a transmog. Every armour layer, held item layer and many other mods ask a mob for its equipment several times per frame, and for each ask the transmog check looked the transmog key up in the item's NBT again; every damageable item has NBT, so in a fight that was a map lookup for every slot of every mob dozens of times a frame. The answer is checked once per item per frame. Client.
+	frameMemo = true
 
 #Iron's Spells 'n Spellbooks patches.
 [ironsspellbooks]
@@ -1648,6 +1942,8 @@
 	clearStaleSyncedData = true
 	#Hand the armour models the same resource location every time they ask for their model, texture or animation file instead of building and validating a new one on every draw. A cultist wearing its armour asked three times per frame. The transmog aware generic armour model is left alone. Client.
 	reuseArmorModelLocations = true
+	#Every mob on screen built a whole new empty spell record every frame just to learn that it is not casting anything. They share one empty record now, the way players without spells already do. Looks the same. Client.
+	shareEmptySyncedData = true
 
 #Hostile Neural Networks patches.
 [hostilenetworks]
@@ -1901,6 +2197,8 @@
 [sophisticatedbackpacks]
 	#Let Sophisticated Backpacks leave alone every mob that is not carrying one of its backpacks. The mod listens to the living tick event, which fires for every living entity on the server every single tick, and the first thing it does there is ask the entity for its Forge persistent data and then pull the sophisticatedbackpacks compound out of it, twice. Asking for the persistent data creates and permanently attaches an empty compound to any entity that did not already have one, and that empty compound is then written into the save file as a ForgeData tag for the rest of that entity's life, while pulling out a compound that is not there hands back a freshly allocated one that is thrown away immediately. A world with a few hundred mobs loaded is paying a couple of thousand throwaway compound tags a second and is quietly growing the saved data of everything that has ever ticked, all to find out that the mob has no backpack. This reads the persistent data field directly without creating it, and if the mob has no sophisticatedbackpacks compound then neither branch of the handler could have done anything, so the handler is skipped outright. The same check is put in front of the chunk unload path that clears a dropped backpack's contents id, which reads the same data the same way for every monster that leaves the level. Mobs that actually spawned wearing a backpack take exactly the stock path, so mob backpack spawning, the jukebox upgrade they can carry and the contents cleanup all behave as before. Turn it off for stock behaviour.
 	skipEntityDataChecks = true
+	#Work out each backpack block's outline shape the first time it is needed instead of all of them on the main thread at every resource reload.
+	lazyShapes = true
 
 #The Undergarden patches.
 [undergarden]
@@ -2049,6 +2347,8 @@
 [jei]
 	#Stop JEI keeping every old world in memory after you respawn or change dimension. When JEI looks for a recipe transfer button it asks the open menu for its type, and the player inventory menu has none and answers with an error, so JEI notes that menu in a list of menus to stop asking about. That list holds on to the menu for the whole session, the menu holds your player, and your player holds the entire client world with its chunks and entities. Every respawn and every dimension change makes a new player, so each one leaves another full world stuck in memory until you log out. With this on the list forgets a menu as soon as nothing else uses it, which is the moment it could never be asked about again anyway, so the transfer buttons behave exactly the same. Takes effect the next time JEI starts. Turn it off for stock behaviour.
 	weakUnsupportedContainers = true
+	#Stop JEI keeping your first player, and with it the first world, in memory for the whole session. JEI works out anvil costs and grindstone results with a fake anvil and a fake grindstone that it builds once around the player it saw first. Every respawn and dimension change makes a new player, but the fake menus keep the old one, and JEI never lets go of the grindstone one at all, not even when you log out. With this on both are dropped on respawn, dimension change and logout, and JEI builds them again around the current player the next time it needs them, so the recipes and costs are the same. Client.
+	releaseFakeMenus = true
 
 #Radium patches. These fix or speed up Radium itself and only apply to the exact Radium build they were checked against.
 [radium]
@@ -2073,6 +2373,10 @@
 	plainTranslationFormat = true
 	#Stop modded network packets from leaking off heap memory on the client. When a mod packet arrives, Forge versions before 47.4.24 copy its data into Netty's pooled off heap memory and never give that copy back, and some mods that read the data themselves never give it back either, so on a busy server direct memory keeps growing until the game runs out. With this on the copy is made in normal memory instead, with the same bytes and the same read position, so the garbage collector cleans it up whether or not anyone releases it. Turn it off for stock behaviour.
 	customPayloadHeapCopy = true
+	#Stop rebuilding Forge's registry id table from scratch on every world save. Each autosave, /save and world close writes the id of every block, item, entity, sound and so on into level.dat, and Forge first builds a sorted copy of every saved registry to write it from, tens of thousands of sorted inserts on the server thread, although the ids almost never change while a world is open. With this on each registry checks everything that copy is made from (every id with its value and name, in order, the aliases, the blocked ids and the overrides) against the copy it built at the last save, and uses that copy again when all of it is the same. Any change rebuilds it on that save, so level.dat comes out exactly the same. The copies sent to joining players are always built fresh. Server.
+	reuseRegistrySnapshots = true
+	#Remember armor texture paths instead of formatting them again for every armor piece on every mob in every frame. Forge builds the path of each worn armor texture with a full string format call each time it is drawn, so a room full of armored piglins or zombies spends a noticeable part of the frame parsing the same format string. With this on each finished path is kept and handed back for the same material, layer and overlay, mods that pick their own armor textures are still asked every time, and the texture that ends up drawn is exactly the same. Client. Turn it off for stock behaviour.
+	armorTexturePathCache = true
 
 #NBT loading patches. These take over how compound and list tags are read from chunk files, saves and packets, and they cover everything LongNbtKiller does, so that mod can be removed. They work with or without LongNbtKiller installed.
 [nbtload]
@@ -2093,11 +2397,19 @@
 [embeddium]
 	#Keep each chunk shader source after it is first read. Embeddium reads every shader file again on each renderer reload by asking the class loader, which searches every mod jar and throws a missing file error for each one that lacks it, a stall of over 100 ms in a large pack. Shader files inside mod jars never change while the game runs. Client.
 	cacheShaderSources = true
+	#Do not fill the block copy of an empty chunk section with air again when it still holds air from the section meshed before it. Every chunk mesh copies 27 sections and most of the ones above the ground are empty.
+	keepAirSections = true
 
-#AllTheLeaks patches.
+#All The Leaks patches.
 [alltheleaks]
 	#Skip the full garbage collection AllTheLeaks forces on every second crash report. Mods that catch errors and keep the game running write crash reports during play, and each forced collection froze the game for over half a second. The leak list in the report may then count objects that were about to be collected.
 	skipCrashReportGc = true
+	#Skip the full garbage collection AllTheLeaks forces every time a world closes. Leaving a singleplayer world waits for it, and with a pack this size one forced collection takes a second or more. The memory is freed by the normal collector anyway; AllTheLeaks only uses the forced one to make its leak counts cleaner. Both sides.
+	skipServerStopGc = true
+	#Drop dead entries from All The Leaks' leak tracker every five seconds instead of only when a world loads. The tracker keeps a weak reference to every chunk that unloads, on the client and the server, so it can report chunks that were never freed. Dead references were only cleared on world load, so at a high render distance the tracker collected hundreds of thousands of them while you travelled, every one of them hashes to the same bucket once its chunk is gone, and adding the next one could take over a hundred milliseconds in the middle of a frame. Pruning runs on a background thread, and leak reports still list every object that is really still alive.
+	pruneDeadReferences = true
+	#Only rebuild All The Leaks' leak summary every five seconds while its debug screen summary is turned on, and right before it writes the summary to the log. The rebuild walks every tracked object and groups them by class on the client tick and on the server tick, and its result is only ever read by that debug screen line and the periodic log. The log and the force_refresh command still get an up to date summary.
+	lazyLeakSummary = true
 
 #Fallen Traits and Relics patches.
 [fallentraits]
@@ -2156,9 +2468,190 @@
 [etf]
 	#Stop the missing property error from copying a call stack. When a texture or model rule file leaves out a property, Entity Texture Features builds that property by reading it from the file and throwing its own error if the key is not there, and the code that asked catches it, discards it and moves on, which happens for every property type of every rule in every file. A big pack throws over ten thousand of those at launch and each one copies the loading thread's call stack, which nothing ever reads, because the only thing the mod does with the error is log its message. With this on the same error with the same message is thrown without capturing a stack. Client.
 	stacklessPropertyExceptions = true
+	#Remember which mob textures Entity Texture Features has looked at and prepare them again at the title screen on the next launch, a couple of milliseconds per tick, instead of the first time each mob comes into view. Preparing a texture looks up its random, emissive, blinking and enchanted variants in every resource pack, which froze the game for 20 to 60 ms when walking into a village or a fight full of mob types not seen yet this session. The list is config/collections_of_optimizations/warm-etf.txt. Client.
+	warmTextures = true
+	#Remember the texture Entity Texture Features made for each mob texture and hand the same one back. Its own cache missed for some textures every time a buffer was opened for them, so in a fight it built new texture records every frame, each one checking for variants again. Cleared with the mod's own reset on a resource reload. Client.
+	textureMemo = true
 
 #Async Particles patches.
 [asyncparticles]
 	#Use fixed sampler names when the GPU particle renderer sets up its shader. Before every particle layer it draws, the renderer binds twelve texture samplers by building each name, Sampler0 to Sampler11, as a new string, which is twelve throwaway strings per layer per frame for as long as particles are on screen. With this on the same twelve names are kept as constants and everything else about the shader setup is unchanged.
 	constantSamplerNames = true
+
+#Mowzie's Mobs world generation patches.
+[mowziesmobsWorldgen]
+	#While the Wroughtnaut chamber looks for a cave wall, build each terrain column once instead of again for every wall check that passes over it. One search used to build up to about two thousand full height columns, most of them the same ones. The search sees the same columns and picks the same spot.
+	shareChamberColumns = true
+
+#Flywheel patches (Create's renderer).
+[flywheel]
+	#Wake Flywheel's worker threads by parking and unparking them instead of a shared lock. With the lock, the render thread had to wait for a low priority worker that was holding it while chunk generation kept every core busy, which showed up as 50 to 90 ms hitches while flying. Takes effect on the next launch.
+	parkWorkers = true
+	#Remember which Flywheel shader programs the game had to build (chests, bells, Create machines and so on) and build them again right after start-up, one per tick, starting on the title screen. Flywheel only builds a program the first time something needs it, and each one froze the game for about 20 ms, so walking into a village or a structure stuttered once per new kind of block. The list is kept in config/collections_of_optimizations/warm-flywheel.txt. Client.
+	warmPrograms = true
+
+#Immersive Engineering patches.
+[immersiveengineering]
+	#Skip Immersive Engineering's failed wire connection overlay when there are no failed connections to show. It set up a fresh set of render buffers and started two empty draw batches every frame for nothing.
+	skipIdleConnectionPass = true
+
+#Structure Essentials patches.
+[structureessentials]
+	#Structure Essentials checks the final block of every jigsaw connector each time a structure piece is copied, by parsing the same block text again, which happens thousands of times while structures are laid out. With this on each distinct text is checked once; a broken one still fails the same way every time.
+	checkFinalStateOnce = true
+
+#Tom's Simple Storage patches.
+[tomsstorage]
+	#Let an Inventory Hopper whose target is full wait its usual 10 ticks before it tries again. Stock searches the whole target inventory or storage network for room again on every tick until the item fits. A blocked hopper can start moving up to half a second later once there is room; a hopper that is moving items keeps its speed.
+	restBlockedHoppers = true
+
+#Does Potato Tick? patches.
+[doespotatotick]
+	#Remember that an entity already has the mod's one-time update fix instead of reading the marker from its saved data on every tick.
+	rememberUpdateFix = true
+
+#FTB Library patches.
+[ftblibrary]
+	#Look up and parse the sidebar button JSON files of every mod on a background thread while the resources reload. The sidebar buttons are still built and announced to other mods on the main thread, in the same order, from the same parsed data; any file that cannot be prepared is read the old way. Client.
+	prepareSidebar = true
+
+#Mekanism patches.
+[mekanism]
+	#Answer a radiation level question with the background level straight away while no radiation source exists anywhere. Mekanism asked for the radiation around every living entity and every player on a regular basis, and each question built a coordinate, a chunk position and a walk over the surrounding chunks of an empty source table. With this on, while that table is empty the answer is the same background level and magnitude the walk would have ended with, and the moment a source exists the full walk runs again.
+	skipEmptyRadiationScan = true
+
+#Bigger Stacks patches.
+[biggerstacks]
+	#Skip the full stack trace Bigger Stacks captures on every stack size lookup before a world is loaded. It only feeds a debug log line that is off.
+	skipCallerLookup = true
+
+#Ritchie's Projectile Library patches.
+[ritchiesprojectilelib]
+	#Skip the projectile chunk loader's tick on every world while no shell has asked for a chunk. It used to allocate a set and an array and mark its save file dirty on every world every tick, so each autosave rewrote an empty file per dimension.
+	skipIdleChunkTick = true
+
+#Wither Reincarnated patches.
+[witherreincarnated]
+	#Answer "is this mob possessed" from a remembered reference instead of looking the capability up again. The mod asks this on every team check, ally check, attack check and wander check of every mob. Mobs with nothing going on also skip the possession tick.
+	fastPossessionChecks = true
+	#While no Wither is loaded, skip the box search every mob runs to look for a Wither to flee from, and the client's scans of every entity for Wither music and for the Wither glow it draws every frame.
+	skipIdleWitherScans = true
+	#Let go of a Wither's animation state once the client stops tracking it. The mod keeps every Wither it has ever animated in a map it never empties, and each one holds on to the whole world it was in, so after a fight and a dimension change or a trip back to the title screen the old world stays in memory. With this on a Wither is dropped from that map when it leaves the client world, and the map is emptied when you leave the world. Client.
+	fixAnimationLeak = true
+
+#Remnants Of A Cruel World patches.
+[roacw]
+	#Skip the shadowflame effect sync for mobs that have no effects and had none last tick. Every living entity used to build a fresh set of its effect ids every tick on the server just to find out nothing changed. Mobs with effects take the full path, so the client sees the same packets. Server.
+	skipIdleFireSync = true
+
+#Composite Material patches.
+[compositematerial]
+	#Every heal on any mob searched a 32 block box for every living thing, only to find players blocking with the dungeon shield. Look at the world's players instead. Mobs that heal every tick made this a real server cost.
+	healPlayersOnly = true
+
+#Touch'n Motion patches.
+[touchnmotion]
+	#Check whether the ground under a stepping foot is level without building a ClipContext, a collision context and a hit result for each of the up to 27 ground probes per leg, every frame. Same answer. Client.
+	fastStrideProbe = true
+	#Remember the last player each per player state table was asked about, so the dozens of lookups a frame for the same player skip the hash map. Same states. Client.
+	lastStateLookup = true
+	#Without Sable, hand every ground, wall and handle search the same one entry list of spaces instead of a new list for each probe. Client.
+	sharedWorldSpace = true
+	#While Touch'n Motion poses one player, read each block it probes once and reuse the block and its shape for the rest of that player's ground, wall and step probes, instead of looking the same few blocks up hundreds of times. Blocks cannot change in the middle of drawing a player. Needs leanRaycast. Client.
+	blockMemo = true
+	#Find the floor under each balance and foot sample without the clip context, collision context, ray ends and hit result Touch'n Motion builds for each of up to 289 samples. Same floor. Client.
+	fastFloor = true
+	#Remember which model part each part name points to, so the dozens of part lookups a frame per player skip the hash map. Same parts. Client.
+	partNameCache = true
+
+#TIMM (The Immersive Music Mod) patches.
+[timm]
+	#Stream TIMM's songs from disk like vanilla music. TIMM ships them unstreamed, so every song played is decoded whole into memory and kept until the next resource reload. Client.
+	streamMusic = true
+	#Skip TIMM's once-a-second structure scan around every player. TIMM never loads its structure playlist, so the scan cannot play anything. Server.
+	skipStructureScan = true
+	#Reuse one Music per song event instead of building a new one every client tick. Client.
+	cacheMusic = true
+	#Send TIMM's debug messages to the debug log instead of logging them at INFO, which spams every tick while a song fades out in a biome with no playlist.
+	debugLogToDebug = true
+	#Play the biome playlist in creative instead of TIMM's one-song creative playlist. TIMM never updates its current biome song in creative, so it faded every song out after a few seconds. Client.
+	creativeBiomeMusic = true
+
+#Jerotes Warehouse patches.
+[jerotes]
+	#Work out a mob's true faction in one pass. Jerotes asks for it four times per faction check, and every faction check runs for each possible target a mob looks at, so with many mobs around this adds up fast. Each time it looked up the owner twice and built the full faction list twice, only to hand back the mob's own faction name in the end. Now the owner and the saved faction are read once, and the faction list is only built when the mob has no faction name of its own. Same faction as before. Server.
+	trueFactionOnce = true
+
+#Chunk Sending patches.
+[chunksending]
+	#Only keep a copy of each chunk's network packet while more than one player is online. Chunk Sending stores the packet it built for a chunk, a few dozen kilobytes of blocks plus copies of every light layer, on that chunk for up to five minutes so a second player can be sent the same one. With a single player nobody ever reuses it, and at a high view distance the server holds thousands of them, several hundred megabytes that the garbage collector has to copy and mark while you travel. With this on nothing is stored while you are alone and caching resumes as soon as a second player joins. Server.
+	cacheOnlyWhenShared = true
+
+#Immersive Optimization patches.
+[immersiveoptimization]
+	#Keep Immersive Optimization's block entity tick rates in a plain map per world instead of one shared concurrent map of boxed chunk positions. The mod asks for the rate of every ticking block entity every tick on both the client and the server, and each ask did two hash lookups, boxed the chunk position and walked a tree of colliding keys, because the boxed chunk positions of nearby chunks hash to the same few buckets. The rates and the tick pattern are the same; the client and the server each keep their own copy instead of sharing one.
+	fastBlockEntitySchedule = true
+
+#Hedge's Bestiary patches.
+[hedgesbestiary]
+	#Stop every Hedge's Bestiary egg from resending itself to the client on every tick. The egg's block entity tells the level its block changed on every server tick of its whole hatch countdown, which queues a block update and a block entity packet to every player tracking that chunk, and the packet carries an empty tag because the mod's update tag never includes its own data. The client then marks the egg's chunk section for a rebuild on receipt, twenty times a second per egg. It also flags itself changed every tick, which pokes the four neighbouring blocks for comparators even though an egg gives no comparator signal; that becomes a plain mark that the chunk needs saving. The countdown is still saved and the cracking stages still show, since those go through the block state.
+	skipEggBlockSync = true
+	#Fix the Dawn Dove and Zappet rebuilding their navigation every tick. Their flight tick swaps in the flying navigator, move control and look control whenever the current navigator is not the ground one while they are on the ground, and the other way round in the air, so from spawning or loading until their first flight they allocate a fresh set of all three on every tick on both sides and drop whatever path they were following. With this on they get the navigator that matches whether they are flying, which is what they already have after their first landing.
+	fixFlyerNavigationLoop = true
+	#Check whether a mob can be tempted at all before looking for a player holding its food. The mod's tempt goal searches for the nearest player every other tick for nine of its mobs and only then checks whether breeding needs the mob to be tamed, which throws the search away for every wild one. The answer is the same.
+	temptCheckTameFirst = true
+	#Build the Zappet's zap beam render type once per texture instead of on every frame the beam is drawn. Client.
+	cacheBeamRenderType = true
+	#Ticks between the Tearacuda's searches for predators to flee from. The stock goal collects every living entity in a twenty block wide box every other tick for every Tearacuda, and they swim in schools of up to eight. They start fleeing a few ticks later. Goals only run on even ticks, so odd values round down. 2 is stock.
+	#Range: 2 ~ 40
+	tearacudaFleeScanInterval = 4
+	#How many times less often the mod's predators look for prey. The Dawn Dove, Ferocetus, Burodon, Spotted Striker and Blurpum collect every living entity within their follow range, up to sixty blocks for the Dawn Dove, and then filter by their prey list, on average every tenth tick each. They pick up prey a little later. Only their hunting goals are affected, not their aggression towards players or their response to being hit. 1 is stock.
+	#Range: 1 ~ 10
+	huntingScanSlowdown = 2
+
+#Monster Expansion patches.
+[monsterexpansion]
+	#Skip the nearby entity list Monster Expansion's large monsters rebuild every half second. The Rakoth, Rhyza, Skrythe, Ignathos and Leivekilth collect every living entity in a 129 block wide box every ten ticks into a list that nothing in the mod ever reads. Behaviour is unchanged.
+	skipUnreadNearbyScan = true
+	#Only copy the screen for Monster Expansion's refraction effects while something draws with them. Without a shader pack the mod blits the whole frame into two extra screen-sized textures on every frame, once after cutout blocks and once after entities, whether or not anything uses them, and nothing in the current version does. With this on a copy starts the first time a refraction effect asks for it and stops two seconds after the last request. Client.
+	captureSceneOnDemand = true
+	#Do not post the per-tick living entity event for the hitbox parts of Monster Expansion's large monsters. Each part is a full living entity, so every mod's living tick handler ran for every part on both sides every tick. Parts have no health, effects or AI of their own and the mod never listens for the event on them.
+	skipPartLivingTickEvent = true
+
+#Luminous Beasts patches.
+[luminousbeasts]
+	#Stop every Luminous Beasts mob from rebuilding its size on every tick. All thirty nine of them end their base tick with a call to refresh their dimensions, on both sides, even though their size is a fixed multiple of the entity type's and never changes. Each of those calls fires Forge's entity size event through every listener on it and then rebuilds the bounding box from the position. With this on that one call is skipped when the size it would set is the size the mob already has. Every other refresh, such as the one the game does when a mob changes pose, still runs as before.
+	skipRedundantDimensionRefresh = true
+	#Reuse the model, animation and texture locations of the mod's GeckoLib models instead of building new ones every frame. Every one of its thirty nine models parses a fresh resource location each time GeckoLib asks for one, which happens several times per mob per frame. Client.
+	reuseModelLocations = true
+	#Stop the mod's animation sync handler working through every living entity in the world. It listens on the living tick event, which fires for every living entity on both sides every tick, and checks each one against all thirty nine of its mob classes in turn before doing nothing for anything that is not one of its own. With this on anything that is not a Luminous Beasts mob is turned away with a single cached class check, and its own mobs get exactly the stock handling.
+	skipForeignAnimationSync = true
+	#Build the tags two of the mod's tick handlers check once instead of on every check. The Tree Ent, Cherry Tree Ent and Gilded Ent look for leaves to break around them on every tick while they have a target, and each of their eighty block checks parses the tag name and looks the tag up again. The mod's boat handler runs for every living entity that is riding something, on both sides every tick, which includes every player on a horse and every villager in a boat or minecart, and it parses and looks up its tag each time before testing it. The tags and the answers are the same.
+	cacheProcedureTags = true
+	#Reuse one finished GeckoLib animation per name for the mod's animation controllers instead of building a new one every frame. Every mob's movement, attack and procedure controllers start a fresh animation builder, a list and a stage on each frame they are asked what to play, only for GeckoLib to compare it with the one already playing and throw it away when they match. GeckoLib only ever reads a built animation, so a shared copy plays exactly the same. Client.
+	shareAnimationBuilds = true
+	#Draw only the parts of a mob's glow layer that can actually glow. Twenty seven of the mod's mobs draw their whole model a second time for the glowing overlay, cube by cube, while most of their glow textures light only a few pixels, often just two to ten for the eyes, and everything else is fully transparent black. In the glow render type a fully transparent black texel adds nothing to the image, with or without shaders. With this on the glow pass reads its texture once, works out which faces of the model sample nothing but those texels, and skips them, so only the glowing faces are drawn. Animated glow textures and any texture it cannot read are drawn in full as before, a resource pack that changes the texture is picked up on reload, and the texture actually bound is the one checked, so texture variants from other mods are respected. Client.
+	cullDarkGlowQuads = true
+
+#Bye Pregen patches.
+[byepregen]
+	#Read the chunk section a feature check needs through the generation region class instead of through the interface Bye Pregen adds to it. The interface checks are slow on a class many mods add interfaces to, worse with many generation threads. Same section.
+	directSectionLookup = true
+
+#Flerovium patches.
+[flerovium]
+	#Flerovium replaces the frustum test of Embeddium with one that only looks at the middle of a box and treats every box as one chunk section, 18 blocks wide. Block entities with a bigger render box disappear while a part of them is still on screen, and small ones keep being drawn 9 blocks outside of the screen. With this on the real size of the box is used, chunk sections give the same answer as before.
+	realBoxSize = true
+
+#FDLib patches.
+[fdlib]
+	#Check finished boss music streams on the sound thread instead of the render thread. FDLib keeps a list of the streaming sounds it is timing, and at the end of every single frame it asks OpenAL about each of them from the render thread. Every other OpenAL call in the game is made from the sound thread, so whenever the audio mixer is busy the frame simply stops and waits for it, which shows up as small hitches while music or long sounds are playing. With this on the same check is handed to the sound thread, at most four times a second and only while FDLib is timing a stream, so the frame never waits on the audio mixer. Finished streams are forgotten up to a quarter of a second later than before. Turn it off for stock behaviour.
+	sweepSourcesOnSoundThread = true
+
+#MGN's Flowers patches.
+[mgnflowers]
+	#Build the noise that picks which tall allium or tall tulip grows where once instead of once per flower. The meadow allium patches and the flower forest tall tulip patches rebuild the same fixed seed noise from scratch for every flower they try to place, up to 96 times per patch. The noise only depends on the patch's own settings, so with this on it is built once per patch type and shared, and every flower comes out exactly the same. Server.
+	reuseFlowerNoise = true
+	#Keep the lush cave flowers in open air. The lush cave flower patch only checks the block under the spot it picked, so it also plants grottal blooms and lampblossoms inside dirt and moss underground and in lush cave pools, deleting the stone or water that was there and leaving glowing flowers buried in the walls, and its glowing tall tulips keep growing up into a low cave ceiling, replacing the ceiling blocks with more tulip on top of the flower head. With this on the flowers only go where the patch meant them to, on air, grass or moss carpet, and a tall tulip stops at its head under a low ceiling. Only changes chunks generated from now on. Server. Turn it off for stock behaviour.
+	keepLushFlowersInOpenAir = true
 
