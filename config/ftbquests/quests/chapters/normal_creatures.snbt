@@ -1113,6 +1113,11 @@
 			y: 2.5d
 		}
 		{
+			description: [
+				"This is the regular Ashlord Guard. It's a basic foe who attempts to defeat you on your way to the top of the Dragon Tower. You can easily block its attacks with a shield and take it down."
+				""
+				"These skeletons are not much stronger than your run-of-the-mill zombie, but their strength lies in their numbers. The Dragon Tower is equipped with spawners which create tons of Ashlord Guards, so make sure you have AoE attacks and can retreat when needed."
+			]
 			id: "52220E5A8F45C9A9"
 			invisible: true
 			tasks: [{
@@ -1134,6 +1139,7 @@
 			y: 1.5d
 		}
 		{
+			description: ["The Flaming Ashlord Shooter resides in the Dragon Tower. It uses its arm-mounted cannon to fire flaming orbs which temporarily burn the ground. You won't have much to worry about if you have Fire Resistance, but be sure to swiftly dispatch these enemies otherwise."]
 			id: "2B3047D814DC8668"
 			invisible: true
 			tasks: [{
@@ -1155,6 +1161,7 @@
 			y: 1.5d
 		}
 		{
+			description: ["The Flaming Ashlord Guard is an elite defender of the Dragon Tower. It deals a little more damage than the ordinary Ashlord Guard and has more health to boot."]
 			id: "06B11054DB5B3C4B"
 			invisible: true
 			tasks: [{
