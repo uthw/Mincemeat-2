@@ -23,7 +23,7 @@
 	"Guard follow range" = 20.0
 	"Allow players to set guard patrol points only if they have hero of the village" = false
 	#This makes Guards run from polar bears, as anyone with common sense would.
-	"Have Guards have some common sense?" = false
+	"Have Guards have some common sense?" = true
 	"Allow guard arrows to damage villagers, iron golems, or other guards? The i-frames will still be shown for them but they won't lose any health if this is set to false" = true
 	#Range: -999.9000244140625 ~ 999.0
 	"Chance to drop equipment" = 0.0
@@ -51,6 +51,8 @@
 	#Angle is determined by taking the arccos of the inputted value, for example -1 is a straight 180 degree angle thus if that value is inputted guards will only check straight ahead to see if any friendly mobs are in the way.
 	#Range: -1000000.0 ~ 1000000.0
 	"Angle of how ranged guards determine if a friendly mob is in front of them before firing" = -0.9
+	#Guards are placed in the middle, thus more advanced placement should be done via datapacks
+	"Structure pieces that spawn guards" = ["minecraft:village/common/iron_golem"]
 
 ["raids and illagers"]
 	#This makes Illagers run from polar bears, as anyone with common sense would.
@@ -89,6 +91,8 @@
 	"How many times a smith villager can heal a golem in one day" = 3
 	#Range: 0 ~ 1000000
 	"How many times a villager can heal a guard's equipment in one day" = 3
+	#Professions that can be converted into guards
+	"Profession Whitelist for guard conversion" = ["nitwit", "none"]
 
 ["golem stuff"]
 	"Allow Iron Golems to float on water?" = true
