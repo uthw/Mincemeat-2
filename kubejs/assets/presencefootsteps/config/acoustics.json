@@ -38,6 +38,894 @@
             "run": "@galosphere:block.palladium_lattice.step",
             "jump": "@galosphere:block.palladium_lattice.step",
             "land": "@galosphere:block.palladium_lattice.step"
+        },
+        "aether_redux_glowstone": {
+            "walk": "@aether_redux:block.glowstone.step",
+            "run": "@aether_redux:block.glowstone.step",
+            "jump": "@aether_redux:block.glowstone.step",
+            "land": "@aether_redux:block.glowstone.step"
+        },
+        "atmospheric_arid_glass": {
+            "walk": "@atmospheric:block.arid_glass.step",
+            "run": "@atmospheric:block.arid_glass.step",
+            "jump": "@atmospheric:block.arid_glass.step",
+            "land": "@atmospheric:block.arid_glass.step"
+        },
+        "atmospheric_arid_sand": {
+            "walk": "@atmospheric:block.arid_sand.step",
+            "run": "@atmospheric:block.arid_sand.step",
+            "jump": "@atmospheric:block.arid_sand.step",
+            "land": "@atmospheric:block.arid_sand.step"
+        },
+        "atmospheric_arid_sandstone": {
+            "walk": "@atmospheric:block.arid_sandstone.step",
+            "run": "@atmospheric:block.arid_sandstone.step",
+            "jump": "@atmospheric:block.arid_sandstone.step",
+            "land": "@atmospheric:block.arid_sandstone.step"
+        },
+        "atmospheric_arid_sprouts": {
+            "walk": "@atmospheric:block.arid_sprouts.step",
+            "run": "@atmospheric:block.arid_sprouts.step",
+            "jump": "@atmospheric:block.arid_sprouts.step",
+            "land": "@atmospheric:block.arid_sprouts.step"
+        },
+        "atmospheric_carmine": {
+            "walk": "@atmospheric:block.carmine.step",
+            "run": "@atmospheric:block.carmine.step",
+            "jump": "@atmospheric:block.carmine.step",
+            "land": "@atmospheric:block.carmine.step"
+        },
+        "atmospheric_currant_leaves": {
+            "walk": "@atmospheric:block.currant_leaves.step",
+            "run": "@atmospheric:block.currant_leaves.step",
+            "jump": "@atmospheric:block.currant_leaves.step",
+            "land": "@atmospheric:block.currant_leaves.step"
+        },
+        "atmospheric_currant_stalk": {
+            "walk": "@atmospheric:block.currant_stalk.step",
+            "run": "@atmospheric:block.currant_stalk.step",
+            "jump": "@atmospheric:block.currant_stalk.step",
+            "land": "@atmospheric:block.currant_stalk.step"
+        },
+        "atmospheric_monkey_brush": {
+            "walk": "@atmospheric:block.monkey_brush.step",
+            "run": "@atmospheric:block.monkey_brush.step",
+            "jump": "@atmospheric:block.monkey_brush.step",
+            "land": "@atmospheric:block.monkey_brush.step"
+        },
+        "atmospheric_suspicious_arid_sand": {
+            "walk": "@atmospheric:block.suspicious_arid_sand.step",
+            "run": "@atmospheric:block.suspicious_arid_sand.step",
+            "jump": "@atmospheric:block.suspicious_arid_sand.step",
+            "land": "@atmospheric:block.suspicious_arid_sand.step"
+        },
+        "atmospheric_water_hyacinth": {
+            "walk": "@atmospheric:block.water_hyacinth.step",
+            "run": "@atmospheric:block.water_hyacinth.step",
+            "jump": "@atmospheric:block.water_hyacinth.step",
+            "land": "@atmospheric:block.water_hyacinth.step"
+        },
+        "blue_skies_mud": {
+            "walk": "@blue_skies:block.mud.step",
+            "run": "@blue_skies:block.mud.step",
+            "jump": "@blue_skies:block.mud.step",
+            "land": "@blue_skies:block.mud.step"
+        },
+        "caverns_and_chasms_atoning_table": {
+            "walk": "@caverns_and_chasms:block.atoning_table.step",
+            "run": "@caverns_and_chasms:block.atoning_table.step",
+            "jump": "@caverns_and_chasms:block.atoning_table.step",
+            "land": "@caverns_and_chasms:block.atoning_table.step"
+        },
+        "caverns_and_chasms_bejeweled_anvil": {
+            "walk": "@caverns_and_chasms:block.bejeweled_anvil.step",
+            "run": "@caverns_and_chasms:block.bejeweled_anvil.step",
+            "jump": "@caverns_and_chasms:block.bejeweled_anvil.step",
+            "land": "@caverns_and_chasms:block.bejeweled_anvil.step"
+        },
+        "caverns_and_chasms_bouncer": {
+            "walk": "@caverns_and_chasms:block.bouncer.step",
+            "run": "@caverns_and_chasms:block.bouncer.step",
+            "jump": "@caverns_and_chasms:block.bouncer.step",
+            "land": "@caverns_and_chasms:block.bouncer.step"
+        },
+        "caverns_and_chasms_cassiterite": {
+            "walk": "@caverns_and_chasms:block.cassiterite.step",
+            "run": "@caverns_and_chasms:block.cassiterite.step",
+            "jump": "@caverns_and_chasms:block.cassiterite.step",
+            "land": "@caverns_and_chasms:block.cassiterite.step"
+        },
+        "caverns_and_chasms_cassiterite_tin_ore": {
+            "walk": "@caverns_and_chasms:block.cassiterite_tin_ore.step",
+            "run": "@caverns_and_chasms:block.cassiterite_tin_ore.step",
+            "jump": "@caverns_and_chasms:block.cassiterite_tin_ore.step",
+            "land": "@caverns_and_chasms:block.cassiterite_tin_ore.step"
+        },
+        "caverns_and_chasms_cave_growths": {
+            "walk": "@caverns_and_chasms:block.cave_growths.step",
+            "run": "@caverns_and_chasms:block.cave_growths.step",
+            "jump": "@caverns_and_chasms:block.cave_growths.step",
+            "land": "@caverns_and_chasms:block.cave_growths.step"
+        },
+        "caverns_and_chasms_caviar": {
+            "walk": "@caverns_and_chasms:block.caviar.step",
+            "run": "@caverns_and_chasms:block.caviar.step",
+            "jump": "@caverns_and_chasms:block.caviar.step",
+            "land": "@caverns_and_chasms:block.caviar.step"
+        },
+        "caverns_and_chasms_charcoal": {
+            "walk": "@caverns_and_chasms:block.charcoal.step",
+            "run": "@caverns_and_chasms:block.charcoal.step",
+            "jump": "@caverns_and_chasms:block.charcoal.step",
+            "land": "@caverns_and_chasms:block.charcoal.step"
+        },
+        "caverns_and_chasms_copper_bulb": {
+            "walk": "@caverns_and_chasms:block.copper_bulb.step",
+            "run": "@caverns_and_chasms:block.copper_bulb.step",
+            "jump": "@caverns_and_chasms:block.copper_bulb.step",
+            "land": "@caverns_and_chasms:block.copper_bulb.step"
+        },
+        "caverns_and_chasms_copper_chain": {
+            "walk": "@caverns_and_chasms:block.copper_chain.step",
+            "run": "@caverns_and_chasms:block.copper_chain.step",
+            "jump": "@caverns_and_chasms:block.copper_chain.step",
+            "land": "@caverns_and_chasms:block.copper_chain.step"
+        },
+        "caverns_and_chasms_copper_grate": {
+            "walk": "@caverns_and_chasms:block.copper_grate.step",
+            "run": "@caverns_and_chasms:block.copper_grate.step",
+            "jump": "@caverns_and_chasms:block.copper_grate.step",
+            "land": "@caverns_and_chasms:block.copper_grate.step"
+        },
+        "caverns_and_chasms_copper_lantern": {
+            "walk": "@caverns_and_chasms:block.copper_lantern.step",
+            "run": "@caverns_and_chasms:block.copper_lantern.step",
+            "jump": "@caverns_and_chasms:block.copper_lantern.step",
+            "land": "@caverns_and_chasms:block.copper_lantern.step"
+        },
+        "caverns_and_chasms_cylindrite": {
+            "walk": "@caverns_and_chasms:block.cylindrite.step",
+            "run": "@caverns_and_chasms:block.cylindrite.step",
+            "jump": "@caverns_and_chasms:block.cylindrite.step",
+            "land": "@caverns_and_chasms:block.cylindrite.step"
+        },
+        "caverns_and_chasms_cylindrite_tin_ore": {
+            "walk": "@caverns_and_chasms:block.cylindrite_tin_ore.step",
+            "run": "@caverns_and_chasms:block.cylindrite_tin_ore.step",
+            "jump": "@caverns_and_chasms:block.cylindrite_tin_ore.step",
+            "land": "@caverns_and_chasms:block.cylindrite_tin_ore.step"
+        },
+        "caverns_and_chasms_deepslate_tin_ore": {
+            "walk": "@caverns_and_chasms:block.deepslate_tin_ore.step",
+            "run": "@caverns_and_chasms:block.deepslate_tin_ore.step",
+            "jump": "@caverns_and_chasms:block.deepslate_tin_ore.step",
+            "land": "@caverns_and_chasms:block.deepslate_tin_ore.step"
+        },
+        "caverns_and_chasms_dimmer": {
+            "walk": "@caverns_and_chasms:block.dimmer.step",
+            "run": "@caverns_and_chasms:block.dimmer.step",
+            "jump": "@caverns_and_chasms:block.dimmer.step",
+            "land": "@caverns_and_chasms:block.dimmer.step"
+        },
+        "caverns_and_chasms_echo_block": {
+            "walk": "@caverns_and_chasms:block.echo_block.step",
+            "run": "@caverns_and_chasms:block.echo_block.step",
+            "jump": "@caverns_and_chasms:block.echo_block.step",
+            "land": "@caverns_and_chasms:block.echo_block.step"
+        },
+        "caverns_and_chasms_false_hope": {
+            "walk": "@caverns_and_chasms:block.false_hope.step",
+            "run": "@caverns_and_chasms:block.false_hope.step",
+            "jump": "@caverns_and_chasms:block.false_hope.step",
+            "land": "@caverns_and_chasms:block.false_hope.step"
+        },
+        "caverns_and_chasms_flint_block": {
+            "walk": "@caverns_and_chasms:block.flint_block.step",
+            "run": "@caverns_and_chasms:block.flint_block.step",
+            "jump": "@caverns_and_chasms:block.flint_block.step",
+            "land": "@caverns_and_chasms:block.flint_block.step"
+        },
+        "caverns_and_chasms_float_glass": {
+            "walk": "@caverns_and_chasms:block.float_glass.step",
+            "run": "@caverns_and_chasms:block.float_glass.step",
+            "jump": "@caverns_and_chasms:block.float_glass.step",
+            "land": "@caverns_and_chasms:block.float_glass.step"
+        },
+        "caverns_and_chasms_floodlight": {
+            "walk": "@caverns_and_chasms:block.floodlight.step",
+            "run": "@caverns_and_chasms:block.floodlight.step",
+            "jump": "@caverns_and_chasms:block.floodlight.step",
+            "land": "@caverns_and_chasms:block.floodlight.step"
+        },
+        "caverns_and_chasms_fortified_sanguine": {
+            "walk": "@caverns_and_chasms:block.fortified_sanguine.step",
+            "run": "@caverns_and_chasms:block.fortified_sanguine.step",
+            "jump": "@caverns_and_chasms:block.fortified_sanguine.step",
+            "land": "@caverns_and_chasms:block.fortified_sanguine.step"
+        },
+        "caverns_and_chasms_fragile_deepslate": {
+            "walk": "@caverns_and_chasms:block.fragile_deepslate.step",
+            "run": "@caverns_and_chasms:block.fragile_deepslate.step",
+            "jump": "@caverns_and_chasms:block.fragile_deepslate.step",
+            "land": "@caverns_and_chasms:block.fragile_deepslate.step"
+        },
+        "caverns_and_chasms_fragile_stone": {
+            "walk": "@caverns_and_chasms:block.fragile_stone.step",
+            "run": "@caverns_and_chasms:block.fragile_stone.step",
+            "jump": "@caverns_and_chasms:block.fragile_stone.step",
+            "land": "@caverns_and_chasms:block.fragile_stone.step"
+        },
+        "caverns_and_chasms_gunpowder": {
+            "walk": "@caverns_and_chasms:block.gunpowder.step",
+            "run": "@caverns_and_chasms:block.gunpowder.step",
+            "jump": "@caverns_and_chasms:block.gunpowder.step",
+            "land": "@caverns_and_chasms:block.gunpowder.step"
+        },
+        "caverns_and_chasms_lava_lamp": {
+            "walk": "@caverns_and_chasms:block.lava_lamp.step",
+            "run": "@caverns_and_chasms:block.lava_lamp.step",
+            "jump": "@caverns_and_chasms:block.lava_lamp.step",
+            "land": "@caverns_and_chasms:block.lava_lamp.step"
+        },
+        "caverns_and_chasms_magmatic_rhyolite": {
+            "walk": "@caverns_and_chasms:block.magmatic_rhyolite.step",
+            "run": "@caverns_and_chasms:block.magmatic_rhyolite.step",
+            "jump": "@caverns_and_chasms:block.magmatic_rhyolite.step",
+            "land": "@caverns_and_chasms:block.magmatic_rhyolite.step"
+        },
+        "caverns_and_chasms_moschatel": {
+            "walk": "@caverns_and_chasms:block.moschatel.step",
+            "run": "@caverns_and_chasms:block.moschatel.step",
+            "jump": "@caverns_and_chasms:block.moschatel.step",
+            "land": "@caverns_and_chasms:block.moschatel.step"
+        },
+        "caverns_and_chasms_necromium": {
+            "walk": "@caverns_and_chasms:block.necromium.step",
+            "run": "@caverns_and_chasms:block.necromium.step",
+            "jump": "@caverns_and_chasms:block.necromium.step",
+            "land": "@caverns_and_chasms:block.necromium.step"
+        },
+        "caverns_and_chasms_ornate_glass": {
+            "walk": "@caverns_and_chasms:block.ornate_glass.step",
+            "run": "@caverns_and_chasms:block.ornate_glass.step",
+            "jump": "@caverns_and_chasms:block.ornate_glass.step",
+            "land": "@caverns_and_chasms:block.ornate_glass.step"
+        },
+        "caverns_and_chasms_polished_dripstone": {
+            "walk": "@caverns_and_chasms:block.polished_dripstone.step",
+            "run": "@caverns_and_chasms:block.polished_dripstone.step",
+            "jump": "@caverns_and_chasms:block.polished_dripstone.step",
+            "land": "@caverns_and_chasms:block.polished_dripstone.step"
+        },
+        "caverns_and_chasms_polished_tuff": {
+            "walk": "@caverns_and_chasms:block.polished_tuff.step",
+            "run": "@caverns_and_chasms:block.polished_tuff.step",
+            "jump": "@caverns_and_chasms:block.polished_tuff.step",
+            "land": "@caverns_and_chasms:block.polished_tuff.step"
+        },
+        "caverns_and_chasms_refractor": {
+            "walk": "@caverns_and_chasms:block.refractor.step",
+            "run": "@caverns_and_chasms:block.refractor.step",
+            "jump": "@caverns_and_chasms:block.refractor.step",
+            "land": "@caverns_and_chasms:block.refractor.step"
+        },
+        "caverns_and_chasms_rhyolite": {
+            "walk": "@caverns_and_chasms:block.rhyolite.step",
+            "run": "@caverns_and_chasms:block.rhyolite.step",
+            "jump": "@caverns_and_chasms:block.rhyolite.step",
+            "land": "@caverns_and_chasms:block.rhyolite.step"
+        },
+        "caverns_and_chasms_rocky_dirt": {
+            "walk": "@caverns_and_chasms:block.rocky_dirt.step",
+            "run": "@caverns_and_chasms:block.rocky_dirt.step",
+            "jump": "@caverns_and_chasms:block.rocky_dirt.step",
+            "land": "@caverns_and_chasms:block.rocky_dirt.step"
+        },
+        "caverns_and_chasms_roller_door": {
+            "walk": "@caverns_and_chasms:block.roller_door.step",
+            "run": "@caverns_and_chasms:block.roller_door.step",
+            "jump": "@caverns_and_chasms:block.roller_door.step",
+            "land": "@caverns_and_chasms:block.roller_door.step"
+        },
+        "caverns_and_chasms_rotten_flesh": {
+            "walk": "@caverns_and_chasms:block.rotten_flesh.step",
+            "run": "@caverns_and_chasms:block.rotten_flesh.step",
+            "jump": "@caverns_and_chasms:block.rotten_flesh.step",
+            "land": "@caverns_and_chasms:block.rotten_flesh.step"
+        },
+        "caverns_and_chasms_saddled_egg": {
+            "walk": "@caverns_and_chasms:block.saddled_egg.step",
+            "run": "@caverns_and_chasms:block.saddled_egg.step",
+            "jump": "@caverns_and_chasms:block.saddled_egg.step",
+            "land": "@caverns_and_chasms:block.saddled_egg.step"
+        },
+        "caverns_and_chasms_sanguine": {
+            "walk": "@caverns_and_chasms:block.sanguine.step",
+            "run": "@caverns_and_chasms:block.sanguine.step",
+            "jump": "@caverns_and_chasms:block.sanguine.step",
+            "land": "@caverns_and_chasms:block.sanguine.step"
+        },
+        "caverns_and_chasms_silver": {
+            "walk": "@caverns_and_chasms:block.silver.step",
+            "run": "@caverns_and_chasms:block.silver.step",
+            "jump": "@caverns_and_chasms:block.silver.step",
+            "land": "@caverns_and_chasms:block.silver.step"
+        },
+        "caverns_and_chasms_soul_silver_ore": {
+            "walk": "@caverns_and_chasms:block.soul_silver_ore.step",
+            "run": "@caverns_and_chasms:block.soul_silver_ore.step",
+            "jump": "@caverns_and_chasms:block.soul_silver_ore.step",
+            "land": "@caverns_and_chasms:block.soul_silver_ore.step"
+        },
+        "caverns_and_chasms_sparkler": {
+            "walk": "@caverns_and_chasms:block.sparkler.step",
+            "run": "@caverns_and_chasms:block.sparkler.step",
+            "jump": "@caverns_and_chasms:block.sparkler.step",
+            "land": "@caverns_and_chasms:block.sparkler.step"
+        },
+        "caverns_and_chasms_spinel": {
+            "walk": "@caverns_and_chasms:block.spinel.step",
+            "run": "@caverns_and_chasms:block.spinel.step",
+            "jump": "@caverns_and_chasms:block.spinel.step",
+            "land": "@caverns_and_chasms:block.spinel.step"
+        },
+        "caverns_and_chasms_storage_duct": {
+            "walk": "@caverns_and_chasms:block.storage_duct.step",
+            "run": "@caverns_and_chasms:block.storage_duct.step",
+            "jump": "@caverns_and_chasms:block.storage_duct.step",
+            "land": "@caverns_and_chasms:block.storage_duct.step"
+        },
+        "caverns_and_chasms_sugilite": {
+            "walk": "@caverns_and_chasms:block.sugilite.step",
+            "run": "@caverns_and_chasms:block.sugilite.step",
+            "jump": "@caverns_and_chasms:block.sugilite.step",
+            "land": "@caverns_and_chasms:block.sugilite.step"
+        },
+        "caverns_and_chasms_tin": {
+            "walk": "@caverns_and_chasms:block.tin.step",
+            "run": "@caverns_and_chasms:block.tin.step",
+            "jump": "@caverns_and_chasms:block.tin.step",
+            "land": "@caverns_and_chasms:block.tin.step"
+        },
+        "caverns_and_chasms_tin_bulb": {
+            "walk": "@caverns_and_chasms:block.tin_bulb.step",
+            "run": "@caverns_and_chasms:block.tin_bulb.step",
+            "jump": "@caverns_and_chasms:block.tin_bulb.step",
+            "land": "@caverns_and_chasms:block.tin_bulb.step"
+        },
+        "caverns_and_chasms_tin_chain": {
+            "walk": "@caverns_and_chasms:block.tin_chain.step",
+            "run": "@caverns_and_chasms:block.tin_chain.step",
+            "jump": "@caverns_and_chasms:block.tin_chain.step",
+            "land": "@caverns_and_chasms:block.tin_chain.step"
+        },
+        "caverns_and_chasms_tin_ore": {
+            "walk": "@caverns_and_chasms:block.tin_ore.step",
+            "run": "@caverns_and_chasms:block.tin_ore.step",
+            "jump": "@caverns_and_chasms:block.tin_ore.step",
+            "land": "@caverns_and_chasms:block.tin_ore.step"
+        },
+        "caverns_and_chasms_tinplate": {
+            "walk": "@caverns_and_chasms:block.tinplate.step",
+            "run": "@caverns_and_chasms:block.tinplate.step",
+            "jump": "@caverns_and_chasms:block.tinplate.step",
+            "land": "@caverns_and_chasms:block.tinplate.step"
+        },
+        "caverns_and_chasms_tmt": {
+            "walk": "@caverns_and_chasms:block.tmt.step",
+            "run": "@caverns_and_chasms:block.tmt.step",
+            "jump": "@caverns_and_chasms:block.tmt.step",
+            "land": "@caverns_and_chasms:block.tmt.step"
+        },
+        "caverns_and_chasms_tuff_bricks": {
+            "walk": "@caverns_and_chasms:block.tuff_bricks.step",
+            "run": "@caverns_and_chasms:block.tuff_bricks.step",
+            "jump": "@caverns_and_chasms:block.tuff_bricks.step",
+            "land": "@caverns_and_chasms:block.tuff_bricks.step"
+        },
+        "caverns_and_chasms_turquoise": {
+            "walk": "@caverns_and_chasms:block.turquoise.step",
+            "run": "@caverns_and_chasms:block.turquoise.step",
+            "jump": "@caverns_and_chasms:block.turquoise.step",
+            "land": "@caverns_and_chasms:block.turquoise.step"
+        },
+        "caverns_and_chasms_zirconia": {
+            "walk": "@caverns_and_chasms:block.zirconia.step",
+            "run": "@caverns_and_chasms:block.zirconia.step",
+            "jump": "@caverns_and_chasms:block.zirconia.step",
+            "land": "@caverns_and_chasms:block.zirconia.step"
+        },
+        "endergetic_cluster": {
+            "walk": "@endergetic:block.cluster.step",
+            "run": "@endergetic:block.cluster.step",
+            "jump": "@endergetic:block.cluster.step",
+            "land": "@endergetic:block.cluster.step"
+        },
+        "endergetic_eetle_egg": {
+            "walk": "@endergetic:block.eetle_egg.step",
+            "run": "@endergetic:block.eetle_egg.step",
+            "jump": "@endergetic:block.eetle_egg.step",
+            "land": "@endergetic:block.eetle_egg.step"
+        },
+        "galosphere_allurite": {
+            "walk": "@galosphere:block.allurite.step",
+            "run": "@galosphere:block.allurite.step",
+            "jump": "@galosphere:block.allurite.step",
+            "land": "@galosphere:block.allurite.step"
+        },
+        "galosphere_allurite_cluster": {
+            "walk": "@galosphere:block.allurite_cluster.step",
+            "run": "@galosphere:block.allurite_cluster.step",
+            "jump": "@galosphere:block.allurite_cluster.step",
+            "land": "@galosphere:block.allurite_cluster.step"
+        },
+        "galosphere_bowl_lichen": {
+            "walk": "@galosphere:block.bowl_lichen.step",
+            "run": "@galosphere:block.bowl_lichen.step",
+            "jump": "@galosphere:block.bowl_lichen.step",
+            "land": "@galosphere:block.bowl_lichen.step"
+        },
+        "galosphere_combustion_table": {
+            "walk": "@galosphere:block.combustion_table.step",
+            "run": "@galosphere:block.combustion_table.step",
+            "jump": "@galosphere:block.combustion_table.step",
+            "land": "@galosphere:block.combustion_table.step"
+        },
+        "galosphere_gilded_beads": {
+            "walk": "@galosphere:block.gilded_beads.step",
+            "run": "@galosphere:block.gilded_beads.step",
+            "jump": "@galosphere:block.gilded_beads.step",
+            "land": "@galosphere:block.gilded_beads.step"
+        },
+        "galosphere_glow_ink_clumps": {
+            "walk": "@galosphere:block.glow_ink_clumps.step",
+            "run": "@galosphere:block.glow_ink_clumps.step",
+            "jump": "@galosphere:block.glow_ink_clumps.step",
+            "land": "@galosphere:block.glow_ink_clumps.step"
+        },
+        "galosphere_lichen_cordyceps": {
+            "walk": "@galosphere:block.lichen_cordyceps.step",
+            "run": "@galosphere:block.lichen_cordyceps.step",
+            "jump": "@galosphere:block.lichen_cordyceps.step",
+            "land": "@galosphere:block.lichen_cordyceps.step"
+        },
+        "galosphere_lichen_roots": {
+            "walk": "@galosphere:block.lichen_roots.step",
+            "run": "@galosphere:block.lichen_roots.step",
+            "jump": "@galosphere:block.lichen_roots.step",
+            "land": "@galosphere:block.lichen_roots.step"
+        },
+        "galosphere_lichen_shelf": {
+            "walk": "@galosphere:block.lichen_shelf.step",
+            "run": "@galosphere:block.lichen_shelf.step",
+            "jump": "@galosphere:block.lichen_shelf.step",
+            "land": "@galosphere:block.lichen_shelf.step"
+        },
+        "galosphere_lumiere": {
+            "walk": "@galosphere:block.lumiere.step",
+            "run": "@galosphere:block.lumiere.step",
+            "jump": "@galosphere:block.lumiere.step",
+            "land": "@galosphere:block.lumiere.step"
+        },
+        "galosphere_lumiere_cluster": {
+            "walk": "@galosphere:block.lumiere_cluster.step",
+            "run": "@galosphere:block.lumiere_cluster.step",
+            "jump": "@galosphere:block.lumiere_cluster.step",
+            "land": "@galosphere:block.lumiere_cluster.step"
+        },
+        "galosphere_monstrometer": {
+            "walk": "@galosphere:block.monstrometer.step",
+            "run": "@galosphere:block.monstrometer.step",
+            "jump": "@galosphere:block.monstrometer.step",
+            "land": "@galosphere:block.monstrometer.step"
+        },
+        "galosphere_pink_salt_cluster": {
+            "walk": "@galosphere:block.pink_salt_cluster.step",
+            "run": "@galosphere:block.pink_salt_cluster.step",
+            "jump": "@galosphere:block.pink_salt_cluster.step",
+            "land": "@galosphere:block.pink_salt_cluster.step"
+        },
+        "galosphere_pink_salt_lamp": {
+            "walk": "@galosphere:block.pink_salt_lamp.step",
+            "run": "@galosphere:block.pink_salt_lamp.step",
+            "jump": "@galosphere:block.pink_salt_lamp.step",
+            "land": "@galosphere:block.pink_salt_lamp.step"
+        },
+        "galosphere_silver": {
+            "walk": "@galosphere:block.silver.step",
+            "run": "@galosphere:block.silver.step",
+            "jump": "@galosphere:block.silver.step",
+            "land": "@galosphere:block.silver.step"
+        },
+        "galosphere_silver_lattice": {
+            "walk": "@galosphere:block.silver_lattice.step",
+            "run": "@galosphere:block.silver_lattice.step",
+            "jump": "@galosphere:block.silver_lattice.step",
+            "land": "@galosphere:block.silver_lattice.step"
+        },
+        "galosphere_stranded_membrane": {
+            "walk": "@galosphere:block.stranded_membrane.step",
+            "run": "@galosphere:block.stranded_membrane.step",
+            "jump": "@galosphere:block.stranded_membrane.step",
+            "land": "@galosphere:block.stranded_membrane.step"
+        },
+        "infernalexp_dullstone": {
+            "walk": "@infernalexp:block.dullstone.step",
+            "run": "@infernalexp:block.dullstone.step",
+            "jump": "@infernalexp:block.dullstone.step",
+            "land": "@infernalexp:block.dullstone.step"
+        },
+        "irons_spellbooks_trial_spawner": {
+            "walk": "@irons_spellbooks:block.trial_spawner.step",
+            "run": "@irons_spellbooks:block.trial_spawner.step",
+            "jump": "@irons_spellbooks:block.trial_spawner.step",
+            "land": "@irons_spellbooks:block.trial_spawner.step"
+        },
+        "irons_spellbooks_vault": {
+            "walk": "@irons_spellbooks:block.vault.step",
+            "run": "@irons_spellbooks:block.vault.step",
+            "jump": "@irons_spellbooks:block.vault.step",
+            "land": "@irons_spellbooks:block.vault.step"
+        },
+        "netherexp_basalt_bricks": {
+            "walk": "@netherexp:block.basalt_bricks.step",
+            "run": "@netherexp:block.basalt_bricks.step",
+            "jump": "@netherexp:block.basalt_bricks.step",
+            "land": "@netherexp:block.basalt_bricks.step"
+        },
+        "netherexp_black_ice": {
+            "walk": "@netherexp:block.black_ice.step",
+            "run": "@netherexp:block.black_ice.step",
+            "jump": "@netherexp:block.black_ice.step",
+            "land": "@netherexp:block.black_ice.step"
+        },
+        "netherexp_blackstone": {
+            "walk": "@netherexp:block.blackstone.step",
+            "run": "@netherexp:block.blackstone.step",
+            "jump": "@netherexp:block.blackstone.step",
+            "land": "@netherexp:block.blackstone.step"
+        },
+        "netherexp_netherrack_bricks": {
+            "walk": "@netherexp:block.netherrack_bricks.step",
+            "run": "@netherexp:block.netherrack_bricks.step",
+            "jump": "@netherexp:block.netherrack_bricks.step",
+            "land": "@netherexp:block.netherrack_bricks.step"
+        },
+        "netherexp_polished_blackstone_bricks": {
+            "walk": "@netherexp:block.polished_blackstone_bricks.step",
+            "run": "@netherexp:block.polished_blackstone_bricks.step",
+            "jump": "@netherexp:block.polished_blackstone_bricks.step",
+            "land": "@netherexp:block.polished_blackstone_bricks.step"
+        },
+        "netherexp_smokestalk_wood": {
+            "walk": "@netherexp:block.smokestalk_wood.step",
+            "run": "@netherexp:block.smokestalk_wood.step",
+            "jump": "@netherexp:block.smokestalk_wood.step",
+            "land": "@netherexp:block.smokestalk_wood.step"
+        },
+        "netherexp_soul_candle": {
+            "walk": "@netherexp:block.soul_candle.step",
+            "run": "@netherexp:block.soul_candle.step",
+            "jump": "@netherexp:block.soul_candle.step",
+            "land": "@netherexp:block.soul_candle.step"
+        },
+        "netherexp_soul_slate": {
+            "walk": "@netherexp:block.soul_slate.step",
+            "run": "@netherexp:block.soul_slate.step",
+            "jump": "@netherexp:block.soul_slate.step",
+            "land": "@netherexp:block.soul_slate.step"
+        },
+        "netherexp_soul_slate_bricks": {
+            "walk": "@netherexp:block.soul_slate_bricks.step",
+            "run": "@netherexp:block.soul_slate_bricks.step",
+            "jump": "@netherexp:block.soul_slate_bricks.step",
+            "land": "@netherexp:block.soul_slate_bricks.step"
+        },
+        "netherexp_white_ash": {
+            "walk": "@netherexp:block.white_ash.step",
+            "run": "@netherexp:block.white_ash.step",
+            "jump": "@netherexp:block.white_ash.step",
+            "land": "@netherexp:block.white_ash.step"
+        },
+        "outer_end_outer_end_violite": {
+            "walk": "@outer_end:block.outer_end.violite.step",
+            "run": "@outer_end:block.outer_end.violite.step",
+            "jump": "@outer_end:block.outer_end.violite.step",
+            "land": "@outer_end:block.outer_end.violite.step"
+        },
+        "sounds_acacia_leaves": {
+            "walk": "@sounds:block.acacia_leaves.step",
+            "run": "@sounds:block.acacia_leaves.step",
+            "jump": "@sounds:block.acacia_leaves.step",
+            "land": "@sounds:block.acacia_leaves.step"
+        },
+        "sounds_acacia_log": {
+            "walk": "@sounds:block.acacia_log.step",
+            "run": "@sounds:block.acacia_log.step",
+            "jump": "@sounds:block.acacia_log.step",
+            "land": "@sounds:block.acacia_log.step"
+        },
+        "sounds_acacia_planks": {
+            "walk": "@sounds:block.acacia_planks.step",
+            "run": "@sounds:block.acacia_planks.step",
+            "jump": "@sounds:block.acacia_planks.step",
+            "land": "@sounds:block.acacia_planks.step"
+        },
+        "sounds_barrel": {
+            "walk": "@sounds:block.barrel.step",
+            "run": "@sounds:block.barrel.step",
+            "jump": "@sounds:block.barrel.step",
+            "land": "@sounds:block.barrel.step"
+        },
+        "sounds_birch_leaves": {
+            "walk": "@sounds:block.birch_leaves.step",
+            "run": "@sounds:block.birch_leaves.step",
+            "jump": "@sounds:block.birch_leaves.step",
+            "land": "@sounds:block.birch_leaves.step"
+        },
+        "sounds_birch_log": {
+            "walk": "@sounds:block.birch_log.step",
+            "run": "@sounds:block.birch_log.step",
+            "jump": "@sounds:block.birch_log.step",
+            "land": "@sounds:block.birch_log.step"
+        },
+        "sounds_birch_object": {
+            "walk": "@sounds:block.birch_object.step",
+            "run": "@sounds:block.birch_object.step",
+            "jump": "@sounds:block.birch_object.step",
+            "land": "@sounds:block.birch_object.step"
+        },
+        "sounds_birch_planks": {
+            "walk": "@sounds:block.birch_planks.step",
+            "run": "@sounds:block.birch_planks.step",
+            "jump": "@sounds:block.birch_planks.step",
+            "land": "@sounds:block.birch_planks.step"
+        },
+        "sounds_bookshelf": {
+            "walk": "@sounds:block.bookshelf.step",
+            "run": "@sounds:block.bookshelf.step",
+            "jump": "@sounds:block.bookshelf.step",
+            "land": "@sounds:block.bookshelf.step"
+        },
+        "sounds_chest": {
+            "walk": "@sounds:block.chest.step",
+            "run": "@sounds:block.chest.step",
+            "jump": "@sounds:block.chest.step",
+            "land": "@sounds:block.chest.step"
+        },
+        "sounds_clay": {
+            "walk": "@sounds:block.clay.step",
+            "run": "@sounds:block.clay.step",
+            "jump": "@sounds:block.clay.step",
+            "land": "@sounds:block.clay.step"
+        },
+        "sounds_cobblestone": {
+            "walk": "@sounds:block.cobblestone.step",
+            "run": "@sounds:block.cobblestone.step",
+            "jump": "@sounds:block.cobblestone.step",
+            "land": "@sounds:block.cobblestone.step"
+        },
+        "sounds_copper_ore": {
+            "walk": "@sounds:block.copper_ore.step",
+            "run": "@sounds:block.copper_ore.step",
+            "jump": "@sounds:block.copper_ore.step",
+            "land": "@sounds:block.copper_ore.step"
+        },
+        "sounds_deepslate_copper_ore": {
+            "walk": "@sounds:block.deepslate_copper_ore.step",
+            "run": "@sounds:block.deepslate_copper_ore.step",
+            "jump": "@sounds:block.deepslate_copper_ore.step",
+            "land": "@sounds:block.deepslate_copper_ore.step"
+        },
+        "sounds_deepslate_gold_ore": {
+            "walk": "@sounds:block.deepslate_gold_ore.step",
+            "run": "@sounds:block.deepslate_gold_ore.step",
+            "jump": "@sounds:block.deepslate_gold_ore.step",
+            "land": "@sounds:block.deepslate_gold_ore.step"
+        },
+        "sounds_deepslate_iron_ore": {
+            "walk": "@sounds:block.deepslate_iron_ore.step",
+            "run": "@sounds:block.deepslate_iron_ore.step",
+            "jump": "@sounds:block.deepslate_iron_ore.step",
+            "land": "@sounds:block.deepslate_iron_ore.step"
+        },
+        "sounds_glass": {
+            "walk": "@sounds:block.glass.step",
+            "run": "@sounds:block.glass.step",
+            "jump": "@sounds:block.glass.step",
+            "land": "@sounds:block.glass.step"
+        },
+        "sounds_gold_block": {
+            "walk": "@sounds:block.gold_block.step",
+            "run": "@sounds:block.gold_block.step",
+            "jump": "@sounds:block.gold_block.step",
+            "land": "@sounds:block.gold_block.step"
+        },
+        "sounds_gold_ore": {
+            "walk": "@sounds:block.gold_ore.step",
+            "run": "@sounds:block.gold_ore.step",
+            "jump": "@sounds:block.gold_ore.step",
+            "land": "@sounds:block.gold_ore.step"
+        },
+        "sounds_gravel": {
+            "walk": "@sounds:block.gravel.step",
+            "run": "@sounds:block.gravel.step",
+            "jump": "@sounds:block.gravel.step",
+            "land": "@sounds:block.gravel.step"
+        },
+        "sounds_hay_block": {
+            "walk": "@sounds:block.hay_block.step",
+            "run": "@sounds:block.hay_block.step",
+            "jump": "@sounds:block.hay_block.step",
+            "land": "@sounds:block.hay_block.step"
+        },
+        "sounds_ice": {
+            "walk": "@sounds:block.ice.step",
+            "run": "@sounds:block.ice.step",
+            "jump": "@sounds:block.ice.step",
+            "land": "@sounds:block.ice.step"
+        },
+        "sounds_iron_block": {
+            "walk": "@sounds:block.iron_block.step",
+            "run": "@sounds:block.iron_block.step",
+            "jump": "@sounds:block.iron_block.step",
+            "land": "@sounds:block.iron_block.step"
+        },
+        "sounds_iron_ore": {
+            "walk": "@sounds:block.iron_ore.step",
+            "run": "@sounds:block.iron_ore.step",
+            "jump": "@sounds:block.iron_ore.step",
+            "land": "@sounds:block.iron_ore.step"
+        },
+        "sounds_jungle_leaves": {
+            "walk": "@sounds:block.jungle_leaves.step",
+            "run": "@sounds:block.jungle_leaves.step",
+            "jump": "@sounds:block.jungle_leaves.step",
+            "land": "@sounds:block.jungle_leaves.step"
+        },
+        "sounds_jungle_object": {
+            "walk": "@sounds:block.jungle_object.step",
+            "run": "@sounds:block.jungle_object.step",
+            "jump": "@sounds:block.jungle_object.step",
+            "land": "@sounds:block.jungle_object.step"
+        },
+        "sounds_jungle_planks": {
+            "walk": "@sounds:block.jungle_planks.step",
+            "run": "@sounds:block.jungle_planks.step",
+            "jump": "@sounds:block.jungle_planks.step",
+            "land": "@sounds:block.jungle_planks.step"
+        },
+        "sounds_loom": {
+            "walk": "@sounds:block.loom.step",
+            "run": "@sounds:block.loom.step",
+            "jump": "@sounds:block.loom.step",
+            "land": "@sounds:block.loom.step"
+        },
+        "sounds_magma_block": {
+            "walk": "@sounds:block.magma_block.step",
+            "run": "@sounds:block.magma_block.step",
+            "jump": "@sounds:block.magma_block.step",
+            "land": "@sounds:block.magma_block.step"
+        },
+        "sounds_mangrove_leaves": {
+            "walk": "@sounds:block.mangrove_leaves.step",
+            "run": "@sounds:block.mangrove_leaves.step",
+            "jump": "@sounds:block.mangrove_leaves.step",
+            "land": "@sounds:block.mangrove_leaves.step"
+        },
+        "sounds_mangrove_log": {
+            "walk": "@sounds:block.mangrove_log.step",
+            "run": "@sounds:block.mangrove_log.step",
+            "jump": "@sounds:block.mangrove_log.step",
+            "land": "@sounds:block.mangrove_log.step"
+        },
+        "sounds_mangrove_object": {
+            "walk": "@sounds:block.mangrove_object.step",
+            "run": "@sounds:block.mangrove_object.step",
+            "jump": "@sounds:block.mangrove_object.step",
+            "land": "@sounds:block.mangrove_object.step"
+        },
+        "sounds_mangrove_planks": {
+            "walk": "@sounds:block.mangrove_planks.step",
+            "run": "@sounds:block.mangrove_planks.step",
+            "jump": "@sounds:block.mangrove_planks.step",
+            "land": "@sounds:block.mangrove_planks.step"
+        },
+        "sounds_mossy_cobblestone": {
+            "walk": "@sounds:block.mossy_cobblestone.step",
+            "run": "@sounds:block.mossy_cobblestone.step",
+            "jump": "@sounds:block.mossy_cobblestone.step",
+            "land": "@sounds:block.mossy_cobblestone.step"
+        },
+        "sounds_mossy_stone_bricks": {
+            "walk": "@sounds:block.mossy_stone_bricks.step",
+            "run": "@sounds:block.mossy_stone_bricks.step",
+            "jump": "@sounds:block.mossy_stone_bricks.step",
+            "land": "@sounds:block.mossy_stone_bricks.step"
+        },
+        "sounds_oak_log": {
+            "walk": "@sounds:block.oak_log.step",
+            "run": "@sounds:block.oak_log.step",
+            "jump": "@sounds:block.oak_log.step",
+            "land": "@sounds:block.oak_log.step"
+        },
+        "sounds_packed_ice": {
+            "walk": "@sounds:block.packed_ice.step",
+            "run": "@sounds:block.packed_ice.step",
+            "jump": "@sounds:block.packed_ice.step",
+            "land": "@sounds:block.packed_ice.step"
+        },
+        "sounds_quartz": {
+            "walk": "@sounds:block.quartz.step",
+            "run": "@sounds:block.quartz.step",
+            "jump": "@sounds:block.quartz.step",
+            "land": "@sounds:block.quartz.step"
+        },
+        "sounds_raw_gold_block": {
+            "walk": "@sounds:block.raw_gold_block.step",
+            "run": "@sounds:block.raw_gold_block.step",
+            "jump": "@sounds:block.raw_gold_block.step",
+            "land": "@sounds:block.raw_gold_block.step"
+        },
+        "sounds_sandstone": {
+            "walk": "@sounds:block.sandstone.step",
+            "run": "@sounds:block.sandstone.step",
+            "jump": "@sounds:block.sandstone.step",
+            "land": "@sounds:block.sandstone.step"
+        },
+        "sounds_sheet_metal": {
+            "walk": "@sounds:block.sheet_metal.step",
+            "run": "@sounds:block.sheet_metal.step",
+            "jump": "@sounds:block.sheet_metal.step",
+            "land": "@sounds:block.sheet_metal.step"
+        },
+        "sounds_spruce_leaves": {
+            "walk": "@sounds:block.spruce_leaves.step",
+            "run": "@sounds:block.spruce_leaves.step",
+            "jump": "@sounds:block.spruce_leaves.step",
+            "land": "@sounds:block.spruce_leaves.step"
+        },
+        "sounds_spruce_log": {
+            "walk": "@sounds:block.spruce_log.step",
+            "run": "@sounds:block.spruce_log.step",
+            "jump": "@sounds:block.spruce_log.step",
+            "land": "@sounds:block.spruce_log.step"
+        },
+        "sounds_spruce_object": {
+            "walk": "@sounds:block.spruce_object.step",
+            "run": "@sounds:block.spruce_object.step",
+            "jump": "@sounds:block.spruce_object.step",
+            "land": "@sounds:block.spruce_object.step"
+        },
+        "sounds_spruce_planks": {
+            "walk": "@sounds:block.spruce_planks.step",
+            "run": "@sounds:block.spruce_planks.step",
+            "jump": "@sounds:block.spruce_planks.step",
+            "land": "@sounds:block.spruce_planks.step"
+        },
+        "sounds_stone_bricks": {
+            "walk": "@sounds:block.stone_bricks.step",
+            "run": "@sounds:block.stone_bricks.step",
+            "jump": "@sounds:block.stone_bricks.step",
+            "land": "@sounds:block.stone_bricks.step"
+        },
+        "supplementaries_present": {
+            "walk": "@supplementaries:block.present.step",
+            "run": "@supplementaries:block.present.step",
+            "jump": "@supplementaries:block.present.step",
+            "land": "@supplementaries:block.present.step"
+        },
+        "supplementaries_rope": {
+            "walk": "@supplementaries:block.rope.step",
+            "run": "@supplementaries:block.rope.step",
+            "jump": "@supplementaries:block.rope.step",
+            "land": "@supplementaries:block.rope.step"
+        },
+        "supplementaries_slidy_block": {
+            "walk": "@supplementaries:block.slidy_block.step",
+            "run": "@supplementaries:block.slidy_block.step",
+            "jump": "@supplementaries:block.slidy_block.step",
+            "land": "@supplementaries:block.slidy_block.step"
         }
     }
 }
