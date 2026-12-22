@@ -19,7 +19,7 @@
 			id: "7977CFE487433B9A"
 			rewards: [{
 				count: 15
-				id: "09A5869AF87A8071"
+				id: "03F5473613BB4817"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -40,7 +40,7 @@
 			id: "71805D96B1D5B73D"
 			rewards: [{
 				count: 17
-				id: "16D0E8C56276C7EC"
+				id: "47C0C074596937D7"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -59,7 +59,7 @@
 			id: "04E46F0C677D03AD"
 			rewards: [{
 				count: 17
-				id: "7B678A0EF4200683"
+				id: "6F4EFBCA533DE713"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -78,7 +78,7 @@
 			id: "300F99C030AD21D4"
 			rewards: [{
 				count: 17
-				id: "7F5019B16D27A247"
+				id: "58E96DA9EE42FBC0"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -97,7 +97,7 @@
 			id: "64D109363C42B7C0"
 			rewards: [{
 				count: 17
-				id: "530A89F4FD49C673"
+				id: "4DCF4335A7D44EDF"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -116,7 +116,7 @@
 			id: "375C325B0765366D"
 			rewards: [{
 				count: 17
-				id: "4ABC37B0C84C4A57"
+				id: "60345B9CCE100AF3"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -135,7 +135,7 @@
 			id: "030B76431A011336"
 			rewards: [{
 				count: 17
-				id: "251C71539835E844"
+				id: "35D4225D61D28CA2"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -154,7 +154,7 @@
 			id: "493527566FAE325B"
 			rewards: [{
 				count: 17
-				id: "71E8A366410E81E7"
+				id: "64E831393C28C2EE"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -172,7 +172,7 @@
 			id: "70C26837CEF88353"
 			rewards: [{
 				count: 17
-				id: "1C45BF0282ED93BB"
+				id: "0E21D0AE050FFC16"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -191,7 +191,7 @@
 			id: "2F538706DF609B78"
 			rewards: [{
 				count: 18
-				id: "165BB9A3001422D2"
+				id: "3A5BCB574382A515"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -217,7 +217,7 @@
 			id: "667DD4FDB6E1F92A"
 			rewards: [{
 				count: 17
-				id: "1E92C1B2188301DF"
+				id: "2012B4FBC93E5D42"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -235,7 +235,7 @@
 			id: "7DD927B9F4F50CC1"
 			rewards: [{
 				count: 25
-				id: "32F1DDECFA7E7FD4"
+				id: "14D5236C7BDC2398"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -254,7 +254,7 @@
 			id: "049D75FABDF56178"
 			rewards: [{
 				count: 18
-				id: "4A5EE9CA30ECF85D"
+				id: "6BF776A3884C4BA4"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -295,7 +295,7 @@
 			id: "5A9395C87DAFFC73"
 			rewards: [{
 				count: 15
-				id: "64B0D7FF19A97D6A"
+				id: "39BB9A947F06A42F"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -313,7 +313,7 @@
 			id: "254EED6A452E3F71"
 			rewards: [{
 				count: 17
-				id: "5A8EE97EB51C20E4"
+				id: "5BB6DFD2A2F618C0"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -344,7 +344,7 @@
 			id: "3C063940B82E6A4E"
 			rewards: [{
 				count: 18
-				id: "378E2D384E5151C6"
+				id: "2A52200C2A55FCD5"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -371,7 +371,7 @@
 			id: "7036A40B4629174F"
 			rewards: [{
 				count: 18
-				id: "706732534836F00B"
+				id: "347A0333E0D7C353"
 				item: "lightmanscurrency:coin_copper"
 				type: "item"
 			}]
@@ -394,6 +394,12 @@
 			dependencies: ["7977CFE487433B9A"]
 			icon: "corn_delight:wild_corn"
 			id: "36285070A279604D"
+			rewards: [{
+				count: 17
+				id: "496E1AF6E9A025C8"
+				item: "lightmanscurrency:coin_copper"
+				type: "item"
+			}]
 			subtitle: "Found in flat and temperate biomes"
 			tasks: [{
 				id: "7953267A5F4C6DD1"

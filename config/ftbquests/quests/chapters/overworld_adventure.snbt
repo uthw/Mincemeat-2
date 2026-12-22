@@ -81,7 +81,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "0C7CF532C6A81B54"
+					id: "7BEEE4DC0818CE76"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -127,7 +127,7 @@
 			id: "0579360EE0F0D4AD"
 			rewards: [{
 				count: 5
-				id: "34EE31267C4569AC"
+				id: "1037966500E8FCA4"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -185,7 +185,7 @@
 			id: "1808E3ABC3AF6D82"
 			rewards: [{
 				count: 2
-				id: "682C24D7D2AE04C0"
+				id: "6EC9B1BD3FEBEE92"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -248,7 +248,7 @@
 			rewards: [
 				{
 					count: 4
-					id: "60B3627B1866AA62"
+					id: "60F2180116E3EEF0"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -331,7 +331,7 @@
 			id: "2287726086131598"
 			rewards: [{
 				count: 4
-				id: "309F4B08A583B641"
+				id: "336B4EB86E7DA1B7"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -367,7 +367,7 @@
 			invisible: true
 			rewards: [{
 				count: 4
-				id: "4BB14412FFE7529C"
+				id: "4078F49854A7AD19"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -392,7 +392,7 @@
 			invisible: true
 			rewards: [{
 				count: 4
-				id: "1960A6B43915BC32"
+				id: "33EA0ECB6FE01C3D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -423,7 +423,7 @@
 			invisible: true
 			rewards: [{
 				count: 4
-				id: "4D6D2E3673EE9812"
+				id: "258636291991F6B8"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -448,7 +448,7 @@
 			invisible: true
 			rewards: [{
 				count: 4
-				id: "111A9D2C080D71C6"
+				id: "0BDB6E3A5495F0B6"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -486,7 +486,7 @@
 			invisible: true
 			rewards: [{
 				count: 4
-				id: "3F06A4AFC17F28A2"
+				id: "7AA08B8B529C5C50"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -784,7 +784,7 @@
 			id: "0522653117110CC8"
 			rewards: [{
 				count: 2
-				id: "22F7E9E185C61E06"
+				id: "68054B7337A7862C"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -917,7 +917,7 @@
 			id: "08813A660A2B1A5A"
 			rewards: [{
 				count: 3
-				id: "08330D82F8A5DBF6"
+				id: "116B39A8B502CB9B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -934,7 +934,7 @@
 			id: "5B149E24369F09ED"
 			rewards: [{
 				count: 3
-				id: "7E3BFFB9FA3648FB"
+				id: "69487F125839C56F"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -952,7 +952,7 @@
 			id: "56792465EBD9F4C1"
 			rewards: [{
 				count: 5
-				id: "78CFC567E9AD67D2"
+				id: "2D52CAEEE49C573B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1007,7 +1007,7 @@
 			id: "4FBF403602D611F5"
 			rewards: [{
 				count: 3
-				id: "61DE1FD32FFC089D"
+				id: "262F1DACB288DDBD"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1059,7 +1059,7 @@
 			id: "365E0C8A9768664A"
 			rewards: [{
 				count: 4
-				id: "3A27AD0B9A0549B1"
+				id: "3461D469943ED03D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1090,7 +1090,7 @@
 			id: "7491B85F3E282774"
 			rewards: [{
 				count: 4
-				id: "133627D9FD20A196"
+				id: "073401E6CD6ED47D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1120,7 +1120,7 @@
 			id: "66A3D9F944D1965A"
 			rewards: [{
 				count: 4
-				id: "43573BFE78A94671"
+				id: "6A76CDCF2A5D5B6D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1145,7 +1145,7 @@
 			id: "104229AD939B60C2"
 			rewards: [{
 				count: 4
-				id: "55187254D643D713"
+				id: "17AB9803FAAE8DB5"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1180,7 +1180,7 @@
 			id: "66379C8C9AB2C51B"
 			rewards: [{
 				count: 4
-				id: "227C16D5ED42F8A5"
+				id: "6445FDE151D35189"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1203,7 +1203,7 @@
 			id: "665D577C17F2A23D"
 			rewards: [{
 				count: 3
-				id: "16566A356F9BBFF5"
+				id: "3686F2F691D65A9B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1231,7 +1231,7 @@
 			id: "7ABBA605B0C18FBD"
 			rewards: [{
 				count: 4
-				id: "2A91B1BCB72399A7"
+				id: "4F47B53CEFFC21FA"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1255,7 +1255,7 @@
 			id: "65853019D72D1C19"
 			rewards: [{
 				count: 4
-				id: "2893A74AEE677745"
+				id: "2B4BE6BCA73EA2CE"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1289,7 +1289,7 @@
 			id: "14912F7215D1DA76"
 			rewards: [{
 				count: 4
-				id: "228123362ADFB38A"
+				id: "12FC55E3CA16E8C8"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1347,7 +1347,7 @@
 			id: "037FF3083AB9540A"
 			rewards: [{
 				count: 4
-				id: "3FBF8A42C40DFC82"
+				id: "6613BEED7FABCEA7"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1372,7 +1372,7 @@
 			id: "446B39B10B58282C"
 			rewards: [{
 				count: 3
-				id: "383C0603F72B260A"
+				id: "56D670A0BCFFC938"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1396,7 +1396,7 @@
 			id: "3BF2B14D3C047D6D"
 			rewards: [{
 				count: 5
-				id: "24A3F0DDEFB8F769"
+				id: "430CC21AB609E610"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1457,7 +1457,7 @@
 			id: "3D5E13147B9022C3"
 			rewards: [{
 				count: 4
-				id: "7742D00847C80658"
+				id: "6C83E07E55D21FE7"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1500,7 +1500,7 @@
 			rewards: [
 				{
 					count: 3
-					id: "330525D89DAACD07"
+					id: "37903C1614E80214"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -1537,7 +1537,7 @@
 			id: "0D24AF036EA999ED"
 			rewards: [{
 				count: 3
-				id: "68CB9836DAB7E063"
+				id: "70DC11798F77892E"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1561,7 +1561,7 @@
 			id: "6AA9EFDF2749A2FB"
 			rewards: [{
 				count: 4
-				id: "43A3B0A5CAE86908"
+				id: "0273A617113615A0"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1586,7 +1586,7 @@
 			id: "5DBFCD2E79D22E51"
 			rewards: [{
 				count: 3
-				id: "2670377C91F4F53C"
+				id: "0B49A856094D293C"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1605,7 +1605,7 @@
 			id: "4E163D969F4B9C9F"
 			rewards: [{
 				count: 3
-				id: "696809C8113E9056"
+				id: "02F054A9B5784915"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1623,7 +1623,7 @@
 			id: "7ACC2DAC646A3E89"
 			rewards: [{
 				count: 5
-				id: "01945C470A5301A6"
+				id: "391709CEDDB68E43"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1708,7 +1708,7 @@
 			id: "7EB9F437E980E400"
 			rewards: [{
 				count: 4
-				id: "3B396C189DCD1F20"
+				id: "7EDB774E85B8BF1F"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1764,7 +1764,7 @@
 			id: "2161A23771C7D7BC"
 			rewards: [{
 				count: 4
-				id: "3F10F34739DD5619"
+				id: "5C92D418883D6E3C"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1811,7 +1811,7 @@
 			id: "6B27AAA29B087E79"
 			rewards: [{
 				count: 3
-				id: "631233E7BFFA2292"
+				id: "7F89F648328A8968"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1830,7 +1830,7 @@
 			id: "4EBF7BC295F4BA5C"
 			rewards: [{
 				count: 4
-				id: "16F06E4E86C4D785"
+				id: "2E8A6D0816E71EBC"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -1875,7 +1875,7 @@
 			id: "482C2813DBA6D925"
 			rewards: [{
 				count: 4
-				id: "18AE062D0E07DBA2"
+				id: "2B8E7CBACB615975"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2022,7 +2022,7 @@
 			invisible: true
 			rewards: [{
 				count: 4
-				id: "2A5EE543A4137B21"
+				id: "3ADB205D60F85A5B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2055,7 +2055,7 @@
 			id: "49975EE359AD20F3"
 			rewards: [{
 				count: 2
-				id: "3BABE36744F45B45"
+				id: "518EA53249DB10A5"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2078,7 +2078,7 @@
 			id: "5C9813AF465AC6A3"
 			rewards: [{
 				count: 5
-				id: "3B8FE0D3C6F48B37"
+				id: "4C1E32A5B1483A83"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2097,7 +2097,7 @@
 			id: "2637C46156FAF5E4"
 			rewards: [{
 				count: 5
-				id: "0C9456E843C3BDB4"
+				id: "3C304EEE81FDB7F3"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2114,7 +2114,7 @@
 			id: "48B996BDDEA77AF2"
 			rewards: [{
 				count: 5
-				id: "4B90B82672798642"
+				id: "542C79215C62CA25"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2131,7 +2131,7 @@
 			id: "0D9CED136C03F421"
 			rewards: [{
 				count: 5
-				id: "4BF9F1CC9127FED1"
+				id: "1B9DDD122536089A"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2234,7 +2234,7 @@
 			id: "52703C0374BD3492"
 			rewards: [{
 				count: 2
-				id: "5B7A439B6F86DCAC"
+				id: "6056C393AE78E9AA"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2288,7 +2288,7 @@
 			id: "1B8E4A72A675FF9D"
 			rewards: [{
 				count: 2
-				id: "423B64C9065C1106"
+				id: "4E3F5523A8B26866"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2313,7 +2313,7 @@
 			id: "0AA5EC48FDAEEDDF"
 			rewards: [{
 				count: 3
-				id: "1C25E18CD30F81B5"
+				id: "47DC95F46C6465C8"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2348,7 +2348,7 @@
 			id: "70114AE9DEBF79F6"
 			rewards: [{
 				count: 2
-				id: "51C3552C622E5C0D"
+				id: "1B7B29357B0F4C86"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2380,7 +2380,7 @@
 			id: "75D195C89EEFC1A2"
 			rewards: [{
 				count: 2
-				id: "228CC8CF0A50E2C6"
+				id: "02456C73F4FF20C5"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2416,7 +2416,7 @@
 			id: "4D8E61449F85F893"
 			rewards: [{
 				count: 4
-				id: "3B6B2309A8A9FC38"
+				id: "0CFAF401F71D957D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2437,7 +2437,7 @@
 			id: "2CBE39630F119B55"
 			rewards: [{
 				count: 5
-				id: "612A48CFB9E3BAAF"
+				id: "778FC6F12DD047C4"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2468,7 +2468,7 @@
 			id: "1F9A394264C7C588"
 			rewards: [{
 				count: 3
-				id: "1260C617790C0261"
+				id: "01EE0EE682ECB71F"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2499,7 +2499,7 @@
 			id: "3210DD63988972BA"
 			rewards: [{
 				count: 4
-				id: "1E59FB6C388D60CF"
+				id: "21FB1098F35F5B3B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2577,7 +2577,7 @@
 			id: "2150984E9EF5452C"
 			rewards: [{
 				count: 2
-				id: "252BCEFD0F5F9897"
+				id: "3180C4C0CA5E779D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2600,7 +2600,7 @@
 			id: "632640CDF9AF2DBE"
 			rewards: [{
 				count: 2
-				id: "567A3593A461EB23"
+				id: "6F5ECA045A8619C8"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2619,7 +2619,7 @@
 			id: "72F0C2B9D4782D12"
 			rewards: [{
 				count: 2
-				id: "5F05FF9A1B6EFA86"
+				id: "50C1B7904062D9B1"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2641,7 +2641,7 @@
 			id: "052D2984A4B8D141"
 			rewards: [{
 				count: 2
-				id: "48F3A755F087A12D"
+				id: "7272D74C2E7B2F29"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2659,7 +2659,7 @@
 			id: "3DFF597B8C9D9044"
 			rewards: [{
 				count: 2
-				id: "57C33535C9AC840E"
+				id: "0349356CA83D643D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2683,7 +2683,7 @@
 			id: "76760CA30AA5D115"
 			rewards: [{
 				count: 2
-				id: "76CDE0FC72E58C15"
+				id: "4DFB82584FB91B25"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2701,7 +2701,7 @@
 			id: "4004BEC83A1088B0"
 			rewards: [{
 				count: 2
-				id: "157CB7C28DE8C281"
+				id: "26AD49A35682FE80"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2719,7 +2719,7 @@
 			id: "726879A0021AFF3F"
 			rewards: [{
 				count: 2
-				id: "02D666AA7E10706B"
+				id: "39DE680D28D6C284"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2747,7 +2747,7 @@
 			id: "121F1EAAE65AB2E5"
 			rewards: [{
 				count: 2
-				id: "3F71ADF4B9C5C839"
+				id: "5B8B1E5800579752"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2770,7 +2770,7 @@
 			id: "2BB731D26F3679F0"
 			rewards: [{
 				count: 2
-				id: "513325EDED57087F"
+				id: "095EBB40DEAE7FA1"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2787,7 +2787,7 @@
 			id: "740663ADBDDA1FB7"
 			rewards: [{
 				count: 2
-				id: "75308D13CB7DB875"
+				id: "414B59732B74E61D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2805,7 +2805,7 @@
 			id: "227EBBF0DFD6D002"
 			rewards: [{
 				count: 2
-				id: "7A6EEFF4C2C1E9C6"
+				id: "66F822A9938F15FC"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2854,7 +2854,7 @@
 			optional: true
 			rewards: [{
 				count: 3
-				id: "20949095D17596A1"
+				id: "75AB6F27CFD9D527"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2882,7 +2882,7 @@
 			id: "032F477572659E04"
 			rewards: [{
 				count: 3
-				id: "255AFEAE995612C1"
+				id: "3B37287432D97690"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2924,7 +2924,7 @@
 			optional: true
 			rewards: [{
 				count: 2
-				id: "594222856BBAFC75"
+				id: "0AB8A66236D59D28"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -2949,7 +2949,7 @@
 			id: "4BA287398A12F31C"
 			rewards: [{
 				count: 2
-				id: "30E099037078B7D6"
+				id: "1C433232EC06BE61"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3000,7 +3000,7 @@
 			id: "081460416503B7FE"
 			rewards: [{
 				count: 2
-				id: "200809031A9EEF13"
+				id: "0E5DB1CB62F41F26"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3029,7 +3029,7 @@
 			id: "41CFD7AE2F36AA58"
 			rewards: [{
 				count: 3
-				id: "022DF6976C37FA83"
+				id: "19597F1AED4A74C7"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3097,7 +3097,7 @@
 			id: "3FEEF3599DE97195"
 			rewards: [{
 				count: 2
-				id: "35B7D8168FB14D10"
+				id: "3FE588F7B4E18827"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3121,7 +3121,7 @@
 			id: "0CD905D34A83DF54"
 			rewards: [{
 				count: 2
-				id: "2857FD986B32103A"
+				id: "431CB64022E5EBEE"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3138,7 +3138,7 @@
 			id: "1EE46DC52EF89C95"
 			rewards: [{
 				count: 2
-				id: "0E9F5EFFDD789844"
+				id: "7E95BEF097AEBAFC"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3156,7 +3156,7 @@
 			id: "6DAD1C2E71451CF8"
 			rewards: [{
 				count: 2
-				id: "0081E45EF3D79599"
+				id: "5B122593EE2988B4"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3206,7 +3206,7 @@
 			id: "4FB85B4B5F80EACD"
 			rewards: [{
 				count: 6
-				id: "0388E4B56BEA1604"
+				id: "4FCF92E91F77BC1D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3284,7 +3284,7 @@
 			id: "431AB26EA0ED2433"
 			rewards: [{
 				count: 6
-				id: "664738707676C9DC"
+				id: "2D3768CC71FFEF14"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3312,7 +3312,7 @@
 			id: "6AFCFE64493D848E"
 			rewards: [{
 				count: 6
-				id: "081584A431AE5781"
+				id: "0E464B10BFBE4A3E"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3338,7 +3338,7 @@
 			optional: true
 			rewards: [{
 				count: 5
-				id: "412C6F1266176040"
+				id: "128B9EC976EF469B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3362,7 +3362,7 @@
 			id: "6030F09BDD1A5FA6"
 			rewards: [{
 				count: 6
-				id: "48A5BD2C7A06D091"
+				id: "4AD1FBD59CA0CA87"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3399,7 +3399,7 @@
 			id: "5AF9020E9AC8C2D6"
 			rewards: [{
 				count: 2
-				id: "0F070D8FF536845F"
+				id: "2CB6E65394CBDF95"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3421,7 +3421,7 @@
 			id: "0B5AD8BF86E068A0"
 			rewards: [{
 				count: 6
-				id: "6169AE257013F99C"
+				id: "0A5E36E5E9B78E65"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3449,7 +3449,7 @@
 			id: "1FD18DA475F5347D"
 			rewards: [{
 				count: 6
-				id: "6E55D87658D67F36"
+				id: "78095516A7C3DC09"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3502,7 +3502,7 @@
 			id: "56B51E74AE4F90A9"
 			rewards: [{
 				count: 5
-				id: "1DD3E9D369CA0AF7"
+				id: "72775E53545D3784"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3525,7 +3525,7 @@
 			id: "41C248C64CE7CEF2"
 			rewards: [{
 				count: 7
-				id: "44E76C25BB5A38CF"
+				id: "3FC94B76105030EA"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3548,7 +3548,7 @@
 			id: "03E93966EEDD7115"
 			rewards: [{
 				count: 4
-				id: "335DE6AD27FDE792"
+				id: "723489BB09AD57D5"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3588,7 +3588,7 @@
 			id: "52F7CB21607530EE"
 			rewards: [{
 				count: 4
-				id: "53AD91387D95C8E3"
+				id: "43B1C68A7FAA3D9B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3628,7 +3628,7 @@
 			id: "77D4AE9501A408E3"
 			rewards: [{
 				count: 4
-				id: "4D3B158DDCE2D24A"
+				id: "1FAD88E1E6E322D0"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3668,7 +3668,7 @@
 			id: "7985650B14A0AB78"
 			rewards: [{
 				count: 7
-				id: "7FFF86252F543660"
+				id: "5B4A8FF2C8ADBD0B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3691,7 +3691,7 @@
 			id: "1B2832F49FB76AA5"
 			rewards: [{
 				count: 7
-				id: "474291F4196F619C"
+				id: "7AED84950ECDD303"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3714,7 +3714,7 @@
 			id: "1EED781A9D66A23A"
 			rewards: [{
 				count: 7
-				id: "2817D6DE72E404B2"
+				id: "4AAA4FD779FFBBA7"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3743,7 +3743,7 @@
 			id: "06B9537D7D24ABB0"
 			rewards: [{
 				count: 7
-				id: "36A399005E4ED640"
+				id: "3F40317A5160364D"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3767,7 +3767,7 @@
 			id: "1AB881CDF89938E5"
 			rewards: [{
 				count: 7
-				id: "093F35531FFE13B0"
+				id: "7C32F9F3CC1CBE8C"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3792,7 +3792,7 @@
 			id: "7D847F3BACE438C7"
 			rewards: [{
 				count: 3
-				id: "33A54C0268C0BCC6"
+				id: "0779A866C8518304"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3828,7 +3828,7 @@
 			id: "596E627E97F6662D"
 			rewards: [{
 				count: 2
-				id: "1CEF4246A486F1EF"
+				id: "251F9C56478ECBB2"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3846,7 +3846,7 @@
 			id: "58310CFA04C12176"
 			rewards: [{
 				count: 2
-				id: "338594BD21708F72"
+				id: "73A3CB2429361CD4"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3882,7 +3882,7 @@
 			rewards: [
 				{
 					count: 4
-					id: "3C3548DAE4605FD3"
+					id: "0C3B207BD69AD566"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -3934,7 +3934,7 @@
 			id: "1EF60F0350C0A0CA"
 			rewards: [{
 				count: 4
-				id: "6930FB2A0D2445C2"
+				id: "023A6F76C2B175CA"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3960,7 +3960,7 @@
 			id: "41045BA55ED040FC"
 			rewards: [{
 				count: 3
-				id: "565B09F235D27727"
+				id: "1E8385794501954B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3977,7 +3977,7 @@
 			id: "0B5B61503823E249"
 			rewards: [{
 				count: 3
-				id: "5A7BC9E60F865B7A"
+				id: "2A1931FF310ABBBC"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -3994,7 +3994,7 @@
 			id: "423BE732F25FB885"
 			rewards: [{
 				count: 4
-				id: "1B6BA266D078B004"
+				id: "4F94C7E5D7EA7307"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4018,7 +4018,7 @@
 			id: "4103684D9105470C"
 			rewards: [{
 				count: 3
-				id: "25598F79D429CBE7"
+				id: "5B4B660B7145D3D0"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4036,7 +4036,7 @@
 			id: "557A09990960B97E"
 			rewards: [{
 				count: 3
-				id: "3FD6A437045DF42A"
+				id: "3446828244368795"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4058,7 +4058,7 @@
 			id: "7E15B90CC27673C7"
 			rewards: [{
 				count: 4
-				id: "3FA23BE09969CABD"
+				id: "4BE03E834804830E"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4092,7 +4092,7 @@
 			id: "61963A7E3CC5B4B6"
 			rewards: [{
 				count: 2
-				id: "15480C9C327C83F0"
+				id: "1524C50581387F71"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4113,7 +4113,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "337248801C457478"
+					id: "7FD98E236FF557BB"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -4151,7 +4151,7 @@
 			id: "6138BDDAF5225818"
 			rewards: [{
 				count: 4
-				id: "7CE91F7CB5DC1698"
+				id: "29A3504F8695E2B2"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4233,7 +4233,7 @@
 			id: "47C84B9D8A67B7E3"
 			rewards: [{
 				count: 3
-				id: "1BF6364B0D73E551"
+				id: "251AAAB65EF98DA5"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4281,7 +4281,7 @@
 			id: "4D4F147344834529"
 			rewards: [{
 				count: 2
-				id: "687E1CBEAABE6956"
+				id: "6A9D8D9DB4FF2D81"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4352,7 +4352,7 @@
 			id: "295439DC7816F155"
 			rewards: [{
 				count: 3
-				id: "70AF8CA3541111A9"
+				id: "489ED192085A6EA9"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4413,7 +4413,7 @@
 			id: "01C9AD5B24AF0C26"
 			rewards: [{
 				count: 4
-				id: "4D1766CEAB3FDF6D"
+				id: "72293206414AFB71"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4490,7 +4490,7 @@
 			id: "2909C62052585644"
 			rewards: [{
 				count: 6
-				id: "7663CC6A9A43AE9A"
+				id: "01E479A525AEA7CA"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4524,7 +4524,7 @@
 			id: "2D872F20E9EF84D3"
 			rewards: [{
 				count: 7
-				id: "6B12C7560B9474E7"
+				id: "262F4229FB3ECD8A"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4614,7 +4614,7 @@
 			optional: true
 			rewards: [{
 				count: 6
-				id: "2FF341C3CD9F41FF"
+				id: "17E9DBBB500F61B7"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4650,7 +4650,7 @@
 			id: "0004ACC0F7A9C8FA"
 			rewards: [{
 				count: 2
-				id: "7AFB5AB9416E1BD4"
+				id: "28A49C940F39860A"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4765,7 +4765,7 @@
 			id: "2CE05682A977332C"
 			rewards: [{
 				count: 2
-				id: "55506DB24FD18B7A"
+				id: "0D76480E2DF5BAEB"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4783,7 +4783,7 @@
 			id: "2B6A97F338C41000"
 			rewards: [{
 				count: 2
-				id: "642466778E936A6D"
+				id: "5E5DB574B25B73CC"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4827,7 +4827,7 @@
 			id: "6703A99C4A72EF71"
 			rewards: [{
 				count: 2
-				id: "0BEC0840B14325F8"
+				id: "54F3461901591DEC"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4888,7 +4888,7 @@
 			id: "654BDF4FF9546D07"
 			rewards: [{
 				count: 2
-				id: "07869AE122E31D79"
+				id: "7173AF11B835FE85"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -4905,12 +4905,20 @@
 		{
 			dependencies: ["654BDF4FF9546D07"]
 			id: "4274914ACE496985"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "1D9E90A1B51C2CE2"
-				table_id: 4519848194868148161L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "4D509F887813A2F0"
+					item: "lightmanscurrency:coin_iron"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D9E90A1B51C2CE2"
+					table_id: 4519848194868148161L
+					type: "choice"
+				}
+			]
 			subtitle: "Funk to Funky"
 			tasks: [{
 				advancement: "block_factorys_bosses:kill_dragon"
@@ -4927,7 +4935,7 @@
 			id: "60F394F05A80C602"
 			rewards: [{
 				count: 3
-				id: "21F495B0123E0835"
+				id: "2102466C87BD18F9"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5003,7 +5011,7 @@
 			id: "1216CC8F19C2CD9E"
 			rewards: [{
 				count: 2
-				id: "288359ED0FFA119E"
+				id: "1BC7EF8EA29E9FC3"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5035,7 +5043,7 @@
 			id: "36805B8521AA675C"
 			rewards: [{
 				count: 2
-				id: "07F988DA3CA45361"
+				id: "1EFF273012E657F9"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5052,12 +5060,20 @@
 		{
 			dependencies: ["36805B8521AA675C"]
 			id: "19B969C38E46F382"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3C148671BEC47C98"
-				table_id: 4519848194868148161L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "38CC0B1F63A72F10"
+					item: "lightmanscurrency:coin_iron"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C148671BEC47C98"
+					table_id: 4519848194868148161L
+					type: "choice"
+				}
+			]
 			subtitle: "You could say you dealt... Skors of damage"
 			tasks: [{
 				advancement: "block_factorys_bosses:kill_yeti"
@@ -5083,7 +5099,7 @@
 			id: "21F86A0E1FB63D07"
 			rewards: [{
 				count: 2
-				id: "23E34E45B8405F29"
+				id: "4967B1A48CA96D36"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5104,12 +5120,20 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "27D2F14602F23A12"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2CDC87E61C5E8E5F"
-				table_id: 4519848194868148161L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "71DF694A2AA32AB6"
+					item: "lightmanscurrency:coin_iron"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CDC87E61C5E8E5F"
+					table_id: 4519848194868148161L
+					type: "choice"
+				}
+			]
 			subtitle: "I see sand, not rock!"
 			tasks: [{
 				advancement: "block_factorys_bosses:kill_sandworm"
@@ -5126,7 +5150,7 @@
 			id: "0BC765FC3C28D1E5"
 			rewards: [{
 				count: 2
-				id: "09F22FA32421714C"
+				id: "71B9A1A8F037CE2B"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5156,7 +5180,7 @@
 			id: "52C22DAE828F441B"
 			rewards: [{
 				count: 2
-				id: "3B8AB6A804B7D77A"
+				id: "6003AAEF40959917"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5174,7 +5198,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "4E0C9710F5187C55"
+					id: "5314ADB8E28A0976"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -5200,7 +5224,7 @@
 			id: "620049A327647036"
 			rewards: [{
 				count: 2
-				id: "534DCAA598041DA6"
+				id: "5F94A9CE21ADABD1"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5218,7 +5242,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "282E6DA3249F1EB6"
+					id: "4D656F0D2D31042F"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -5249,7 +5273,7 @@
 			id: "2D75D2A088DDA18D"
 			rewards: [{
 				count: 2
-				id: "2F3BEBCFDC3075CF"
+				id: "6FAA5E3A6C94D523"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5295,7 +5319,7 @@
 			id: "0B39946386301798"
 			rewards: [{
 				count: 2
-				id: "208167B0FA45C0C9"
+				id: "29BBCA8159B0FC88"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5318,7 +5342,7 @@
 			id: "17E89B4C6D2A09C9"
 			rewards: [{
 				count: 2
-				id: "05D691C01F478A69"
+				id: "33EB30D5C8DDBF02"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5342,7 +5366,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "6DCBB8CD70DDD940"
+					id: "516DD10219CB9228"
 					item: "lightmanscurrency:coin_iron"
 					type: "item"
 				}
@@ -5369,7 +5393,7 @@
 			id: "68DDCAB318329B93"
 			rewards: [{
 				count: 2
-				id: "47CD7C03883A17A5"
+				id: "16C72491FE9A47C9"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5397,7 +5421,7 @@
 			id: "58C95D16693CF932"
 			rewards: [{
 				count: 2
-				id: "1DBB3C42DF96EF9C"
+				id: "0F9475BE50372396"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5418,6 +5442,12 @@
 		{
 			dependencies: ["19B969C38E46F382"]
 			id: "3FEEE9EF99463FE9"
+			rewards: [{
+				count: 3
+				id: "70723F9553CB1FCB"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				id: "55873FB570A0C4B8"
 				item: {
@@ -5454,8 +5484,8 @@
 			dependencies: ["4274914ACE496985"]
 			id: "3B695ADE5E8EBFC6"
 			rewards: [{
-				count: 2
-				id: "402C680A57E7DB6E"
+				count: 3
+				id: "2ABD72FBAC0DCAD1"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5485,7 +5515,7 @@
 			id: "545A9259D91B2A36"
 			rewards: [{
 				count: 2
-				id: "76F517C4A5C505ED"
+				id: "0DC1B987DBE228B8"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5524,8 +5554,8 @@
 			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to obtain this item.\" ]"]
 			id: "182C525FE9F05B14"
 			rewards: [{
-				count: 3
-				id: "1DA702B86442FD54"
+				count: 2
+				id: "1FDC1AECB5740695"
 				item: "lightmanscurrency:coin_iron"
 				type: "item"
 			}]
@@ -5559,6 +5589,12 @@
 			]
 			hide_until_deps_complete: true
 			id: "0CFA94CAE7ED148F"
+			rewards: [{
+				count: 3
+				id: "1E82DDAC09335735"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				id: "448D02F007D7E9F6"
 				item: "traveloptics:eye_of_moonlight"
@@ -5575,6 +5611,12 @@
 			dependency_requirement: "one_completed"
 			hide_until_deps_complete: true
 			id: "14BBA47AE99F6B5E"
+			rewards: [{
+				count: 4
+				id: "37B832F841943D6C"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				icon: "alexscaves:acidic_radrock"
 				id: "6092C47E008C4FAE"
@@ -5617,6 +5659,12 @@
 				"Once you're through with that, you'll be back to fighting a singular Watcher, but this one has enhanced fire attacks which require more careful movement to avoid damage. The fight is over once this Watcher is slain."
 			]
 			id: "33C391584379C1A3"
+			rewards: [{
+				count: 2
+				id: "00C11D3140B4985E"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				icon: "minecraft:mangrove_roots"
 				id: "65661AFF1D46B069"
@@ -5630,12 +5678,20 @@
 		{
 			dependencies: ["33C391584379C1A3"]
 			id: "4F8B32DBFB063B36"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "764FAAD15F97D6F1"
-				table_id: 4519848194868148161L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "43B522CB8B0AB537"
+					item: "lightmanscurrency:coin_iron"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "764FAAD15F97D6F1"
+					table_id: 4519848194868148161L
+					type: "choice"
+				}
+			]
 			subtitle: "Illusory wall ahead"
 			tasks: [{
 				advancement: "souls_like_bosses:defeat_aw"
@@ -5651,6 +5707,12 @@
 			dependencies: ["4F8B32DBFB063B36"]
 			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to obtain this item.\" ]"]
 			id: "062155B230F27068"
+			rewards: [{
+				count: 2
+				id: "4BD88ECADBBEBC30"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				id: "6054E9B755D42211"
 				item: {
@@ -5698,6 +5760,12 @@
 				"When defeated, you'll be able to choose whether to link the First Flame (the fire in the center of the arena) or extinguish it."
 			]
 			id: "1926EA84DB59442E"
+			rewards: [{
+				count: 2
+				id: "28D5D00E54BEBF1C"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				icon: "minecraft:polished_basalt"
 				id: "2FB3EDE7A01F9D3E"
@@ -5711,12 +5779,20 @@
 		{
 			dependencies: ["1926EA84DB59442E"]
 			id: "57FCCB6672066F53"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "4386C3DF9097663D"
-				table_id: 4519848194868148161L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "542625162289E52B"
+					item: "lightmanscurrency:coin_iron"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4386C3DF9097663D"
+					table_id: 4519848194868148161L
+					type: "choice"
+				}
+			]
 			tasks: [{
 				advancement: "souls_like_bosses:defeat_soc"
 				criterion: ""
@@ -5731,6 +5807,12 @@
 			dependencies: ["6763BA52A94FD4E4"]
 			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to choose a reward.\" ]"]
 			id: "3E8C780817111FE1"
+			rewards: [{
+				count: 3
+				id: "4DA013CA6A6FD8EA"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				icon: {
 					Count: 1
@@ -5839,12 +5921,20 @@
 		{
 			dependencies: ["77FF63D79DC11345"]
 			id: "6763BA52A94FD4E4"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "7992758840FAE87C"
-				table_id: 4519848194868148161L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "6AB3BAA40AE43230"
+					item: "lightmanscurrency:coin_iron"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7992758840FAE87C"
+					table_id: 4519848194868148161L
+					type: "choice"
+				}
+			]
 			tasks: [{
 				advancement: "souls_like_bosses:defeat_lothric"
 				criterion: ""
@@ -5865,6 +5955,12 @@
 				"At 1/4 health, Lothric begins attacking much more quickly and gains a special move where he summons waves of light from below you. Luckily, the fight is over when his health bar is depleted (unlike most of the bosses from this mod), meaning you won't have to endure this state for long."
 			]
 			id: "77FF63D79DC11345"
+			rewards: [{
+				count: 2
+				id: "033663D25E200B59"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				icon: "minecraft:chiseled_stone_bricks"
 				id: "1195EC56377C8927"
@@ -5879,6 +5975,12 @@
 			dependencies: ["57FCCB6672066F53"]
 			description: ["[ \"Use a \", { \"text\": \"Bonfire\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D966687B1C1BE4C\" } }, \" to choose a reward.\" ]"]
 			id: "1AC9094E3E2F3B2A"
+			rewards: [{
+				count: 3
+				id: "0193A424292EC900"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			tasks: [{
 				id: "681C4E6C7951F70B"
 				item: {
@@ -5958,6 +6060,12 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "1D966687B1C1BE4C"
+			rewards: [{
+				count: 3
+				id: "565AD129F5AD9913"
+				item: "lightmanscurrency:coin_iron"
+				type: "item"
+			}]
 			subtitle: "It won't set your respawn point"
 			tasks: [{
 				id: "490E433992B8AA43"

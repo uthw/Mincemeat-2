@@ -21,8 +21,8 @@
 			id: "11C473AD0B887946"
 			rewards: [
 				{
-					count: 3
-					id: "201E2EB3323A61A8"
+					count: 2
+					id: "3AE2508A9C0214D5"
 					item: "lightmanscurrency:coin_emerald"
 					type: "item"
 				}
@@ -102,7 +102,7 @@
 			rewards: [
 				{
 					count: 3
-					id: "6151EC2A232A84E4"
+					id: "3B68E4203AC679CB"
 					item: "lightmanscurrency:coin_emerald"
 					type: "item"
 				}
@@ -162,7 +162,7 @@
 			id: "005103C8476D3ED4"
 			rewards: [{
 				count: 6
-				id: "79DFF64F2B9573E3"
+				id: "640B3097675548F6"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -370,7 +370,7 @@
 			id: "48C6A58B0E6887DE"
 			rewards: [{
 				count: 4
-				id: "0CB8542401C63796"
+				id: "2423776BC330DF3A"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -509,7 +509,7 @@
 			id: "307345F3842B5C0B"
 			rewards: [{
 				count: 4
-				id: "5971DC3DF7C7A34A"
+				id: "10D7DAB11A043BC8"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -640,7 +640,7 @@
 			id: "34D4BFC3DA07D74D"
 			rewards: [{
 				count: 5
-				id: "69E667A71A8F834C"
+				id: "769C98FEA88028D2"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -785,7 +785,7 @@
 			id: "02FD04DA5B9E7949"
 			rewards: [{
 				count: 3
-				id: "3682308F30C21BDF"
+				id: "76B0E7FEF8785366"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -863,7 +863,7 @@
 			id: "0D789D1361D60007"
 			rewards: [{
 				count: 3
-				id: "0FF43F31F358FDFB"
+				id: "6C201EBBF285DA2A"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -970,7 +970,7 @@
 			id: "1342CC63BC0A972C"
 			rewards: [{
 				count: 3
-				id: "215987A1A4111C0A"
+				id: "6536E92EEAC8E20C"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -1039,8 +1039,8 @@
 			]
 			id: "5C6A4AF8D410CC1E"
 			rewards: [{
-				count: 15
-				id: "17FDA49C4E43E613"
+				count: 14
+				id: "5D676BE88A6FEFEB"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -1550,7 +1550,7 @@
 			id: "605A6D1F5E67F886"
 			rewards: [{
 				count: 10
-				id: "5637EF8FDE76C1E7"
+				id: "3A4236818463984F"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -1656,7 +1656,7 @@
 			id: "2253D3B2B2DA636C"
 			rewards: [{
 				count: 5
-				id: "065075A45D3557C0"
+				id: "4A51DA885C318A71"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -1778,7 +1778,7 @@
 			id: "0D805670B61674C9"
 			rewards: [{
 				count: 6
-				id: "772CAA9E65E8809A"
+				id: "2005120962865A28"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -1941,7 +1941,7 @@
 			id: "6F8708E0E9BEA746"
 			rewards: [{
 				count: 28
-				id: "4FE50A739F79072C"
+				id: "350F644EA9D0E4D2"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -2257,8 +2257,8 @@
 			]
 			id: "0D2B37062D31582A"
 			rewards: [{
-				count: 39
-				id: "3FA1FFFB135D536C"
+				count: 41
+				id: "176584C71DB76563"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -3184,7 +3184,7 @@
 			id: "2608140AF0F3A34C"
 			rewards: [{
 				count: 12
-				id: "14A23FB0D0785C7C"
+				id: "27F68FECA1D7CEA5"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -3520,8 +3520,8 @@
 			]
 			id: "27EEDA571F8E5F2C"
 			rewards: [{
-				count: 57
-				id: "2DB46D6857BD1C28"
+				count: 58
+				id: "5A47F25807D9F77F"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -4095,7 +4095,7 @@
 			id: "0C2DF591E0BFC78B"
 			rewards: [{
 				count: 5
-				id: "2D962A8ACF52E0E0"
+				id: "07A73FB39C83A804"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -4190,7 +4190,7 @@
 			id: "5A9A2606485120A5"
 			rewards: [{
 				count: 5
-				id: "104574F0E2852A73"
+				id: "0FDD2AF7ED1166A2"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -4284,7 +4284,7 @@
 			id: "2D305B392622E8A4"
 			rewards: [{
 				count: 7
-				id: "58EEB6C05EDB4D04"
+				id: "1D0BEE42A46A8F5A"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -4405,7 +4405,7 @@
 			id: "1AE2ACF59A3E7D62"
 			rewards: [{
 				count: 5
-				id: "5D3892F0FA434341"
+				id: "1D3D42D0E418C95F"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -4573,7 +4573,7 @@
 			id: "198796C7C38EE9C6"
 			rewards: [{
 				count: 10
-				id: "153A5F1D0F05ABC6"
+				id: "587A06EF6622EE04"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -4678,7 +4678,7 @@
 			id: "56E3CD9678AE676A"
 			rewards: [{
 				count: 4
-				id: "571A6D23CF677BDD"
+				id: "68592CD56CC95481"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -4860,7 +4860,7 @@
 			id: "4297EF485FF2460D"
 			rewards: [{
 				count: 16
-				id: "7E6CEFD3FBFFC81F"
+				id: "7A53D2D049CFCF88"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -5044,7 +5044,7 @@
 			id: "13972F5925689BC8"
 			rewards: [{
 				count: 16
-				id: "467248BD4912543D"
+				id: "2C93568DBC4A0CAF"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -5402,7 +5402,7 @@
 			id: "15CFD8039E588275"
 			rewards: [{
 				count: 17
-				id: "510C0D4C551EC90C"
+				id: "21BDD9F20875BF73"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -5762,8 +5762,8 @@
 		{
 			id: "62CAB25B99701CEA"
 			rewards: [{
-				count: 17
-				id: "40D958666E436666"
+				count: 18
+				id: "3B6971073815BE06"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -6181,7 +6181,7 @@
 			id: "26AF04DCEDED99C9"
 			rewards: [{
 				count: 18
-				id: "4EDDE54F23ABB5AD"
+				id: "24A3BE235D7BE061"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -6606,7 +6606,7 @@
 			id: "1FF051FBC7224CDD"
 			rewards: [{
 				count: 13
-				id: "294A61DDEEC112A2"
+				id: "25094569C07979AC"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -6889,7 +6889,7 @@
 			id: "545AF3FE2B54DB33"
 			rewards: [{
 				count: 13
-				id: "17D6A19867AC38A6"
+				id: "6B85628DDF3D8A6F"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -7181,7 +7181,7 @@
 			id: "437E09507C061C8B"
 			rewards: [{
 				count: 15
-				id: "663700BD3F6D5A44"
+				id: "4AA4687B81B9169A"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -7516,7 +7516,7 @@
 			id: "7D511BE14E7C7982"
 			rewards: [{
 				count: 13
-				id: "03A723BEA36CBC89"
+				id: "31C5EC6232C2AF6F"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -7819,7 +7819,7 @@
 			id: "762CE8F51524471D"
 			rewards: [{
 				count: 5
-				id: "7FAFC9107B7DF343"
+				id: "1E20813232B726CA"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -7922,7 +7922,7 @@
 			id: "26AAE374F825B6FB"
 			rewards: [{
 				count: 10
-				id: "606292A9DCAB9A3F"
+				id: "5CA2465DB1514A33"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -8034,7 +8034,7 @@
 			id: "52435AC327B8A57C"
 			rewards: [{
 				count: 3
-				id: "61E3197412018538"
+				id: "150B2A4CE3E03C82"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -8088,7 +8088,7 @@
 			id: "4437D8395A0D7D3B"
 			rewards: [{
 				count: 8
-				id: "1C77C3863AE7FC6B"
+				id: "3497B7652B4D1EC1"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -8222,7 +8222,7 @@
 			id: "0C80A220510EF467"
 			rewards: [{
 				count: 8
-				id: "56DA30B672A98F5D"
+				id: "45EE16B29E77E04F"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -8363,7 +8363,7 @@
 			id: "230C2C2CE46AE9E0"
 			rewards: [{
 				count: 17
-				id: "0C5F382252D665EA"
+				id: "0DE0C09C20838FF7"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -8556,7 +8556,7 @@
 			id: "05C388A2AF035AD5"
 			rewards: [{
 				count: 2
-				id: "24F7879F2029D2FC"
+				id: "18B8D792CC05274A"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -8575,7 +8575,7 @@
 			id: "65BC034FDDDC9435"
 			rewards: [{
 				count: 5
-				id: "5F1DD4ED2BD78933"
+				id: "3D55C6A7AE344780"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -8727,8 +8727,8 @@
 		{
 			id: "74AD69B608D606D4"
 			rewards: [{
-				count: 13
-				id: "72FABEFB85A3DD05"
+				count: 14
+				id: "394C2256FB3C347B"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -9078,7 +9078,7 @@
 			id: "13126F2ACB305B1E"
 			rewards: [{
 				count: 22
-				id: "5183F483D29C287B"
+				id: "02DB95B80138582A"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -9672,7 +9672,7 @@
 			id: "724A9EB10E5BA4B1"
 			rewards: [{
 				count: 5
-				id: "50763D5E5EB32524"
+				id: "7097F08CC3BAE543"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -9932,7 +9932,7 @@
 			id: "6387A25BB246D61C"
 			rewards: [{
 				count: 16
-				id: "4526A19427264DE0"
+				id: "16C31E72E56AA5A4"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -10631,7 +10631,7 @@
 			id: "02FBEB800AAE7360"
 			rewards: [{
 				count: 3
-				id: "28EE69690B37A4E1"
+				id: "3C21303A5BC11EC3"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -10664,7 +10664,7 @@
 			id: "64B5404C12DECD0D"
 			rewards: [{
 				count: 29
-				id: "775ACC4270B3FFE3"
+				id: "2855924469AA751D"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -12112,7 +12112,7 @@
 			id: "5EEDD0A06B50F306"
 			rewards: [{
 				count: 3
-				id: "30A1BFBDE77DDC5C"
+				id: "0B3F990D58FBCC2B"
 				item: "lightmanscurrency:coin_emerald"
 				type: "item"
 			}]
@@ -12169,13 +12169,21 @@
 		}
 		{
 			id: "75D91F102E29D241"
-			rewards: [{
-				description: ""
-				icon: "apotheosis:epic_material"
-				id: "49FC7DDCF1D65F4F"
-				title: "Epic Rarity Unlocked"
-				type: "toast"
-			}]
+			rewards: [
+				{
+					count: 3
+					id: "2EDEDB5A7A573C9C"
+					item: "lightmanscurrency:coin_emerald"
+					type: "item"
+				}
+				{
+					description: ""
+					icon: "apotheosis:epic_material"
+					id: "49FC7DDCF1D65F4F"
+					title: "Epic Rarity Unlocked"
+					type: "toast"
+				}
+			]
 			tasks: [{
 				icon: {
 					Count: 1
@@ -12201,13 +12209,21 @@
 		}
 		{
 			id: "680C0375FDE0B189"
-			rewards: [{
-				description: ""
-				icon: "apotheosis:mythic_material"
-				id: "16193D8C5B586644"
-				title: "Mythic Rarity Unlocked"
-				type: "toast"
-			}]
+			rewards: [
+				{
+					count: 3
+					id: "58ACE259BC937C81"
+					item: "lightmanscurrency:coin_emerald"
+					type: "item"
+				}
+				{
+					description: ""
+					icon: "apotheosis:mythic_material"
+					id: "16193D8C5B586644"
+					title: "Mythic Rarity Unlocked"
+					type: "toast"
+				}
+			]
 			tasks: [{
 				icon: {
 					Count: 1
