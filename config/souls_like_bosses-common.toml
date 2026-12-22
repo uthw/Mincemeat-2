@@ -203,10 +203,10 @@
 		"Dark Moon Greatsword Wave Damage" = 7.0
 		#Cooldown after the last light wave charge has been fired, in seconds.
 		#Range: 0 ~ 3600
-		"Dark Moon Greatsword Light Wave Cooldown" = 120
+		"Dark Moon Greatsword Light Wave Cooldown" = 15
 		#Cooldown of the seven night orbs, in seconds.
 		#Range: 0 ~ 3600
-		"Dark Moon Greatsword Orb Cooldown" = 90
+		"Dark Moon Greatsword Orb Cooldown" = 15
 		#Damage of one of the seven night orbs, in half-hearts.
 		#Range: 0.0 ~ 2048.0
 		"Dark Moon Greatsword Orb Damage" = 12.0
@@ -218,20 +218,20 @@
 		#How many uses the spear has before it breaks.
 		#The spear Melkor drops is unbreakable; this applies to any other copy.
 		#Range: 1 ~ 100000
-		"Spear of Melkor Durability" = 2031
+		"Spear of Melkor Durability" = 16248
 		#How many flame waves can be fired, three seconds apart, before the long cooldown starts.
 		#Range: 1 ~ 64
-		"Spear of Melkor Wave Charges" = 5
+		"Spear of Melkor Wave Charges" = 1
 		#Damage of a single flame wave hit, in half-hearts.
 		#Flame waves and fire pillars cast with the spear never hurt players.
 		#Range: 0.0 ~ 2048.0
-		"Spear of Melkor Wave Damage" = 8.0
+		"Spear of Melkor Wave Damage" = 14.0
 		#Damage per hit of the fire pillar, in half-hearts. It keeps hitting for several seconds.
 		#Range: 0.0 ~ 2048.0
 		"Spear of Melkor Pillar Damage" = 30.0
 		#Cooldown after the last flame wave charge has been spent, in seconds.
 		#Range: 0 ~ 3600
-		"Spear of Melkor Wave Cooldown" = 60
+		"Spear of Melkor Wave Cooldown" = 10
 		#Cooldown of the fire pillar ability, in seconds.
 		#Range: 0 ~ 3600
 		"Spear of Melkor Pillar Cooldown" = 20
@@ -239,22 +239,22 @@
 	["Item Settings"."Firelink Greatsword Settings"]
 		#Melee attack damage of the Firelink Greatsword, in half-hearts.
 		#Range: 0.0 ~ 2048.0
-		"Firelink Greatsword Damage" = 8.0
+		"Firelink Greatsword Damage" = 16.0
 		#How many uses the sword has before it breaks.
 		#Range: 1 ~ 100000
-		"Firelink Greatsword Durability" = 2031
+		"Firelink Greatsword Durability" = 16248
 		#Cooldown of the Firelink beam (sneak + right-click with the staff in the off hand), in seconds.
 		#Range: 0 ~ 3600
-		"Firelink Greatsword Beam Cooldown" = 120
+		"Firelink Greatsword Beam Cooldown" = 15
 		#Cooldown of the five Firelink orbs (right-click with the staff in the off hand), in seconds.
 		#Range: 0 ~ 3600
-		"Firelink Greatsword Orb Cooldown" = 90
+		"Firelink Greatsword Orb Cooldown" = 15
 		#Damage of one of the five Firelink orbs, in half-hearts.
 		#Range: 0.0 ~ 2048.0
-		"Firelink Greatsword Orb Damage" = 8.0
+		"Firelink Greatsword Orb Damage" = 16.0
 		#Damage per hit of the Firelink beam, in half-hearts.
 		#Range: 0.0 ~ 2048.0
-		"Firelink Greatsword Beam Damage" = 6.0
+		"Firelink Greatsword Beam Damage" = 12.0
 
 	["Item Settings"."Sunlight Spear Settings"]
 		#How many Sunlight Spears can be thrown, two seconds apart, before the long cooldown starts.
@@ -281,11 +281,11 @@
 	["Item Settings"."Farron Greatsword Settings"]
 		#Melee attack damage of the Farron Greatsword, in half-hearts.
 		#Range: 0.0 ~ 2048.0
-		"Farron Greatsword Damage" = 8.0
+		"Farron Greatsword Damage" = 13.0
 		#How many uses the sword has before it breaks.
 		#Range: 1 ~ 100000
-		"Farron Greatsword Durability" = 2031
+		"Farron Greatsword Durability" = 16248
 		#Extra damage against the Warden, in half-hearts.
 		#Range: 0.0 ~ 2048.0
-		"Farron Greatsword Warden Damage" = 20.0
+		"Farron Greatsword Warden Damage" = 30.0
 
