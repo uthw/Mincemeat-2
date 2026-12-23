@@ -87,7 +87,7 @@ ServerEvents.recipes((event) => {
         // },
         {
             desc: "Sulfur",
-            item: "thermal:sulfur",
+            item: "eidolon:sulfur",
             minDist: 96,
             avgDist: 384,
             salt: 1702471854,

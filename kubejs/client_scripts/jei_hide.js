@@ -123,7 +123,9 @@ JEIEvents.hideItems((event) => {
         "biomeswevegone:winter_rose",
         "biomeswevegone:cyan_rose",
         "biomeswevegone:blue_rose_bush",
-        "biomeswevegone:cattail_sprout"
+        "biomeswevegone:cattail_sprout",
+
+        "thermal:sulfur"
     ];
 
     items.forEach((item) => {

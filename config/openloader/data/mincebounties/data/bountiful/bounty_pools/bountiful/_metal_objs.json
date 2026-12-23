@@ -155,7 +155,7 @@
         },
         "thermal_sulfur_obj": {
             "type": "item",
-            "content": "thermal:sulfur",
+            "content": "eidolon:sulfur",
             "amount": {
                 "min": 8,
                 "max": 48

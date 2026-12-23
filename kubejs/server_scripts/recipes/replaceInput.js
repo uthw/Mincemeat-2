@@ -38,7 +38,7 @@ ServerEvents.recipes((event) => {
         [{ mod: "botania" }, "minecraft:ender_eye", "iceandfire:ectoplasm"],
         [{ mod: "botania" }, "minecraft:brewing_stand", "eidolon:wooden_brewing_stand"],
         [{ mod: "botania" }, "minecraft:prismarine_crystals", "theurgy:sal_ammoniac_crystal"],
-        [{ mod: "botania" }, "minecraft:quartz", "thermal:sulfur"],
+        [{ mod: "botania" }, "minecraft:quartz", "eidolon:sulfur"],
         [{}, "mythicbotany:alfsteel_pylon", "botania:natura_pylon"],
         [{ mod: "capsule" }, "minecraft:ender_pearl", "paraglider:spirit_orb"],
         // create
@@ -576,8 +576,8 @@ ServerEvents.recipes((event) => {
             "caverns_and_chasms:spinel",
         ],
         [{ output: "create:weighted_ejector" }, "create:depot", "supplementaries:spring_launcher"],
-        [{}, "mekanism:fluorite_gem", "thermal:sulfur"],
-        [{}, "mekanism:dust_fluorite", "thermal:sulfur_dust"],
+        [{}, "mekanism:fluorite_gem", "eidolon:sulfur"],
+        [{}, "mekanism:dust_fluorite", "eidolon:sulfur"],
         [
             { output: "ars_nouveau:vitalic_sourcelink" },
             "minecraft:glistering_melon_slice",
@@ -1243,11 +1243,7 @@ ServerEvents.recipes((event) => {
             "#forge:gems/sulfur",
             Ingredient.of("#forge:gems/sulfur").or("#forge:straw"),
         ],
-        [
-            {},
-            "iceandfire:frost_lily",
-            "yungscavebiomes:frost_lily"
-        ]
+        [{}, "iceandfire:frost_lily", "yungscavebiomes:frost_lily"],
     ];
 
     replacements.forEach((replacement) => {

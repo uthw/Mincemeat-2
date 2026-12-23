@@ -64,7 +64,7 @@ ServerEvents.recipes(event => {
         extra_items: [],
         input: {
             count: 1,
-            item: "thermal:sulfur",
+            item: "eidolon:sulfur",
         },
         output: {
             item: "malum:hex_ash",
