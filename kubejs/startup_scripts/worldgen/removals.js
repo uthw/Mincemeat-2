@@ -68,6 +68,11 @@ WorldgenEvents.remove((event) => {
 
             "thermal:sulfur_ore",
             "thermal:deepslate_sulfur_ore",
+
+            "oritech:nickel_ore",
+            "oritech:deepslate_nickel_ore",
+            "oritech:uranium_crystal",
+            "oritech:deepslate_uranium_ore"
         ];
     });
 });
