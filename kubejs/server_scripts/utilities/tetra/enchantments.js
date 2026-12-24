@@ -31,7 +31,6 @@ let tweaks = [
             "allurement:reforming",
             "ars_nouveau:reactive",
             "apotheosis:life_mending",
-            "enderio:shimmer",
         ],
     },
     {
@@ -64,7 +63,6 @@ let tweaks = [
             "allurement:reforming",
             "ars_nouveau:reactive",
             "apotheosis:life_mending",
-            "enderio:shimmer",
         ],
     },
     {
@@ -95,7 +93,6 @@ let tweaks = [
             "majruszsenchantments:slippery_curse",
             "allurement:ascension_curse",
             "allurement:fleeting_curse",
-            "enderio:shimmer",
             "apotheosis:life_mending",
             "ars_nouveau:reactive",
         ],

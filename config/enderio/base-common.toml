@@ -28,8 +28,8 @@
 		nonPlayerChance = 0.75
 
 	[enchantments.shimmer]
-		maxCost = 100
-		minCost = 1
+		maxCost = 999
+		minCost = 999
 
 	[enchantments.soulBound]
 		maxCost = 999
