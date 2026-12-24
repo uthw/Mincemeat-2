@@ -15,7 +15,6 @@ ServerEvents.highPriorityData((event) => {
                 },
                 {
                     dimensions: [
-                        "minecraft:overworld",
                         "aether:the_aether",
                         "minecraft:the_nether",
                         "minecraft:the_end",
@@ -30,7 +29,7 @@ ServerEvents.highPriorityData((event) => {
                     dimensions: ["minecraft:overworld"],
                     item: "botania:livingwood_bow",
                     weight: 20,
-                    max_rarity: "uncommon",
+                    max_rarity: "common",
                     min_rarity: "common",
                     quality: 3,
                 },
@@ -38,13 +37,12 @@ ServerEvents.highPriorityData((event) => {
                     dimensions: ["minecraft:overworld"],
                     item: "botania:crystal_bow",
                     weight: 20,
-                    max_rarity: "uncommon",
+                    max_rarity: "common",
                     min_rarity: "common",
                     quality: 3,
                 },
                 {
                     dimensions: [
-                        "minecraft:overworld",
                         "aether:the_aether",
                         "minecraft:the_nether",
                         "minecraft:the_end",

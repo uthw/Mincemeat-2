@@ -134,7 +134,8 @@
                     "type": "apotheosis:random_affix_item",
                     "weight": 80,
                     "quality": 5,
-                    "rarity": "common"
+                    "min_rarity": "common",
+                    "max_rarity": "common"
                 }
             ],
             "bonus_rolls": {
