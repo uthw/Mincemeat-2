@@ -2452,7 +2452,7 @@
 #Apothic Attributes patches.
 [apothicattributes]
 	#Skip building vanilla's attribute modifier lines in item tooltips. Apothic Attributes deletes every one of those lines and writes its own, so vanilla's pass is thrown away on every tooltip, and JEI builds a tooltip for every item when you join a world. The tooltip you see is the same. Client.
-	skipReplacedTooltipModifiers = true
+	skipReplacedTooltipModifiers = false
 
 #Item Filters patches.
 [itemfilters]
