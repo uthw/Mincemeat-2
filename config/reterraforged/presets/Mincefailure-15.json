@@ -16,7 +16,7 @@
     "strataDecorator": false
   },
   "presentation": {
-    "lastModified": "2026-12-22-1722"
+    "lastModified": "2026-12-24-1519"
   },
   "rivers": {
     "branchRivers": {
@@ -55,7 +55,7 @@
   },
   "flow": {
     "flowParticles": false,
-    "boatFlowDynamics": false,
+    "boatFlowDynamics": true,
     "navigableWaterfalls": true
   },
   "island": {
