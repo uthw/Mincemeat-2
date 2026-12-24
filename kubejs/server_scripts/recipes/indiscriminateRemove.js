@@ -214,7 +214,5 @@ ServerEvents.recipes((event) => {
         "thermal:dynamo_magmatic",
     ];
 
-    toRemove.forEach((item) => {
-        event.remove({ output: item });
-    });
+    event.remove({ output: toRemove });
 });
