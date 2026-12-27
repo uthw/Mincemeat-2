@@ -1723,8 +1723,8 @@ ServerEvents.recipes((event) => {
                 B: "collectorsreap:lunar_pearl",
                 C: "minecraft:ender_eye",
                 D: "outer_end:azure_bud",
-                E: "mowziesmobs:naga_fang"
-            }
+                E: "mowziesmobs:naga_fang",
+            },
         ],
     ];
 

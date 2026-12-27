@@ -212,6 +212,13 @@ ServerEvents.recipes((event) => {
         "thermal:dynamo_stirling",
         "thermal:dynamo_compression",
         "thermal:dynamo_magmatic",
+        /botania:.*_quartz_pillar/,
+        /botania:chiseled_.*_quartz/,
+        /botania:.*_quartz_slab/,
+        /botania:.*_quartz_stairs/,
+        "railways:benchcart",
+        "architects_palette:chiseled_end_stone_bricks",
+        "cataclysm:chiseled_end_stone_bricks",
     ];
 
     event.remove({ output: toRemove });

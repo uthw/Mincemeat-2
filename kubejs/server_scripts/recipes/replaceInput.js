@@ -1244,6 +1244,21 @@ ServerEvents.recipes((event) => {
             Ingredient.of("#forge:gems/sulfur").or("#forge:straw"),
         ],
         [{}, "iceandfire:frost_lily", "yungscavebiomes:frost_lily"],
+        [
+            { output: "hexerei:book_of_shadows_altar" },
+            "hexerei:mahogany_planks",
+            "hexerei:mahogany_slab"
+        ],
+        [
+            { output: "hexerei:willow_altar" },
+            "hexerei:willow_planks",
+            "hexerei:willow_slab"
+        ],
+        [
+            { output: "hexerei:mahogany_altar" },
+            "hexerei:mahogany_planks",
+            "hexerei:mahogany_slab"
+        ]
     ];
 
     replacements.forEach((replacement) => {
