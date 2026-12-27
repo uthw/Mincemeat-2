@@ -50,7 +50,7 @@ JEIEvents.information((event) => {
         },
         {
             item: "immersiveengineering:seed",
-            desc: "Found by breaking prairie grass (in the prairie biome).",
+            desc: "Found by breaking giant tall grass in jungles, savannas, and marshes.",
         },
         {
             item: "occultism:datura_seeds",
