@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Mincemeat Tip",
+        "bold": true,
+        "color": "aqua"
+    },
+    "tip": {
+        "text": "If you discover 100 different waystones in the world, you will be rewarded with a waystone of your own."
+    }
+}

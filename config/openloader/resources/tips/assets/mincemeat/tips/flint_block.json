@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Caverns & Chasms Tip",
+        "bold": true,
+        "color": "yellow"
+    },
+    "tip": {
+        "text": "Flint blocks are nice-looking decorative blocks, but think twice before using them in your builds. They are affected by gravity and will cause a fire if they fall."
+    }
+}

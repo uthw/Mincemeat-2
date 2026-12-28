@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Apotheosis Tip",
+        "bold": true,
+        "color": "red"
+    },
+    "tip": {
+        "text": "Some gems can only be obtained by defeating specific enemies."
+    }
+}
