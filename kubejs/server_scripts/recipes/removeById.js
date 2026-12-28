@@ -280,7 +280,8 @@ ServerEvents.recipes((event) => {
         "mcwwindows:bamboo_shutter",
         "quark:building/crafting/compressed/chorus_fruit_block",
         "architects_palette:osseous_bricks",
-        "architects_palette:flint_block"
+        "architects_palette:flint_block",
+        "malum:spirit_infusion/ring_of_manaweaving"
     ];
 
     toRemove.forEach((recipeId) => {

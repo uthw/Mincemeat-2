@@ -204,7 +204,6 @@ ServerEvents.recipes((event) => {
         "irons_restrictions:legendary_upgrade",
         "irons_restrictions:common_upgrade",
         "irons_restrictions:uncommon_upgrade",
-        "malum:ring_of_manaweaving",
         "autumnity:syrup_bottle",
         "autumnity:maple_cookie",
         "darkutils:charm_warding",
