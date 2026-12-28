@@ -31,7 +31,7 @@ texturepacks/
 
 # Mod-specific Data
 .cache/
-local/
+/local/
 modernfix/
 fancymenu_data/
 fancymenu_setups/
@@ -134,3 +134,5 @@ config/slothfullllll-classes-client-late.txt
 config/slothfullllll-classes-client.txt
 config/euphoria_patcher/
 config/euphoria_patcher/
+config/jei/world/local/
+Distant_Horizons_server_data/
