@@ -214,6 +214,14 @@
     {
       "structure": "ars_additions:nexus_tower",
       "factor": 3
+    },
+    {
+      "structure": "skyarena:ice_arena",
+      "factor": 2.2
+    },
+    {
+      "structure": "skyarena:sky_arena",
+      "factor": 2.2
     }
     // add the structures you want to modify in the format:
     // {
