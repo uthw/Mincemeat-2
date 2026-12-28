@@ -775,7 +775,7 @@
 				"&m&2CTRL + R&r&m: view recipe tree of an item."
 				""
 				"&2@&r: search for items from a certain mod. Example: &a@alexscaves&r"
-				"&2$&r: search for items with a specific tag. Example: &a$ores/nickel&r."
+				"&2#&r: search for items with a specific tag. Example: &a#ores/nickel&r."
 				""
 				"-----"
 				""
@@ -3618,6 +3618,8 @@
 				"- All members of a &ateam&r share &2quest progress&r and &2chunk claims&r."
 				""
 				"- You can see &2where your teammates are on the map&r at any distance if you're in the same dimension as them, and &2their locations show up as in-world markers&r if you're not close."
+				""
+				"- The &2cog&r in the &atop right&r of the &2teams menu&r lets you open the &2settings&r. Here, you can toggle &2friendly fire between team members&r, which is disabled by default."
 				""
 				"&7Tip: right click your teammate's head on the world map to see their XYZ coordinates."
 			]
