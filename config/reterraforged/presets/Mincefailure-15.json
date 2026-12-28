@@ -16,7 +16,7 @@
     "strataDecorator": false
   },
   "presentation": {
-    "lastModified": "2026-12-24-1519"
+    "lastModified": "2026-12-28-1121"
   },
   "rivers": {
     "branchRivers": {
@@ -28,17 +28,17 @@
       "maxBankHeight": 4
     },
     "lakes": {
-      "sizeMin": 50,
-      "sizeMax": 170,
+      "sizeMin": 200,
+      "sizeMax": 500,
       "minBankHeight": 2,
       "maxBankHeight": 10,
-      "chance": 0.25128865,
-      "minStartDistance": 0.09793814,
-      "maxStartDistance": 0.49226806,
+      "chance": 0.44444445,
+      "minStartDistance": 0.2685185,
+      "maxStartDistance": 0.9166667,
       "depth": 20
     },
     "wetlands": {
-      "chance": 0.6,
+      "chance": 0.5,
       "sizeMin": 175,
       "sizeMax": 225
     },
@@ -218,9 +218,9 @@
     },
     "properties": {
       "oceanDepth": 33,
-      "spawnX": -1609,
-      "spawnZ": -619,
-      "spawnType": "WORLD_ORIGIN",
+      "spawnX": 1708,
+      "spawnZ": -3708,
+      "spawnType": "USER_SELECTED",
       "worldHeight": 512,
       "seaLevel": 63
     }
