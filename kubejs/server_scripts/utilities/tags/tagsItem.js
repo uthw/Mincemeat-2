@@ -147,7 +147,7 @@ ServerEvents.tags("item", (event) => {
         .map((id) => String(id));
 
     let starcatcherFishes = event
-        .get("starcatcher:starcaught_fishes")
+        .get("starcatcher:starcaught_fishable")
         .getObjectIds()
         .map((id) => String(id));
 

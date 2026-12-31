@@ -135,7 +135,7 @@ ServerEvents.recipes((event) => {
 
     event.custom({
         type: "farmersdelight:cutting",
-        ingredients: [{ tag: "starcatcher:starcaught_fishes" }],
+        ingredients: [{ tag: "starcatcher:starcaught_fishable" }],
         result: [{ item: "aquaculture:fish_fillet_raw", count: 4 }],
         tool: {
             tag: "forge:tools/knives",
