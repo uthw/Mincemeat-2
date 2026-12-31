@@ -12,7 +12,7 @@
             "to_place": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "netherexp:basaltic_geyser",
+                "Name": "netherexp:volatile_geyser",
                 "Properties": {
                   "active": "true",
                   "cooldown": "false"
