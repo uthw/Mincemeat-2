@@ -88,4 +88,13 @@ ItemEvents.tooltip((event) => {
             addSpellNameTooltip(item, text);
         }
     });
+
+    event.add(
+        "starcatcher:targeted_bait",
+        Text.red("Temporarily uncraftable as crafting this item will crash your game"),
+    );
+    event.add(
+        "starcatcher:bottled_letter",
+        Text.red("Temporarily uncraftable as crafting this item will crash your game"),
+    );
 });
