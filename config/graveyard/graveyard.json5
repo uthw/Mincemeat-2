@@ -351,7 +351,7 @@
   },
   hordes: {
     // Set false to turn the horde spawn off. Peaceful, the doMobSpawning rule and spawn-monsters=false also stop hordes.
-    enabled: true,
+    enabled: false,
     // Number of spawn tries per horde. Range 0 to 256.
     spawnAttempts: 40,
     // Ticks between two horde checks. 24000 ticks are one day.
