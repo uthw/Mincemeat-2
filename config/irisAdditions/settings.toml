@@ -1,5 +1,5 @@
 # This file stores configuration options for the IrisAdditions mod
-# Made for version 1.6.7+mc1.20.1-forge
+# Made for version 1.7.1+mc1.20.1-forge
 # Thank you for using IrisAdditions - SpacEagle17
 
 [features]
@@ -10,6 +10,10 @@
 	# Lets Distant Horizons show the real shapes of blocks such as plants and fences, with shaders which use its block textures. Needs Distant Horizons 3.4.0 or newer.
 	# Default = true
 	distantHorizonsModelsSupport = true
+
+	# Lets shaders tell which block Distant Horizons terrain is made of, and which render pass it is in. Needs Distant Horizons 3.5.0 or newer. Changing this needs the shaders to be reloaded.
+	# Default = true
+	distantHorizonsBlockIdsSupport = true
 
 	# Scrolls shaderpack names which are too long for the list, instead of cutting them off.
 	# Default = true
@@ -107,6 +111,14 @@
 	# Fixes entities getting a stale item ID, which happens with mods that render items through the Fabric Rendering API, from Indium or Sodium.
 	# Default = true
 	staleItemIdFix = true
+
+	# Fixes some shader packs crashing the game while loading. Changing this needs the shaders to be reloaded.
+	# Default = true
+	shaderPackCrashFix = true
+
+	# Fixes blocks turning invisible or showing wrong textures with some shader packs. Changing this needs the shaders to be reloaded.
+	# Default = true
+	midTexCoordFix = true
 
 [debug]
 	# Option that enables or disables debug logging. Alternatively, one can also set the JVM argument -DebugIrisAdditions=true/false which takes priority over this setting.
