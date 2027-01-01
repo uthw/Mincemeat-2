@@ -13,7 +13,7 @@
 		#Enable firefly particles
 		fireflies = true
 		#Enable falling leaves particles
-		fallingLeaves = false
+		fallingLeaves = true
 		#Enable cave dust particles
 		caveDust = true
 		#Enable chest bubbles
@@ -84,7 +84,7 @@
 		[general.advancedSettings.fallingLeavesSettings]
 			#Chance of spawning falling leaves (higher = less frequent)
 			#Range: > 1
-			spawnChance = 60
+			spawnChance = 55
 			#Whether falling leaves create ripples when landing on water
 			spawnRipples = true
 			#Whether falling leaves lay flat on the ground
