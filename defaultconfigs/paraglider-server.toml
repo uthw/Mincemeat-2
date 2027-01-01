@@ -6,7 +6,7 @@ ascendingWinds = true
 #  [block ID]#[property1=value],[property2=value],[property3=value]   (Matches state of the block that has specified properties)
 #  #[Tag ID]   (Matches all blocks with the tag)
 #Same property cannot be specified multiple times. Wind sources with any invalid part will be excluded.
-windSources = ["fire", "soul_fire", "campfire#lit=true", "soul_campfire#lit=true"]
+windSources = ["fire", "soul_fire", "campfire#lit=true", "soul_campfire#lit=true", "occultism:spirit_campfire#lit=true", "caverns_and_chasms:cupric_campfire#lit=true", "endergetic:ender_campfire#lit=true", "netherexp:ancient_campfire#lit=true", "infernalexp:glowlight_campfire#lit=true", "caverns_and_chasms:cupric_fire", "blue_skies:black_fire", "blue_skies:blue_fire", "occultism:spirit_fire", "endergetic:ender_fire", "infernalexp:glowlight_fire"]
 #Multiplier to horizontal movement speed while paragliding.
 #Value of 0.5 means 50% of the speed, 2.0 means two times the speed and so forth.
 #Range: 0.2 ~ 10.0
