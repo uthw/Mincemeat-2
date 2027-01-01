@@ -11,7 +11,7 @@
 	alwaysRecording = false
 	#Delete older reports beyond this many. 0 keeps every report forever.
 	#Range: 0 ~ 10000
-	keepReports = 40
+	keepReports = 0
 
 #Automatic recordings. These exist because the worst modded stutters happen before you
 #can type a command: during launch and while a world loads.
