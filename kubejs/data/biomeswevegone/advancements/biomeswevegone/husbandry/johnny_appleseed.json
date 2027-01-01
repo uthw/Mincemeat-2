@@ -1,0 +1,102 @@
+{
+    "parent": "biomeswevegone:biomeswevegone/husbandry/granny_smith",
+    "criteria": {
+        "apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["minecraft:apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        },
+        "golden_apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["minecraft:golden_apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        },
+        "green_apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["biomeswevegone:green_apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        },
+        "darkened_apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["alexscaves:darkened_apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        },
+        "caramel_apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["alexscaves:caramel_apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        },
+        "honeyed_apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["create:honeyed_apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        },
+        "bejeweled_apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["caverns_and_chasms:bejeweled_apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        },
+        "white_apple": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["aether:white_apple"]
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "display": {
+        "announce_to_chat": true,
+        "description": {
+            "translate": "advancements.biomeswevegone.husbandry.johnny_appleseed.description"
+        },
+        "frame": "task",
+        "hidden": false,
+        "icon": {
+            "item": "minecraft:golden_apple"
+        },
+        "show_toast": true,
+        "title": {
+            "translate": "advancements.biomeswevegone.husbandry.johnny_appleseed.title"
+        }
+    },
+    "requirements": [["green_apple"], ["apple"], ["golden_apple"]],
+    "sends_telemetry_event": true
+}
