@@ -113,6 +113,30 @@
       "required_player_range": 16,
       "spawn_count": 4,
       "spawn_range": 4
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:dripstone_block_wall",
+      "output_block": "caverns_and_chasms:dripstone_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:polished_tuff",
+      "output_block": "caverns_and_chasms:polished_tuff",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_slab",
+      "output_block": "caverns_and_chasms:tuff_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_wall",
+      "output_block": "caverns_and_chasms:tuff_wall",
+      "probability": 1.0
     }
   ]
 }

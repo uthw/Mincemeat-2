@@ -1,83 +1,229 @@
 {
   "processors": [
-      {
-          "processor_type": "idas:waterlogging_fix_processor"
+    {
+      "processor_type": "idas:waterlogging_fix_processor"
+    },
+    {
+      "processor_type": "integrated_api:tick_blocks_processor",
+      "blocks_to_tick": [
+        "minecraft:dispenser"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:spawner_randomizing_processor",
+      "integrated_api_spawner_resourcelocation": "idas:museum",
+      "valid_block_light_level": {
+        "min_inclusive": 0,
+        "max_inclusive": 7
       },
-      {
-          "processor_type": "integrated_api:tick_blocks_processor",
-          "blocks_to_tick": ["minecraft:dispenser"]
-      },
-      {
-          "processor_type": "integrated_api:spawner_randomizing_processor",
-          "integrated_api_spawner_resourcelocation": "idas:museum",
-          "valid_block_light_level": {
-              "min_inclusive": 0,
-              "max_inclusive": 7
+      "delay": 20,
+      "max_nearby_entities": 6,
+      "max_spawn_delay": 800,
+      "min_spawn_delay": 200,
+      "required_player_range": 16,
+      "spawn_count": 4,
+      "spawn_range": 4
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "block": "create:brass_block",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 1.0
           },
-          "delay": 20,
-          "max_nearby_entities": 6,
-          "max_spawn_delay": 800,
-          "min_spawn_delay": 200,
-          "required_player_range": 16,
-          "spawn_count": 4,
-          "spawn_range": 4
-      },
-      {
-          "processor_type": "minecraft:rule",
-          "rules": [
-              {
-                  "input_predicate": {
-                      "block": "create:brass_block",
-                      "predicate_type": "minecraft:random_block_match",
-                      "probability": 1.0
-                  },
-                  "location_predicate": {
-                      "predicate_type": "minecraft:always_true"
-                  },
-                  "output_state": {
-                      "Name": "thermal:nickel_block"
-                  }
-              },
-              {
-                  "input_predicate": {
-                      "block": "create:brass_casing",
-                      "predicate_type": "minecraft:random_block_match",
-                      "probability": 1.0
-                  },
-                  "location_predicate": {
-                      "predicate_type": "minecraft:always_true"
-                  },
-                  "output_state": {
-                      "Name": "create:copper_casing"
-                  }
-              },
-              {
-                  "input_predicate": {
-                      "block": "create:crushing_wheel",
-                      "predicate_type": "minecraft:random_block_match",
-                      "probability": 1.0
-                  },
-                  "location_predicate": {
-                      "predicate_type": "minecraft:always_true"
-                  },
-                  "output_state": {
-                      "Name": "create:large_cogwheel"
-                  }
-              },
-              {
-                  "input_predicate": {
-                      "block": "create:mechanical_crafter",
-                      "predicate_type": "minecraft:random_block_match",
-                      "probability": 1.0
-                  },
-                  "location_predicate": {
-                      "predicate_type": "minecraft:always_true"
-                  },
-                  "output_state": {
-                      "Name": "quark:crafter"
-                  }
-              }
-          ]
-      }
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "thermal:nickel_block"
+          }
+        },
+        {
+          "input_predicate": {
+            "block": "create:brass_casing",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 1.0
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "create:copper_casing"
+          }
+        },
+        {
+          "input_predicate": {
+            "block": "create:crushing_wheel",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 1.0
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "create:large_cogwheel"
+          }
+        },
+        {
+          "input_predicate": {
+            "block": "create:mechanical_crafter",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 1.0
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "quark:crafter"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:andesite_bricks",
+      "output_block": "caverns_and_chasms:andesite_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:andesite_bricks_slab",
+      "output_block": "caverns_and_chasms:andesite_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:andesite_bricks_stairs",
+      "output_block": "caverns_and_chasms:andesite_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:andesite_bricks_vertical_slab",
+      "output_block": "v_slab_compat:caverns_and_chasms/andesite_brick_vertical_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:andesite_bricks_wall",
+      "output_block": "caverns_and_chasms:andesite_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks",
+      "output_block": "caverns_and_chasms:cobblestone_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_slab",
+      "output_block": "caverns_and_chasms:cobblestone_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_stairs",
+      "output_block": "caverns_and_chasms:cobblestone_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_vertical_slab",
+      "output_block": "v_slab_compat:caverns_and_chasms/cobblestone_brick_vertical_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_wall",
+      "output_block": "caverns_and_chasms:cobblestone_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:dripstone_block_slab",
+      "output_block": "caverns_and_chasms:dripstone_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:dripstone_block_stairs",
+      "output_block": "caverns_and_chasms:dripstone_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:glowberry_sack",
+      "output_block": "berry_good:glow_berry_basket",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:gunpowder_sack",
+      "output_block": "caverns_and_chasms:gunpowder_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks_slab",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks_stairs",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks_wall",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:polished_tuff",
+      "output_block": "caverns_and_chasms:polished_tuff",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:polished_tuff_slab",
+      "output_block": "caverns_and_chasms:polished_tuff_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:polished_tuff_stairs",
+      "output_block": "caverns_and_chasms:polished_tuff_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_slab",
+      "output_block": "caverns_and_chasms:tuff_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_stairs",
+      "output_block": "caverns_and_chasms:tuff_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_wall",
+      "output_block": "caverns_and_chasms:tuff_wall",
+      "probability": 1.0
+    }
   ]
 }

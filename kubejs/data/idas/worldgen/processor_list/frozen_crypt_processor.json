@@ -74,6 +74,36 @@
       "required_player_range": 16,
       "spawn_count": 4,
       "spawn_range": 4
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks",
+      "output_block": "caverns_and_chasms:cobblestone_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_slab",
+      "output_block": "caverns_and_chasms:cobblestone_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_stairs",
+      "output_block": "caverns_and_chasms:cobblestone_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_wall",
+      "output_block": "caverns_and_chasms:cobblestone_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_bricks",
+      "probability": 1.0
     }
   ]
 }

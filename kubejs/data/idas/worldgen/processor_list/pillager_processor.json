@@ -62,17 +62,17 @@
     },
     {
       "processor_type": "integrated_api:integrated_block_replace_processor",
-      "input_block" : "minecraft:gray_wool",
-      "required_mod" : "alexsmobs",
-      "output_block" : "alexsmobs:bison_fur_block",
-      "probability" : 1
+      "input_block": "minecraft:gray_wool",
+      "required_mod": "alexsmobs",
+      "output_block": "alexsmobs:bison_fur_block",
+      "probability": 1
     },
     {
       "processor_type": "integrated_api:integrated_block_replace_processor",
-      "input_block" : "minecraft:gray_carpet",
-      "required_mod" : "alexsmobs",
-      "output_block" : "alexsmobs:bison_carpet",
-      "probability" : 1
+      "input_block": "minecraft:gray_carpet",
+      "required_mod": "alexsmobs",
+      "output_block": "alexsmobs:bison_carpet",
+      "probability": 1
     },
     {
       "processor_type": "integrated_api:spawner_randomizing_processor",
@@ -88,6 +88,18 @@
       "required_player_range": 16,
       "spawn_count": 4,
       "spawn_range": 4
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_slab",
+      "output_block": "caverns_and_chasms:tuff_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_stairs",
+      "output_block": "caverns_and_chasms:tuff_stairs",
+      "probability": 1.0
     }
   ]
 }

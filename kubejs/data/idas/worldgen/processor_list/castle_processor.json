@@ -62,11 +62,41 @@
     },
     {
       "processor_type": "integrated_api:integrated_block_replace_processor",
-      "input_block" : "minecraft:purple_stained_glass_pane",
-      "required_mod" : "bountiful",
-      "output_block" : "bountiful:bountyboard",
-      "probability" : 1,
+      "input_block": "minecraft:purple_stained_glass_pane",
+      "required_mod": "bountiful",
+      "output_block": "bountiful:bountyboard",
+      "probability": 1,
       "otherwise_block": "minecraft:air"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:berry_sack",
+      "output_block": "berry_good:sweet_berry_basket",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:glowberry_sack",
+      "output_block": "berry_good:glow_berry_basket",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:gunpowder_sack",
+      "output_block": "caverns_and_chasms:gunpowder_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_slab",
+      "output_block": "caverns_and_chasms:tuff_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_wall",
+      "output_block": "caverns_and_chasms:tuff_wall",
+      "probability": 1.0
     }
   ]
 }

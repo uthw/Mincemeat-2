@@ -74,6 +74,30 @@
       "required_player_range": 16,
       "spawn_count": 4,
       "spawn_range": 4
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:berry_sack",
+      "output_block": "berry_good:sweet_berry_basket",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_wall",
+      "output_block": "caverns_and_chasms:cobblestone_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:glowberry_sack",
+      "output_block": "berry_good:glow_berry_basket",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:gunpowder_sack",
+      "output_block": "caverns_and_chasms:gunpowder_block",
+      "probability": 1.0
     }
   ]
 }

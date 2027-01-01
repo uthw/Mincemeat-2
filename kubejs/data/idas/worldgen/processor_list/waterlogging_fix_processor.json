@@ -66,6 +66,126 @@
         "minecraft:dispenser",
         "minecraft:dropper"
       ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:berry_sack",
+      "output_block": "berry_good:sweet_berry_basket",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:calcite_stairs",
+      "output_block": "caverns_and_chasms:calcite_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:calcite_wall",
+      "output_block": "caverns_and_chasms:calcite_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks",
+      "output_block": "caverns_and_chasms:cobblestone_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_slab",
+      "output_block": "caverns_and_chasms:cobblestone_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_stairs",
+      "output_block": "caverns_and_chasms:cobblestone_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_vertical_slab",
+      "output_block": "v_slab_compat:caverns_and_chasms/cobblestone_brick_vertical_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:cobblestone_bricks_wall",
+      "output_block": "caverns_and_chasms:cobblestone_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:dripstone_block_slab",
+      "output_block": "caverns_and_chasms:dripstone_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:glowberry_sack",
+      "output_block": "berry_good:glow_berry_basket",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:gunpowder_sack",
+      "output_block": "caverns_and_chasms:gunpowder_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks_slab",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks_stairs",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks_vertical_slab",
+      "output_block": "v_slab_compat:caverns_and_chasms/mossy_cobblestone_brick_vertical_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:mossy_cobblestone_bricks_wall",
+      "output_block": "caverns_and_chasms:mossy_cobblestone_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:polished_tuff_slab",
+      "output_block": "caverns_and_chasms:polished_tuff_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_slab",
+      "output_block": "caverns_and_chasms:tuff_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_stairs",
+      "output_block": "caverns_and_chasms:tuff_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_wall",
+      "output_block": "caverns_and_chasms:tuff_wall",
+      "probability": 1.0
     }
   ]
 }
