@@ -127,7 +127,8 @@ ServerEvents.tags("item", (event) => {
         ["darkutils:plate_base", "architects_palette:warpstone"],
         ["curios:ring", "curios:rings"],
         ["curios:brooch", "curios:bundle"],
-        ["curios:charm", "curios:talisman"]
+        ["curios:charm", "curios:talisman"],
+        ["forge:sand", "yungscavebiomes:ancient_sand"]
     ];
 
     add.forEach((addition) => {

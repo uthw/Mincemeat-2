@@ -1726,6 +1726,52 @@ ServerEvents.recipes((event) => {
                 E: "mowziesmobs:naga_fang",
             },
         ],
+        [
+            "3x minecraft:tnt",
+            ["AB ", "BA ", "   "],
+            {
+                A: "art_of_forging:potent_mixture",
+                B: "#minecraft:sand",
+            },
+        ],
+        [
+            "minecraft:tnt",
+            ["AB ", "BA ", "   "],
+            {
+                A: "mynethersdelight:powdery_cannon",
+                B: "#minecraft:sand",
+            },
+        ],
+        [
+            "3x quark:calcite_vertical_slab",
+            ["#", "#", "#"],
+            { "#": "caverns_and_chasms:calcite_slab" },
+        ],
+        [
+            "3x quark:polished_calcite_vertical_slab",
+            ["#", "#", "#"],
+            { "#": "caverns_and_chasms:polished_calcite_slab" },
+        ],
+        [
+            "3x quark:dripstone_block_vertical_slab",
+            ["#", "#", "#"],
+            { "#": "caverns_and_chasms:dripstone_slab" },
+        ],
+        [
+            "3x quark:polished_dripstone_vertical_slab",
+            ["#", "#", "#"],
+            { "#": "caverns_and_chasms:polished_dripstone_slab" },
+        ],
+        [
+            "3x quark:tuff_vertical_slab",
+            ["#", "#", "#"],
+            { "#": "caverns_and_chasms:tuff_slab" },
+        ],
+        [
+            "3x quark:polished_tuff_vertical_slab",
+            ["#", "#", "#"],
+            { "#": "caverns_and_chasms:polished_tuff_slab" },
+        ],
     ];
 
     recipes.forEach((recipe, index) => {
