@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Optimization Tip",
+        "bold": true,
+        "color": "aqua"
+    },
+    "tip": {
+        "text": "Using Java 21 with generational garbage collection can significantly improve performance. There are guides online to help you set this up."
+    }
+}

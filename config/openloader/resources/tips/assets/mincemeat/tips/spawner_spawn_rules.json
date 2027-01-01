@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Apotheosis Tip",
+        "bold": true,
+        "color": "light_purple"
+    },
+    "tip": {
+        "text": "Remember that spawners are subject to the spawn conditions of the mob they contain. For example, a sheep spawner will only work in a lit area with grass blocks within range."
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Creeper Overhaul Tip",
+        "bold": true,
+        "color": "red"
+    },
+    "tip": {
+        "text": "Beach Creepers drop both sand and gunpowder. This makes farming them using Ars Nouveau drygmies or Apotheosis spawners one of the simplest ways of obtaining copious amounts of TNT."
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Paragliders Tip",
+        "bold": true,
+        "color": "yellow"
+    },
+    "tip": {
+        "text": "Fires and campfires create updrafts which allow you to gain altitude while paragliding."
+    }
+}

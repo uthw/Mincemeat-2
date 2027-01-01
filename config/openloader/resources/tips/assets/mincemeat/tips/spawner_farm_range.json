@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "Apotheosis Tip",
+        "bold": true,
+        "color": "light_purple"
+    },
+    "tip": {
+        "text": "One limitation of spawner farms is that you must be within range for the spawner to work. This can be remedied by applying a nether star to the spawner or using Ars Nouveau drygmies instead."
+    }
+}

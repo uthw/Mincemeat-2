@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "DarkUtilities Tip",
+        "bold": true,
+        "color": "green"
+    },
+    "tip": {
+        "text": "Extreme vector plates push stationary entities at a speed of around 60 blocks per second. This is slightly short of a boat on blue ice, which maxes out at 72.73 blocks per second. If you want to move even faster, use an ultra vector plate to achieve over 120 blocks per second."
+    }
+}

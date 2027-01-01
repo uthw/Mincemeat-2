@@ -1,0 +1,10 @@
+{
+    "title": {
+        "text": "DarkUtilities Tip",
+        "bold": true,
+        "color": "green"
+    },
+    "tip": {
+        "text": "A normal vector plate pushes stationary entities around 3 blocks per second. If that's not quite your tempo, fast vector plates push at 17 blocks per second, and you can go even faster with extreme or ultra vector plates."
+    }
+}
