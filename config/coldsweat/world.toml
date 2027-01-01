@@ -123,7 +123,12 @@
 	    ["environmental:marsh", 60, 80, "F"],
 	    ["netherexp:black_ice_glaciers", 45.0, 45.0, "F"],
 	    ["minecraft:plains", 59, 82, "F"],
-	    ["minecraft:beach", 68, 93, "F"]
+	    ["minecraft:beach", 68, 93, "F"],
+	    ["biomeswevegone:dead_sea", 67, 89, "F"],
+	    ["atmospheric:spiny_thicket", 71, 106, "F"],
+	    ["atmospheric:scrubland", 68, 102, "F"],
+	    ["atmospheric:aspen_parkland", 48, 68, "F"],
+	    ["minecraft:windswept_hills", 44, 66, "F"]
 	]
 
 [Blocks]
