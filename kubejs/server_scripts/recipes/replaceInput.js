@@ -358,7 +358,7 @@ ServerEvents.recipes((event) => {
         ],
         [{ mod: "sophisticatedstorage" }, "minecraft:piston", "supplementaries:ash_brick"],
         [{ mod: "sophisticatedbackpacks" }, "minecraft:piston", "supplementaries:ash_brick"],
-        [{ mod: "sophisticatedstorage" }, "#forge:stone", "quark:polished_tuff"],
+        [{ mod: "sophisticatedstorage" }, "#forge:stone", "caverns_and_chasms:polished_tuff"],
         [
             { mod: "sophisticatedstorage" },
             "minecraft:comparator",
@@ -1258,7 +1258,11 @@ ServerEvents.recipes((event) => {
             { output: "hexerei:mahogany_altar" },
             "hexerei:mahogany_planks",
             "hexerei:mahogany_slab"
-        ]
+        ],
+        [{}, "quark:cobblestone_bricks", "caverns_and_chasms:cobblestone_bricks"],
+        [{}, "architects_palette:flint_block", "caverns_and_chasms:flint_block"],
+        [{}, "hexcasting:amethyst_bricks", "caverns_and_chasms:cut_amethyst"],
+        [{}, "architects_palette:osseous_brick_slab", "netherexp:stacked_bone_slab"],
     ];
 
     replacements.forEach((replacement) => {

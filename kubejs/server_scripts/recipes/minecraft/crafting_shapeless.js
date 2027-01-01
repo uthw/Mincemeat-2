@@ -186,7 +186,13 @@ ServerEvents.recipes((event) => {
         [
             "4x starcatcher:legendary_bait",
             ["minecraft:bone_meal", "aquaculture:goldfish"]
-        ]
+        ],
+        ["caverns_and_chasms:calcite_slab", ["quark:calcite_vertical_slab"]],
+        ["caverns_and_chasms:polished_calcite_slab", ["quark:polished_calcite_vertical_slab"]],
+        ["caverns_and_chasms:dripstone_slab", ["quark:dripstone_block_vertical_slab"]],
+        ["caverns_and_chasms:polished_dripstone_slab", ["quark:polished_dripstone_vertical_slab"]],
+        ["caverns_and_chasms:tuff_slab", ["quark:tuff_vertical_slab"]],
+        ["caverns_and_chasms:polished_tuff_slab", ["quark:polished_tuff_vertical_slab"]],
     ];
 
     recipes.forEach((recipe) => {
