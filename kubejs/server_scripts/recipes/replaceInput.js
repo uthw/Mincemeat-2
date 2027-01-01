@@ -385,11 +385,7 @@ ServerEvents.recipes((event) => {
             "minecraft:stone_button",
             "thermal:cinnabar",
         ],
-        [
-            { output: "ars_nouveau:manipulation_essence" },
-            "minecraft:clock",
-            "#forge:tea_leaves/green",
-        ],
+        [{ output: "ars_nouveau:manipulation_essence" }, "minecraft:clock", "#forge:tea_leaves"],
         [{ output: "ars_nouveau:glyph_aoe" }, "minecraft:firework_star", "thermal:basalz_rod"],
         [
             { output: "ars_nouveau:glyph_accelerate" },
@@ -1247,22 +1243,29 @@ ServerEvents.recipes((event) => {
         [
             { output: "hexerei:book_of_shadows_altar" },
             "hexerei:mahogany_planks",
-            "hexerei:mahogany_slab"
+            "hexerei:mahogany_slab",
         ],
-        [
-            { output: "hexerei:willow_altar" },
-            "hexerei:willow_planks",
-            "hexerei:willow_slab"
-        ],
-        [
-            { output: "hexerei:mahogany_altar" },
-            "hexerei:mahogany_planks",
-            "hexerei:mahogany_slab"
-        ],
+        [{ output: "hexerei:willow_altar" }, "hexerei:willow_planks", "hexerei:willow_slab"],
+        [{ output: "hexerei:mahogany_altar" }, "hexerei:mahogany_planks", "hexerei:mahogany_slab"],
         [{}, "quark:cobblestone_bricks", "caverns_and_chasms:cobblestone_bricks"],
         [{}, "architects_palette:flint_block", "caverns_and_chasms:flint_block"],
         [{}, "hexcasting:amethyst_bricks", "caverns_and_chasms:cut_amethyst"],
         [{}, "architects_palette:osseous_brick_slab", "netherexp:stacked_bone_slab"],
+        [
+            { output: "ars_nouveau:water_essence" },
+            "minecraft:water_bucket",
+            "upgrade_aquatic:mulberry",
+        ],
+        [
+            { output: "ars_nouveau:fire_essence" },
+            "minecraft:flint_and_steel",
+            "#forge:ingots/nickel",
+        ],
+        [
+            { output: "ars_nouveau:abjuration_essence" },
+            "minecraft:milk_bucket",
+            "#forge:ingots/silver",
+        ],
     ];
 
     replacements.forEach((replacement) => {
