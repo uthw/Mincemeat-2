@@ -60,6 +60,11 @@ ItemEvents.modification((event) => {
                         food.effect(effectId, duration, amplifier, probability);
                     });
                 }
+
+                // Add Surge I (20s) to unified Atmospheric dragon fruits
+                if (id === "atmospheric:dragon_fruit" || id === "atmospheric:golden_dragon_fruit") {
+                    food.effect("collectorsreap:surge", 400, 0, 1.0);
+                }
             };
         }
     });
