@@ -34,4 +34,6 @@ ServerEvents.recipes((event) => {
     recipes.forEach((recipe) => {
         event.shaped(recipe[0], recipe[1], recipe[2]);
     });
+
+    event.replaceOutput({}, "buzzier_bees:honey_apple", "create:honeyed_apple");
 });
