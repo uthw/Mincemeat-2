@@ -4086,7 +4086,7 @@
 				""
 				"&aMaim Plate:&r Damages mobs that land on them, but does not kill them."
 				""
-				"&aVector Plate:&r Moves mobs in the direction indicated by the arrow."
+				"&aVector Plate:&r Moves mobs in the direction indicated by the arrow. You should only need the slowest speed unless your farm spans hundreds of blocks."
 				""
 				"&a[mob type] Filter:&r Only allows certain mobs to pass through it while acting as a solid block to others."
 				""
