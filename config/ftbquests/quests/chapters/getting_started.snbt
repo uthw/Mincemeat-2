@@ -2801,6 +2801,18 @@
 					item: "quark:trowel"
 					type: "item"
 				}
+				{
+					id: "33FB386AC903B062"
+					item: {
+						Count: 1
+						id: "itemfilters:mod"
+						tag: {
+							value: "sootychimneys"
+						}
+					}
+					title: "Sooty Chimneys"
+					type: "item"
+				}
 			]
 			title: "Interior and Exterior Decoration"
 			x: 1.5d
