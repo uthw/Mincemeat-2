@@ -6,32 +6,32 @@ ServerEvents.highPriorityData((event) => {
         operation: "ADDITION",
         values: {
             common: {
-                min: 1,
+                min: 2,
                 steps: 2,
                 step: 0.0,
             },
             uncommon: {
-                min: 1,
+                min: 3,
                 steps: 3,
                 step: 0.0,
             },
             rare: {
-                min: 2,
+                min: 4,
                 steps: 3,
                 step: 0.0,
             },
             epic: {
-                min: 2,
+                min: 5,
                 steps: 4,
                 step: 0.0,
             },
             mythic: {
-                min: 3,
+                min: 6,
                 steps: 4,
                 step: 0.0,
             },
             ancient: {
-                min: 3,
+                min: 6,
                 steps: 5,
                 step: 0.0,
             },

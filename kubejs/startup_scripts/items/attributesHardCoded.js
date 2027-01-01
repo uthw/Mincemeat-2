@@ -229,31 +229,31 @@ let tweaks = [
     {
         itemName: "block_factorys_bosses:dragon_skull",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.5,
+        value: 2,
         slot: "head",
     },
     {
         itemName: "block_factorys_bosses:dragon_bones_chestplate",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.5,
+        value: 2,
         slot: "chest",
     },
     {
         itemName: "block_factorys_bosses:dragon_bones_leggings",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.5,
+        value: 2,
         slot: "legs",
     },
     {
         itemName: "block_factorys_bosses:dragon_bones_boots",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.5,
+        value: 2,
         slot: "feet",
     },
     {
         itemName: "opposing_force:moon_shoes",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 3.0,
+        value: 6,
         slot: "feet",
     },
     {
@@ -271,25 +271,25 @@ let tweaks = [
     {
         itemName: "block_factorys_bosses:knight_helmet",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.0,
+        value: 2,
         slot: "head",
     },
     {
         itemName: "block_factorys_bosses:knight_chestplate",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.0,
+        value: 2,
         slot: "chest",
     },
     {
         itemName: "block_factorys_bosses:knight_leggings",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.0,
+        value: 2,
         slot: "legs",
     },
     {
         itemName: "block_factorys_bosses:knight_boots",
         attributeName: "betterparagliders:idle_stamina_regen",
-        value: 1.0,
+        value: 2,
         slot: "feet",
     },
     {
