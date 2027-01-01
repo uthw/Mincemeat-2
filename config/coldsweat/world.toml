@@ -170,7 +170,7 @@
 	    ["#supplementaries:candle_holders", 0.04, 3, "mc", 1.0, "lit=true"],
 	    ["farmersdelight:stove", 0.3, 4, "mc", 1.0, "lit=true"],
 	    ["ends_delight:end_stove", 0.3, 4, "mc", 1.0, "lit=true"],
-	    ["mynethersdelight:nether_bricks_stove", 0.35, 4, "mc", 1.0, "lit=true"],
+	    ["mynethersdelight:nether_stove", 0.35, 4, "mc", 1.0, "lit=true"],
 	    ["aquamirae:golden_moth_in_a_jar", -0.1, 5, "mc", 1.0],
 	    ["immersiveengineering:furnace_heater", 0.13, 4, "mc", 1.0, "active=true"],
 	    ["create:blaze_burner", 0.1, 6, "mc", 1.0, "blaze=smouldering"],
