@@ -146,8 +146,6 @@ ServerEvents.tags("entity_type", (event) => {
         event.add("mincemeat:heal_on_player_death", boss);
     });
 
-    event.add("respawninganimals:persistent_animals", "quark:toretoise");
-
     event.add("forge:endermen", "traveloptics:the_nightwarden"); // don't know if it'll work but i'm trying to make endermen not aggro onto the nightwarden
 
     // Cross-mod Overworld mob interactions
