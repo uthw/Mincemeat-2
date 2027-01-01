@@ -104,7 +104,7 @@
         "lead_obj": {
             "type": "item",
             "content": "minecraft:lead",
-             "amount": {
+            "amount": {
                 "min": 4,
                 "max": 8
             },
@@ -307,8 +307,8 @@
             "unitWorth": 125
         },
         "delightful_green_tea_leaf_obj": {
-            "type": "tag",
-            "content": "farmersrespite:green_tea_leaves",
+            "type": "item_tag",
+            "content": "forge:tea_leaves",
             "amount": {
                 "min": 4,
                 "max": 16
@@ -323,6 +323,180 @@
                 "max": 8
             },
             "unitWorth": 375
+        },
+        "brewinandchewin_flaxen_cheese_wedge_obj": {
+            "type": "item",
+            "content": "brewinandchewin:flaxen_cheese_wedge",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 800
+        },
+        "brewinandchewin_scarlet_cheese_wedge_obj": {
+            "type": "item",
+            "content": "brewinandchewin:scarlet_cheese_wedge",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 2000,
+            "rarity": "RARE"
+        },
+        "brewinandchewin_ham_and_cheese_sandwich_obj": {
+            "type": "item",
+            "content": "brewinandchewin:ham_and_cheese_sandwich",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+        "brewinandchewin_beer_obj": {
+            "type": "item",
+            "content": "brewinandchewin:beer",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+        "brewinandchewin_mead_obj": {
+            "type": "item",
+            "content": "brewinandchewin:mead",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1800
+        },
+        "brewinandchewin_keg_obj": {
+            "type": "item",
+            "content": "brewinandchewin:keg",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
+        },
+        "farmersrespite_green_tea_cookie_obj": {
+            "type": "item",
+            "content": "farmersrespite:green_tea_cookie",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 600
+        },
+        "farmersrespite_coffee_obj": {
+            "type": "item",
+            "content": "farmersrespite:coffee",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1200
+        },
+        "farmersrespite_gamblers_tea_obj": {
+            "type": "item",
+            "content": "farmersrespite:gamblers_tea",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1800,
+            "rarity": "UNCOMMON"
+        },
+        "rusticdelight_cherry_blossom_cheesecake_obj": {
+            "type": "item",
+            "content": "rusticdelight:cherry_blossom_cheesecake",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "botanypots_terracotta_hopper_botany_pot_obj": {
+            "type": "item",
+            "content": "botanypots:terracotta_hopper_botany_pot",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
+        },
+        "cookingforblockheads_cow_jar_obj": {
+            "type": "item",
+            "content": "cookingforblockheads:cow_jar",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 7500,
+            "rarity": "RARE"
+        },
+        "mynethersdelight_crimson_stroganoff_obj": {
+            "type": "item",
+            "content": "mynethersdelight:crimson_stroganoff",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "mynethersdelight_ghast_salad_obj": {
+            "type": "item",
+            "content": "mynethersdelight:ghast_salad",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "mynethersdelight_hot_wings_bucket_obj": {
+            "type": "item",
+            "content": "mynethersdelight:hot_wings_bucket",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4000,
+            "rarity": "RARE"
+        },
+        "mynethersdelight_magma_cake_block_obj": {
+            "type": "item",
+            "content": "mynethersdelight:magma_cake_block",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 10000,
+            "rarity": "EPIC"
+        },
+        "ends_delight_chorus_fruit_wine_obj": {
+            "type": "item",
+            "content": "ends_delight:chorus_fruit_wine",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 5000,
+            "rarity": "EPIC"
+        },
+        "ends_delight_bubble_tea_obj": {
+            "type": "item",
+            "content": "ends_delight:bubble_tea",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4500,
+            "rarity": "EPIC"
         }
     }
 }

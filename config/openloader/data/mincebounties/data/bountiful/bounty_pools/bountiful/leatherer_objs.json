@@ -53,6 +53,60 @@
                 "max": 4
             },
             "unitWorth": 2000
+        },
+        "mynethersdelight_hoglin_hide_obj": {
+            "type": "item",
+            "content": "mynethersdelight:hoglin_hide",
+            "amount": {
+                "min": 1,
+                "max": 5
+            },
+            "unitWorth": 4000
+        },
+        "alexscaves_tough_hide_obj": {
+            "type": "item",
+            "content": "alexscaves:tough_hide",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 6000
+        },
+        "alexsmobs_kangaroo_hide_obj": {
+            "type": "item",
+            "content": "alexsmobs:kangaroo_hide",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2000
+        },
+        "alexsmobs_raccoon_tail_obj": {
+            "type": "item",
+            "content": "alexsmobs:raccoon_tail",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3500
+        },
+        "eidolon_wicked_weave_obj": {
+            "type": "item",
+            "content": "eidolon:wicked_weave",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 4000
+        },
+        "cold_sweat_chameleon_molt_obj": {
+            "type": "item",
+            "content": "cold_sweat:chameleon_molt",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 2000
         }
     }
 }

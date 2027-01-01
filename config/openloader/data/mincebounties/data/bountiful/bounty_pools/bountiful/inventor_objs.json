@@ -16,7 +16,8 @@
                 "min": 1,
                 "max": 3
             },
-            "unitWorth": 12000
+            "unitWorth": 12000,
+            "rarity": "RARE"
         },
         "immersiveengineering_ersatz_leather_obj": {
             "type": "item",
@@ -52,7 +53,8 @@
                 "min": 1,
                 "max": 3
             },
-            "unitWorth": 5000
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
         },
         "immersiveengineering_revolver_obj": {
             "type": "item",
@@ -61,7 +63,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 35000
+            "unitWorth": 35000,
+            "rarity": "LEGENDARY"
         },
         "immersiveengineering_coil_lv_obj": {
             "type": "item",
@@ -79,7 +82,8 @@
                 "min": 1,
                 "max": 3
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
         "immersiveengineering_coil_hv_obj": {
             "type": "item",
@@ -88,7 +92,8 @@
                 "min": 1,
                 "max": 3
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "immersiveengineering_jerrycan_obj": {
             "type": "item",
@@ -97,7 +102,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 7500
+            "unitWorth": 7500,
+            "rarity": "UNCOMMON"
         },
         "immersiveengineering_logic_unit_obj": {
             "type": "item",
@@ -106,7 +112,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 13000
+            "unitWorth": 13000,
+            "rarity": "RARE"
         },
         "immersiveengineering_blastfurnace_preheater_obj": {
             "type": "item",
@@ -115,7 +122,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "immersiveengineering_cloche_obj": {
             "type": "item",
@@ -124,7 +132,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 9000
+            "unitWorth": 9000,
+            "rarity": "RARE"
         },
         "thermal_obsidian_glass_obj": {
             "type": "item",
@@ -142,7 +151,8 @@
                 "min": 3,
                 "max": 7
             },
-            "unitWorth": 3500
+            "unitWorth": 3500,
+            "rarity": "UNCOMMON"
         },
         "thermal_tinker_bench_obj": {
             "type": "item",
@@ -151,7 +161,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "thermal_charge_bench_obj": {
             "type": "item",
@@ -160,7 +171,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "thermal_item_buffer_obj": {
             "type": "item",
@@ -169,7 +181,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "thermal_energy_cell_obj": {
             "type": "item",
@@ -178,7 +191,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "thermal_fluid_cell_obj": {
             "type": "item",
@@ -187,7 +201,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "thermal_device_tree_extractor_obj": {
             "type": "item",
@@ -196,7 +211,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
         "thermal_redstone_servo_obj": {
             "type": "item",
@@ -214,7 +230,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
         "thermal_device_soil_infuser_obj": {
             "type": "item",
@@ -223,7 +240,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
         "thermal_devoce_water_gen_obj": {
             "type": "item",
@@ -232,16 +250,18 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
-        "thermal_machine_frame_obj": {  
+        "thermal_machine_frame_obj": {
             "type": "item",
             "content": "thermal:machine_frame",
             "amount": {
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
         "thermal_flux_drill_obj": {
             "type": "item",
@@ -250,7 +270,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 6500
+            "unitWorth": 6500,
+            "rarity": "UNCOMMON"
         },
         "thermal_flux_saw_obj": {
             "type": "item",
@@ -259,7 +280,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 6500
+            "unitWorth": 6500,
+            "rarity": "UNCOMMON"
         },
         "thermal_flux_capacitor_obj": {
             "type": "item",
@@ -268,7 +290,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 6500
+            "unitWorth": 6500,
+            "rarity": "UNCOMMON"
         },
         "thermal_flux_magnet_obj": {
             "type": "item",
@@ -277,7 +300,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 6500
+            "unitWorth": 6500,
+            "rarity": "UNCOMMON"
         },
         "thermal_rf_coil_obj": {
             "type": "item",
@@ -304,7 +328,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
         "create_precision_mechanism_obj": {
             "type": "item",
@@ -313,7 +338,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "RARE"
         },
         "create_cogwheel_obj": {
             "type": "item",
@@ -358,7 +384,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 20000
+            "unitWorth": 20000,
+            "rarity": "EPIC"
         },
         "create_encased_fan_obj": {
             "type": "item",
@@ -385,7 +412,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 5000
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
         },
         "create_deployer_obj": {
             "type": "item",
@@ -394,7 +422,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 8000
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
         },
         "create_brass_hand_obj": {
             "type": "item",
@@ -403,7 +432,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 6000
+            "unitWorth": 6000,
+            "rarity": "UNCOMMON"
         },
         "create_andesite_casing_obj": {
             "type": "item",
@@ -448,7 +478,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 12000
+            "unitWorth": 12000,
+            "rarity": "RARE"
         },
         "create_pulse_extender_obj": {
             "type": "item",
@@ -457,7 +488,8 @@
                 "min": 1,
                 "max": 2
             },
-            "unitWorth": 5000
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
         },
         "create_powered_latch_obj": {
             "type": "item",
@@ -466,7 +498,8 @@
                 "min": 1,
                 "max": 2
             },
-            "unitWorth": 5000
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
         },
         "create_whisk_obj": {
             "type": "item",
@@ -493,7 +526,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "createaddition_rolling_mill_obj": {
             "type": "item",
@@ -502,7 +536,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 5000
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
         },
         "createaddition_tesla_coil_obj": {
             "type": "item",
@@ -511,7 +546,8 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 10000
+            "unitWorth": 10000,
+            "rarity": "RARE"
         },
         "createaddition_connector_obj": {
             "type": "item",
@@ -538,7 +574,8 @@
                 "min": 1,
                 "max": 3
             },
-            "unitWorth": 6000
+            "unitWorth": 6000,
+            "rarity": "UNCOMMON"
         },
         "createoreexcavation_sample_drill_obj": {
             "type": "item",
@@ -547,7 +584,493 @@
                 "min": 1,
                 "max": 1
             },
-            "unitWorth": 15000
+            "unitWorth": 15000,
+            "rarity": "EPIC"
+        },
+        "mekanism_alloy_infused_obj": {
+            "type": "item",
+            "content": "mekanism:alloy_infused",
+            "amount": {
+                "min": 1,
+                "max": 6
+            },
+            "unitWorth": 3500,
+            "rarity": "UNCOMMON"
+        },
+        "mekanism_basic_control_circuit_obj": {
+            "type": "item",
+            "content": "mekanism:basic_control_circuit",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
+        },
+        "mekanism_alloy_reinforced_obj": {
+            "type": "item",
+            "content": "mekanism:alloy_reinforced",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 7000,
+            "rarity": "RARE"
+        },
+        "mekanism_advanced_control_circuit_obj": {
+            "type": "item",
+            "content": "mekanism:advanced_control_circuit",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 9000,
+            "rarity": "RARE"
+        },
+        "mekanism_elite_control_circuit_obj": {
+            "type": "item",
+            "content": "mekanism:elite_control_circuit",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 16000,
+            "rarity": "EPIC"
+        },
+        "mekanism_steel_casing_obj": {
+            "type": "item",
+            "content": "mekanism:steel_casing",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 14000,
+            "rarity": "RARE"
+        },
+        "mekanismgenerators_heat_generator_obj": {
+            "type": "item",
+            "content": "mekanismgenerators:heat_generator",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 9000,
+            "rarity": "UNCOMMON"
+        },
+        "mekanismgenerators_wind_generator_obj": {
+            "type": "item",
+            "content": "mekanismgenerators:wind_generator",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 15000,
+            "rarity": "RARE"
+        },
+        "enderio_basic_capacitor_obj": {
+            "type": "item",
+            "content": "enderio:basic_capacitor",
+            "amount": {
+                "min": 1,
+                "max": 6
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "enderio_void_chassis_obj": {
+            "type": "item",
+            "content": "enderio:void_chassis",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 9000,
+            "rarity": "UNCOMMON"
+        },
+        "enderio_double_layer_capacitor_obj": {
+            "type": "item",
+            "content": "enderio:double_layer_capacitor",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 7000,
+            "rarity": "RARE"
+        },
+        "enderio_octadic_capacitor_obj": {
+            "type": "item",
+            "content": "enderio:octadic_capacitor",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 14000,
+            "rarity": "EPIC"
+        },
+        "pneumaticcraft_plastic_obj": {
+            "type": "item",
+            "content": "pneumaticcraft:plastic",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "pneumaticcraft_pressure_gauge_obj": {
+            "type": "item",
+            "content": "pneumaticcraft:pressure_gauge",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4000,
+            "rarity": "UNCOMMON"
+        },
+        "pneumaticcraft_reinforced_pressure_tube_obj": {
+            "type": "item",
+            "content": "pneumaticcraft:reinforced_pressure_tube",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "pneumaticcraft_printed_circuit_board_obj": {
+            "type": "item",
+            "content": "pneumaticcraft:printed_circuit_board",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 10000,
+            "rarity": "RARE"
+        },
+        "pneumaticcraft_drone_obj": {
+            "type": "item",
+            "content": "pneumaticcraft:drone",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 25000,
+            "rarity": "EPIC"
+        },
+        "industrialforegoing_plastic_obj": {
+            "type": "item",
+            "content": "industrialforegoing:plastic",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "industrialforegoing_machine_frame_pity_obj": {
+            "type": "item",
+            "content": "industrialforegoing:machine_frame_pity",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
+        },
+        "industrialforegoing_pink_slime_ingot_obj": {
+            "type": "item",
+            "content": "industrialforegoing:pink_slime_ingot",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 12000,
+            "rarity": "EPIC"
+        },
+        "industrialforegoing_machine_frame_simple_obj": {
+            "type": "item",
+            "content": "industrialforegoing:machine_frame_simple",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 18000,
+            "rarity": "EPIC"
+        },
+        "refinedstorage_basic_processor_obj": {
+            "type": "item",
+            "content": "refinedstorage:basic_processor",
+            "amount": {
+                "min": 1,
+                "max": 6
+            },
+            "unitWorth": 3500,
+            "rarity": "UNCOMMON"
+        },
+        "refinedstorage_improved_processor_obj": {
+            "type": "item",
+            "content": "refinedstorage:improved_processor",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 6500,
+            "rarity": "RARE"
+        },
+        "refinedstorage_advanced_processor_obj": {
+            "type": "item",
+            "content": "refinedstorage:advanced_processor",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 12000,
+            "rarity": "EPIC"
+        },
+        "refinedstorage_machine_casing_obj": {
+            "type": "item",
+            "content": "refinedstorage:machine_casing",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 10000,
+            "rarity": "RARE"
+        },
+        "refinedstorage_1k_storage_part_obj": {
+            "type": "item",
+            "content": "refinedstorage:1k_storage_part",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
+        },
+        "refinedstorage_4k_storage_part_obj": {
+            "type": "item",
+            "content": "refinedstorage:4k_storage_part",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 10000,
+            "rarity": "RARE"
+        },
+        "integrateddynamics_crystalized_menril_chunk_obj": {
+            "type": "item",
+            "content": "integrateddynamics:crystalized_menril_chunk",
+            "amount": {
+                "min": 4,
+                "max": 16
+            },
+            "unitWorth": 1000
+        },
+        "integrateddynamics_variable_obj": {
+            "type": "item",
+            "content": "integrateddynamics:variable",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 1200
+        },
+        "modularrouters_blank_module_obj": {
+            "type": "item",
+            "content": "modularrouters:blank_module",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "modularrouters_modular_router_obj": {
+            "type": "item",
+            "content": "modularrouters:modular_router",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 9000,
+            "rarity": "RARE"
+        },
+        "prettypipes_pipe_obj": {
+            "type": "item",
+            "content": "prettypipes:pipe",
+            "amount": {
+                "min": 8,
+                "max": 24
+            },
+            "unitWorth": 600
+        },
+        "prettypipes_pressurizer_obj": {
+            "type": "item",
+            "content": "prettypipes:pressurizer",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 7500,
+            "rarity": "UNCOMMON"
+        },
+        "create_new_age_nuclear_fuel_obj": {
+            "type": "item",
+            "content": "create_new_age:nuclear_fuel",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 18000,
+            "rarity": "EPIC"
+        },
+        "railways_track_monorail_obj": {
+            "type": "item",
+            "content": "railways:track_monorail",
+            "amount": {
+                "min": 8,
+                "max": 24
+            },
+            "unitWorth": 1000
+        },
+        "railways_smokestack_diesel_obj": {
+            "type": "item",
+            "content": "railways:smokestack_diesel",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 2500
+        },
+        "compressedcreativity_rotational_compressor_obj": {
+            "type": "item",
+            "content": "compressedcreativity:rotational_compressor",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "RARE"
+        },
+        "compressedcreativity_compressed_air_engine_obj": {
+            "type": "item",
+            "content": "compressedcreativity:compressed_air_engine",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 15000,
+            "rarity": "EPIC"
+        },
+        "immersive_aircraft_hull_obj": {
+            "type": "item",
+            "content": "immersive_aircraft:hull",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4000,
+            "rarity": "UNCOMMON"
+        },
+        "immersive_aircraft_propeller_obj": {
+            "type": "item",
+            "content": "immersive_aircraft:propeller",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4000,
+            "rarity": "UNCOMMON"
+        },
+        "immersive_aircraft_airship_obj": {
+            "type": "item",
+            "content": "immersive_aircraft:airship",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 18000,
+            "rarity": "RARE"
+        },
+        "immersive_aircraft_biplane_obj": {
+            "type": "item",
+            "content": "immersive_aircraft:biplane",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 22000,
+            "rarity": "EPIC"
+        },
+        "littlelogistics_tug_obj": {
+            "type": "item",
+            "content": "littlelogistics:tug",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "RARE"
+        },
+        "littlelogistics_steam_locomotive_obj": {
+            "type": "item",
+            "content": "littlelogistics:steam_locomotive",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 14000,
+            "rarity": "RARE"
+        },
+        "smallships_ships_obj": {
+            "type": "item_tag",
+            "content": "smallships:ships",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 10000,
+            "rarity": "UNCOMMON"
+        },
+        "smallships_cogs_obj": {
+            "type": "item_tag",
+            "content": "smallships:cogs",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 11000,
+            "rarity": "UNCOMMON"
+        },
+        "smallships_briggs_obj": {
+            "type": "item_tag",
+            "content": "smallships:briggs",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 14000,
+            "rarity": "RARE"
+        },
+        "smallships_drakkars_obj": {
+            "type": "item_tag",
+            "content": "smallships:drakkars",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 13000,
+            "rarity": "RARE"
+        },
+        "smallships_galleys_obj": {
+            "type": "item_tag",
+            "content": "smallships:galleys",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 16000,
+            "rarity": "EPIC"
         }
     }
 }

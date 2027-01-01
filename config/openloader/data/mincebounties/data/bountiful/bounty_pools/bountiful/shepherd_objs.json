@@ -1,3 +1,127 @@
 {
-    "content": {}
+    "content": {
+        "wool_obj": {
+            "type": "item_tag",
+            "content": "minecraft:wool",
+            "amount": {
+                "min": 8,
+                "max": 32
+            },
+            "unitWorth": 100
+        },
+        "string_obj": {
+            "type": "item_tag",
+            "content": "forge:string",
+            "amount": {
+                "min": 12,
+                "max": 36
+            },
+            "unitWorth": 75
+        },
+        "leather_obj": {
+            "type": "item_tag",
+            "content": "forge:leather",
+            "amount": {
+                "min": 6,
+                "max": 24
+            },
+            "unitWorth": 150
+        },
+        "rusticdelight_cotton_seeds_obj": {
+            "type": "item",
+            "content": "rusticdelight:cotton_seeds",
+            "amount": {
+                "min": 4,
+                "max": 16
+            },
+            "unitWorth": 200
+        },
+        "alexsmobs_emu_feather_obj": {
+            "type": "item",
+            "content": "alexsmobs:emu_feather",
+            "amount": {
+                "min": 1,
+                "max": 6
+            },
+            "unitWorth": 800
+        },
+        "alexsmobs_bison_fur_obj": {
+            "type": "item",
+            "content": "alexsmobs:bison_fur",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+        "cold_sweat_goat_fur_obj": {
+            "type": "item",
+            "content": "cold_sweat:goat_fur",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+        "ars_nouveau_magebloom_fiber_obj": {
+            "type": "item",
+            "content": "ars_nouveau:magebloom_fiber",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 1000,
+            "rarity": "UNCOMMON"
+        },
+        "botania_manaweave_cloth_obj": {
+            "type": "item",
+            "content": "botania:manaweave_cloth",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 2000,
+            "rarity": "UNCOMMON"
+        },
+        "botania_spell_cloth_obj": {
+            "type": "item",
+            "content": "botania:spell_cloth",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "malum_spirit_fabric_obj": {
+            "type": "item",
+            "content": "malum:spirit_fabric",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2000,
+            "rarity": "UNCOMMON"
+        },
+        "irons_spellbooks_magic_cloth_obj": {
+            "type": "item",
+            "content": "irons_spellbooks:magic_cloth",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "hexerei_infused_fabric_obj": {
+            "type": "item",
+            "content": "hexerei:infused_fabric",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        }
+    }
 }

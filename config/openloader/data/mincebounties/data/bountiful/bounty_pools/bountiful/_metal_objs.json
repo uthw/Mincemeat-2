@@ -181,6 +181,432 @@
             },
             "unitWorth": 1500,
             "rarity": "RARE"
+        },
+        "steel_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/steel",
+            "amount": {
+                "min": 2,
+                "max": 12
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "bronze_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/bronze",
+            "amount": {
+                "min": 4,
+                "max": 16
+            },
+            "unitWorth": 600
+        },
+        "electrum_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/electrum",
+            "amount": {
+                "min": 4,
+                "max": 16
+            },
+            "unitWorth": 700
+        },
+        "constantan_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/constantan",
+            "amount": {
+                "min": 4,
+                "max": 16
+            },
+            "unitWorth": 700
+        },
+        "invar_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/invar",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 900,
+            "rarity": "UNCOMMON"
+        },
+        "brass_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/brass",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1000,
+            "rarity": "UNCOMMON"
+        },
+        "osmium_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/osmium",
+            "amount": {
+                "min": 3,
+                "max": 16
+            },
+            "unitWorth": 800
+        },
+        "signalum_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/signalum",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "RARE"
+        },
+        "lumium_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/lumium",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "RARE"
+        },
+        "enderium_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/enderium",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 5500,
+            "rarity": "EPIC"
+        },
+        "refined_obsidian_obj": {
+            "type": "item_tag",
+            "content": "forge:ingots/refined_obsidian",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 4500,
+            "rarity": "EPIC"
+        },
+        "undergarden_cloggrum_ingot_obj": {
+            "type": "item",
+            "content": "undergarden:cloggrum_ingot",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1500,
+            "rarity": "UNCOMMON"
+        },
+        "undergarden_froststeel_ingot_obj": {
+            "type": "item",
+            "content": "undergarden:froststeel_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2200,
+            "rarity": "RARE"
+        },
+        "undergarden_utherium_crystal_obj": {
+            "type": "item",
+            "content": "undergarden:utherium_crystal",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 3000,
+            "rarity": "RARE"
+        },
+        "undergarden_forgotten_ingot_obj": {
+            "type": "item",
+            "content": "undergarden:forgotten_ingot",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 15000,
+            "rarity": "EPIC"
+        },
+        "aether_ambrosium_shard_obj": {
+            "type": "item",
+            "content": "aether:ambrosium_shard",
+            "amount": {
+                "min": 6,
+                "max": 24
+            },
+            "unitWorth": 600,
+            "rarity": "UNCOMMON"
+        },
+        "aether_enchanted_gravitite_obj": {
+            "type": "item",
+            "content": "aether:enchanted_gravitite",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 4500,
+            "rarity": "RARE"
+        },
+        "deep_aether_skyjade_obj": {
+            "type": "item",
+            "content": "deep_aether:skyjade",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "deep_aether_stratus_ingot_obj": {
+            "type": "item",
+            "content": "deep_aether:stratus_ingot",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 6000,
+            "rarity": "EPIC"
+        },
+        "aether_redux_veridium_ingot_obj": {
+            "type": "item",
+            "content": "aether_redux:veridium_ingot",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "blue_skies_falsite_ingot_obj": {
+            "type": "item",
+            "content": "blue_skies:falsite_ingot",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "blue_skies_ventium_ingot_obj": {
+            "type": "item",
+            "content": "blue_skies:ventium_ingot",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "blue_skies_horizonite_ingot_obj": {
+            "type": "item",
+            "content": "blue_skies:horizonite_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2000,
+            "rarity": "RARE"
+        },
+        "blue_skies_pyrope_gem_obj": {
+            "type": "item",
+            "content": "blue_skies:pyrope_gem",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "blue_skies_aquite_obj": {
+            "type": "item",
+            "content": "blue_skies:aquite",
+            "amount": {
+                "min": 3,
+                "max": 10
+            },
+            "unitWorth": 1400,
+            "rarity": "UNCOMMON"
+        },
+        "blue_skies_diopside_gem_obj": {
+            "type": "item",
+            "content": "blue_skies:diopside_gem",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "RARE"
+        },
+        "blue_skies_charoite_obj": {
+            "type": "item",
+            "content": "blue_skies:charoite",
+            "amount": {
+                "min": 1,
+                "max": 6
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "malum_hallowed_gold_ingot_obj": {
+            "type": "item",
+            "content": "malum:hallowed_gold_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "RARE"
+        },
+        "malum_soul_stained_steel_ingot_obj": {
+            "type": "item",
+            "content": "malum:soul_stained_steel_ingot",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 4000,
+            "rarity": "RARE"
+        },
+        "occultism_iesnium_ingot_obj": {
+            "type": "item",
+            "content": "occultism:iesnium_ingot",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 6000,
+            "rarity": "EPIC"
+        },
+        "pneumaticcraft_ingot_iron_compressed_obj": {
+            "type": "item",
+            "content": "pneumaticcraft:ingot_iron_compressed",
+            "amount": {
+                "min": 3,
+                "max": 12
+            },
+            "unitWorth": 1500,
+            "rarity": "UNCOMMON"
+        },
+        "enderio_dark_steel_ingot_obj": {
+            "type": "item",
+            "content": "enderio:dark_steel_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2200,
+            "rarity": "RARE"
+        },
+        "enderio_pulsating_alloy_ingot_obj": {
+            "type": "item",
+            "content": "enderio:pulsating_alloy_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 3000,
+            "rarity": "RARE"
+        },
+        "enderio_vibrant_alloy_ingot_obj": {
+            "type": "item",
+            "content": "enderio:vibrant_alloy_ingot",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 5000,
+            "rarity": "EPIC"
+        },
+        "enderio_soularium_ingot_obj": {
+            "type": "item",
+            "content": "enderio:soularium_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2800,
+            "rarity": "RARE"
+        },
+        "alexscaves_scarlet_neodymium_ingot_obj": {
+            "type": "item",
+            "content": "alexscaves:scarlet_neodymium_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2000,
+            "rarity": "RARE"
+        },
+        "alexscaves_azure_neodymium_ingot_obj": {
+            "type": "item",
+            "content": "alexscaves:azure_neodymium_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2000,
+            "rarity": "RARE"
+        },
+        "alexscaves_uranium_obj": {
+            "type": "item",
+            "content": "alexscaves:uranium",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "RARE"
+        },
+        "cataclysm_ignitium_ingot_obj": {
+            "type": "item",
+            "content": "cataclysm:ignitium_ingot",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 20000,
+            "rarity": "LEGENDARY"
+        },
+        "cataclysm_witherite_ingot_obj": {
+            "type": "item",
+            "content": "cataclysm:witherite_ingot",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 18000,
+            "rarity": "LEGENDARY"
+        },
+        "cataclysm_cursium_ingot_obj": {
+            "type": "item",
+            "content": "cataclysm:cursium_ingot",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 18000,
+            "rarity": "LEGENDARY"
+        },
+        "create_new_age_overcharged_iron_obj": {
+            "type": "item",
+            "content": "create_new_age:overcharged_iron",
+            "amount": {
+                "min": 2,
+                "max": 10
+            },
+            "unitWorth": 1800,
+            "rarity": "UNCOMMON"
+        },
+        "create_new_age_overcharged_gold_obj": {
+            "type": "item",
+            "content": "create_new_age:overcharged_gold",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "RARE"
         }
     }
 }

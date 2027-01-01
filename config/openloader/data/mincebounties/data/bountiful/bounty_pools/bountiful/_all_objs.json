@@ -565,7 +565,7 @@
         },
         "cave_spider_kill": {
             "type": "entity",
-            "content": "minecraft:spider",
+            "content": "minecraft:cave_spider",
             "amount": {
                 "min": 5,
                 "max": 10
@@ -1059,6 +1059,648 @@
                 "max": 1
             },
             "unitWorth": 4500
+        },
+        "alexscaves_amber_curiosity_obj": {
+            "type": "item",
+            "content": "alexscaves:amber_curiosity",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "alexscaves_sweet_tooth_obj": {
+            "type": "item",
+            "content": "alexscaves:sweet_tooth",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 1200
+        },
+        "alexscaves_pearl_obj": {
+            "type": "item",
+            "content": "alexscaves:pearl",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 2500
+        },
+        "alexscaves_radon_bottle_obj": {
+            "type": "item",
+            "content": "alexscaves:radon_bottle",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 6000,
+            "rarity": "RARE"
+        },
+        "alexscaves_ominous_catalyst_obj": {
+            "type": "item",
+            "content": "alexscaves:ominous_catalyst",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "RARE"
+        },
+        "alexscaves_tectonic_shard_obj": {
+            "type": "item",
+            "content": "alexscaves:tectonic_shard",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 12000,
+            "rarity": "EPIC"
+        },
+        "alexscaves_pure_darkness_obj": {
+            "type": "item",
+            "content": "alexscaves:pure_darkness",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "EPIC"
+        },
+        "alexscaves_fissile_core_obj": {
+            "type": "item",
+            "content": "alexscaves:fissile_core",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 20000,
+            "rarity": "EPIC"
+        },
+        "alexscaves_atlatitan_egg_obj": {
+            "type": "item",
+            "content": "alexscaves:atlatitan_egg",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 30000,
+            "rarity": "LEGENDARY"
+        },
+        "undergarden_masticator_scales_obj": {
+            "type": "item",
+            "content": "undergarden:masticator_scales",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 8000,
+            "rarity": "RARE"
+        },
+        "meetyourfight_bellringer_kill": {
+            "type": "entity",
+            "content": "meetyourfight:bellringer",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 18000,
+            "rarity": "RARE"
+        },
+        "meetyourfight_dame_fortuna_kill": {
+            "type": "entity",
+            "content": "meetyourfight:dame_fortuna",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 25000,
+            "rarity": "EPIC"
+        },
+        "meetyourfight_rosalyne_kill": {
+            "type": "entity",
+            "content": "meetyourfight:rosalyne",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 35000,
+            "rarity": "EPIC"
+        },
+        "blue_skies_summoner_kill": {
+            "type": "entity",
+            "content": "blue_skies:summoner",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 30000,
+            "rarity": "EPIC"
+        },
+        "blue_skies_alchemist_kill": {
+            "type": "entity",
+            "content": "blue_skies:alchemist",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 35000,
+            "rarity": "EPIC"
+        },
+        "blue_skies_starlit_crusher_kill": {
+            "type": "entity",
+            "content": "blue_skies:starlit_crusher",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 45000,
+            "rarity": "LEGENDARY"
+        },
+        "blue_skies_arachnarch_kill": {
+            "type": "entity",
+            "content": "blue_skies:arachnarch",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 45000,
+            "rarity": "LEGENDARY"
+        },
+        "irons_spellbooks_dead_king_kill": {
+            "type": "entity",
+            "content": "irons_spellbooks:dead_king",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 80000,
+            "rarity": "LEGENDARY"
+        },
+        "iceandfire_fire_dragon_kill": {
+            "type": "entity",
+            "content": "iceandfire:fire_dragon",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 60000,
+            "rarity": "EPIC"
+        },
+        "iceandfire_ice_dragon_kill": {
+            "type": "entity",
+            "content": "iceandfire:ice_dragon",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 60000,
+            "rarity": "EPIC"
+        },
+        "iceandfire_lightning_dragon_kill": {
+            "type": "entity",
+            "content": "iceandfire:lightning_dragon",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 75000,
+            "rarity": "LEGENDARY"
+        },
+        "iceandfire_hydra_kill": {
+            "type": "entity",
+            "content": "iceandfire:hydra",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 50000,
+            "rarity": "EPIC"
+        },
+        "irons_spellbooks_archevoker_kill": {
+            "type": "entity",
+            "content": "irons_spellbooks:archevoker",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 10000,
+            "rarity": "EPIC"
+        },
+        "alexscaves_vallumraptor_kill": {
+            "type": "entity",
+            "content": "alexscaves:vallumraptor",
+            "amount": {
+                "min": 2,
+                "max": 5
+            },
+            "unitWorth": 1500
+        },
+        "alexscaves_boundroid_kill": {
+            "type": "entity",
+            "content": "alexscaves:boundroid",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "alexscaves_underzealot_kill": {
+            "type": "entity",
+            "content": "alexscaves:underzealot",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "alexscaves_nucleeper_kill": {
+            "type": "entity",
+            "content": "alexscaves:nucleeper",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "alexscaves_licowitch_kill": {
+            "type": "entity",
+            "content": "alexscaves:licowitch",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "alexscaves_tremorsaurus_kill": {
+            "type": "entity",
+            "content": "alexscaves:tremorsaurus",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 10000,
+            "rarity": "RARE"
+        },
+        "alexscaves_hullbreaker_kill": {
+            "type": "entity",
+            "content": "alexscaves:hullbreaker",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "RARE"
+        },
+        "alexscaves_forsaken_kill": {
+            "type": "entity",
+            "content": "alexscaves:forsaken",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 15000,
+            "rarity": "EPIC"
+        },
+        "aether_cockatrice_kill": {
+            "type": "entity",
+            "content": "aether:cockatrice",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "aether_zephyr_kill": {
+            "type": "entity",
+            "content": "aether:zephyr",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "aether_mimic_kill": {
+            "type": "entity",
+            "content": "aether:mimic",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 6000,
+            "rarity": "RARE"
+        },
+        "cataclysm_koboleton_kill": {
+            "type": "entity",
+            "content": "cataclysm:koboleton",
+            "amount": {
+                "min": 2,
+                "max": 5
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "cataclysm_amethyst_crab_kill": {
+            "type": "entity",
+            "content": "cataclysm:amethyst_crab",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 8000,
+            "rarity": "RARE"
+        },
+        "minecells_undead_archer_kill": {
+            "type": "entity",
+            "content": "minecells:undead_archer",
+            "amount": {
+                "min": 2,
+                "max": 5
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "minecells_shieldbearer_kill": {
+            "type": "entity",
+            "content": "minecells:shieldbearer",
+            "amount": {
+                "min": 2,
+                "max": 4
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "minecells_inquisitor_kill": {
+            "type": "entity",
+            "content": "minecells:inquisitor",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4500,
+            "rarity": "RARE"
+        },
+        "minecells_scorpion_kill": {
+            "type": "entity",
+            "content": "minecells:scorpion",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4500,
+            "rarity": "RARE"
+        },
+        "netherexp_ecto_slab_kill": {
+            "type": "entity",
+            "content": "netherexp:ecto_slab",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "netherexp_apparition_kill": {
+            "type": "entity",
+            "content": "netherexp:apparition",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 3500,
+            "rarity": "UNCOMMON"
+        },
+        "netherexp_banshee_kill": {
+            "type": "entity",
+            "content": "netherexp:banshee",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "netherexp_vessel_kill": {
+            "type": "entity",
+            "content": "netherexp:vessel",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 6000,
+            "rarity": "RARE"
+        },
+        "ars_nouveau_wilden_hunter_kill": {
+            "type": "entity",
+            "content": "ars_nouveau:wilden_hunter",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "ars_nouveau_wilden_stalker_kill": {
+            "type": "entity",
+            "content": "ars_nouveau:wilden_stalker",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "ars_nouveau_wilden_guardian_kill": {
+            "type": "entity",
+            "content": "ars_nouveau:wilden_guardian",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4500,
+            "rarity": "RARE"
+        },
+        "outer_end_stalker_kill": {
+            "type": "entity",
+            "content": "outer_end:stalker",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4500,
+            "rarity": "RARE"
+        },
+        "outer_end_entombed_kill": {
+            "type": "entity",
+            "content": "outer_end:entombed",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "outer_end_purpur_golem_kill": {
+            "type": "entity",
+            "content": "outer_end:purpur_golem",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "EPIC"
+        },
+        "endergetic_booflo_kill": {
+            "type": "entity",
+            "content": "endergetic:booflo",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 3500,
+            "rarity": "UNCOMMON"
+        },
+        "undergarden_mog_kill": {
+            "type": "entity",
+            "content": "undergarden:mog",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "undergarden_brute_kill": {
+            "type": "entity",
+            "content": "undergarden:brute",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4000,
+            "rarity": "UNCOMMON"
+        },
+        "undergarden_rotbeast_kill": {
+            "type": "entity",
+            "content": "undergarden:rotbeast",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "iceandfire_siren_kill": {
+            "type": "entity",
+            "content": "iceandfire:siren",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
+        },
+        "iceandfire_sea_serpent_kill": {
+            "type": "entity",
+            "content": "iceandfire:sea_serpent",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "RARE"
+        },
+        "opposing_force_frowzy_kill": {
+            "type": "entity",
+            "content": "opposing_force:frowzy",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2000
+        },
+        "opposing_force_trembler_kill": {
+            "type": "entity",
+            "content": "opposing_force:trembler",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3000
+        },
+        "opposing_force_hanging_spider_kill": {
+            "type": "entity",
+            "content": "opposing_force:hanging_spider",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 2000
+        },
+        "opposing_force_slug_kill": {
+            "type": "entity",
+            "content": "opposing_force:slug",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 2000
+        },
+        "opposing_force_rambler_kill": {
+            "type": "entity",
+            "content": "opposing_force:rambler",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 11000,
+            "rarity": "RARE"
+        },
+        "opposing_force_whizz_kill": {
+            "type": "entity",
+            "content": "opposing_force:whizz",
+            "amount": {
+                "min": 5,
+                "max": 15
+            },
+            "unitWorth": 750,
+            "rarity": "UNCOMMON"
+        },
+        "opposing_force_umber_spider_kill": {
+            "type": "entity",
+            "content": "opposing_force:umber_spider",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "opposing_force_volt_kill": {
+            "type": "entity",
+            "content": "opposing_force:volt",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 2500
+        },
+        "opposing_force_dicer_kill": {
+            "type": "entity",
+            "content": "opposing_force:dicer",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4000,
+            "rarity": "RARE"
         }
     }
 }

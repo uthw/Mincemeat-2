@@ -233,6 +233,92 @@
                 "max": 4
             },
             "unitWorth": 100
+        },
+        "glow_ink_sac_obj": {
+            "type": "item",
+            "content": "minecraft:glow_ink_sac",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 200
+        },
+        "betterarcheology_unidentified_artifact_obj": {
+            "type": "item",
+            "content": "betterarcheology:unidentified_artifact",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3000
+        },
+        "betterarcheology_artifact_shards_obj": {
+            "type": "item",
+            "content": "betterarcheology:artifact_shards",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+        "betterarcheology_soul_totem_obj": {
+            "type": "item",
+            "content": "betterarcheology:soul_totem",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "EPIC"
+        },
+        "exposure_black_and_white_film_obj": {
+            "type": "item",
+            "content": "exposure:black_and_white_film",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 2000
+        },
+        "exposure_color_film_obj": {
+            "type": "item",
+            "content": "exposure:color_film",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "iceandfire_sea_serpent_scales_obj": {
+            "type": "item_tag",
+            "content": "forge:scales/sea_serpent",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 2500,
+            "rarity": "RARE"
+        },
+        "iceandfire_hippogryph_talon_obj": {
+            "type": "item",
+            "content": "iceandfire:hippogryph_talon",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3500,
+            "rarity": "UNCOMMON"
+        },
+        "iceandfire_pixie_wings_obj": {
+            "type": "item",
+            "content": "iceandfire:pixie_wings",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 5000,
+            "rarity": "RARE"
         }
     }
 }

@@ -262,6 +262,572 @@
                 "max": 16
             },
             "unitWorth": 100
+        },
+        "botania_manasteel_ingot_obj": {
+            "type": "item",
+            "content": "botania:manasteel_ingot",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "botania_mana_pearl_obj": {
+            "type": "item",
+            "content": "botania:mana_pearl",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "botania_mana_diamond_obj": {
+            "type": "item",
+            "content": "botania:mana_diamond",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4500,
+            "rarity": "RARE"
+        },
+        "botania_elementium_ingot_obj": {
+            "type": "item",
+            "content": "botania:elementium_ingot",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "botania_dragonstone_obj": {
+            "type": "item",
+            "content": "botania:dragonstone",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 7500,
+            "rarity": "EPIC"
+        },
+        "botania_terrasteel_ingot_obj": {
+            "type": "item",
+            "content": "botania:terrasteel_ingot",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 25000,
+            "rarity": "EPIC"
+        },
+        "botania_gaia_ingot_obj": {
+            "type": "item",
+            "content": "botania:gaia_ingot",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 45000,
+            "rarity": "LEGENDARY"
+        },
+        "botania_rune_water_obj": {
+            "type": "item",
+            "content": "botania:rune_water",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "botania_rune_fire_obj": {
+            "type": "item",
+            "content": "botania:rune_fire",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "botania_rune_earth_obj": {
+            "type": "item",
+            "content": "botania:rune_earth",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "botania_rune_air_obj": {
+            "type": "item",
+            "content": "botania:rune_air",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "botania_rune_mana_obj": {
+            "type": "item",
+            "content": "botania:rune_mana",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4000,
+            "rarity": "RARE"
+        },
+        "botania_black_lotus_obj": {
+            "type": "item",
+            "content": "botania:black_lotus",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 6000,
+            "rarity": "RARE"
+        },
+        "botania_mana_tablet_obj": {
+            "type": "item",
+            "content": "botania:mana_tablet",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "RARE"
+        },
+        "malum_wicked_spirit_obj": {
+            "type": "item",
+            "content": "malum:wicked_spirit",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 400
+        },
+        "bulk_malum_wicked_spirit_obj": {
+            "type": "item",
+            "content": "malum:wicked_spirit",
+            "amount": {
+                "min": 24,
+                "max": 64
+            },
+            "unitWorth": 450,
+            "rarity": "RARE"
+        },
+        "malum_arcane_spirit_obj": {
+            "type": "item",
+            "content": "malum:arcane_spirit",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 400
+        },
+        "bulk_malum_arcane_spirit_obj": {
+            "type": "item",
+            "content": "malum:arcane_spirit",
+            "amount": {
+                "min": 24,
+                "max": 64
+            },
+            "unitWorth": 450,
+            "rarity": "RARE"
+        },
+        "malum_sacred_spirit_obj": {
+            "type": "item",
+            "content": "malum:sacred_spirit",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 400
+        },
+        "bulk_malum_sacred_spirit_obj": {
+            "type": "item",
+            "content": "malum:sacred_spirit",
+            "amount": {
+                "min": 24,
+                "max": 64
+            },
+            "unitWorth": 450,
+            "rarity": "RARE"
+        },
+        "malum_aerial_spirit_obj": {
+            "type": "item",
+            "content": "malum:aerial_spirit",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 400
+        },
+        "bulk_malum_aerial_spirit_obj": {
+            "type": "item",
+            "content": "malum:aerial_spirit",
+            "amount": {
+                "min": 24,
+                "max": 64
+            },
+            "unitWorth": 450,
+            "rarity": "RARE"
+        },
+        "malum_aqueous_spirit_obj": {
+            "type": "item",
+            "content": "malum:aqueous_spirit",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 400
+        },
+        "bulk_malum_aqueous_spirit_obj": {
+            "type": "item",
+            "content": "malum:aqueous_spirit",
+            "amount": {
+                "min": 24,
+                "max": 64
+            },
+            "unitWorth": 450,
+            "rarity": "RARE"
+        },
+        "malum_earthen_spirit_obj": {
+            "type": "item",
+            "content": "malum:earthen_spirit",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 400
+        },
+        "bulk_malum_earthen_spirit_obj": {
+            "type": "item",
+            "content": "malum:earthen_spirit",
+            "amount": {
+                "min": 24,
+                "max": 64
+            },
+            "unitWorth": 450,
+            "rarity": "RARE"
+        },
+        "malum_infernal_spirit_obj": {
+            "type": "item",
+            "content": "malum:infernal_spirit",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 550,
+            "rarity": "UNCOMMON"
+        },
+        "bulk_malum_infernal_spirit_obj": {
+            "type": "item",
+            "content": "malum:infernal_spirit",
+            "amount": {
+                "min": 24,
+                "max": 64
+            },
+            "unitWorth": 600,
+            "rarity": "RARE"
+        },
+        "malum_eldritch_spirit_obj": {
+            "type": "item",
+            "content": "malum:eldritch_spirit",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "bulk_malum_eldritch_spirit_obj": {
+            "type": "item",
+            "content": "malum:eldritch_spirit",
+            "amount": {
+                "min": 12,
+                "max": 32
+            },
+            "unitWorth": 1350,
+            "rarity": "EPIC"
+        },
+        "malum_grim_talc_obj": {
+            "type": "item",
+            "content": "malum:grim_talc",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 600
+        },
+        "malum_spirit_altar_obj": {
+            "type": "item",
+            "content": "malum:spirit_altar",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "RARE"
+        },
+        "malum_runic_workbench_obj": {
+            "type": "item",
+            "content": "malum:runic_workbench",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 10000,
+            "rarity": "RARE"
+        },
+        "occultism_otherstone_obj": {
+            "type": "item",
+            "content": "occultism:otherstone",
+            "amount": {
+                "min": 8,
+                "max": 32
+            },
+            "unitWorth": 300
+        },
+        "occultism_spirit_attuned_gem_obj": {
+            "type": "item",
+            "content": "occultism:spirit_attuned_gem",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "occultism_afrit_essence_obj": {
+            "type": "item",
+            "content": "occultism:afrit_essence",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 12000,
+            "rarity": "EPIC"
+        },
+        "occultism_chalk_white_obj": {
+            "type": "item",
+            "content": "occultism:chalk_white",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2000
+        },
+        "occultism_chalk_gold_obj": {
+            "type": "item",
+            "content": "occultism:chalk_gold",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 5000,
+            "rarity": "UNCOMMON"
+        },
+        "occultism_chalk_purple_obj": {
+            "type": "item",
+            "content": "occultism:chalk_purple",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "RARE"
+        },
+        "occultism_chalk_red_obj": {
+            "type": "item",
+            "content": "occultism:chalk_red",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 14000,
+            "rarity": "EPIC"
+        },
+        "occultism_dimensional_matrix_obj": {
+            "type": "item",
+            "content": "occultism:dimensional_matrix",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 25000,
+            "rarity": "EPIC"
+        },
+        "theurgy_sal_ammoniac_crystal_obj": {
+            "type": "item",
+            "content": "theurgy:sal_ammoniac_crystal",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 1000
+        },
+        "theurgy_alchemical_salt_mineral_obj": {
+            "type": "item",
+            "content": "theurgy:alchemical_salt_mineral",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 1200
+        },
+        "theurgy_mercury_shard_obj": {
+            "type": "item",
+            "content": "theurgy:mercury_shard",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 800
+        },
+        "theurgy_mercury_crystal_obj": {
+            "type": "item",
+            "content": "theurgy:mercury_crystal",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "theurgy_mercury_catalyst_obj": {
+            "type": "item",
+            "content": "theurgy:mercury_catalyst",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 9000,
+            "rarity": "RARE"
+        },
+        "theurgy_alchemical_sulfur_gold_obj": {
+            "type": "item",
+            "content": "theurgy:alchemical_sulfur_gold",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 2500,
+            "rarity": "UNCOMMON"
+        },
+        "ars_nouveau_source_gem_block_obj": {
+            "type": "item",
+            "content": "ars_nouveau:source_gem_block",
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 4500,
+            "rarity": "RARE"
+        },
+        "ars_nouveau_manipulation_essence_obj": {
+            "type": "item",
+            "content": "ars_nouveau:manipulation_essence",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "ars_nouveau_abjuration_essence_obj": {
+            "type": "item",
+            "content": "ars_nouveau:abjuration_essence",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "ars_nouveau_conjuration_essence_obj": {
+            "type": "item",
+            "content": "ars_nouveau:conjuration_essence",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "ars_nouveau_wilden_tribute_obj": {
+            "type": "item",
+            "content": "ars_nouveau:wilden_tribute",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 18000,
+            "rarity": "EPIC"
+        },
+        "ars_elemental_anima_essence_obj": {
+            "type": "item",
+            "content": "ars_elemental:anima_essence",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 3500,
+            "rarity": "RARE"
+        },
+        "ars_elemental_mark_of_mastery_obj": {
+            "type": "item",
+            "content": "ars_elemental:mark_of_mastery",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 25000,
+            "rarity": "LEGENDARY"
+        },
+        "hexerei_sage_bundle_obj": {
+            "type": "item",
+            "content": "hexerei:sage_bundle",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1200
+        },
+        "hexerei_blood_bottle_obj": {
+            "type": "item",
+            "content": "hexerei:blood_bottle",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+        "hexerei_mindful_trance_blend_obj": {
+            "type": "item",
+            "content": "hexerei:mindful_trance_blend",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 3000,
+            "rarity": "UNCOMMON"
+        },
+        "hexerei_willow_broom_obj": {
+            "type": "item",
+            "content": "hexerei:willow_broom",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 15000,
+            "rarity": "EPIC"
         }
     }
 }

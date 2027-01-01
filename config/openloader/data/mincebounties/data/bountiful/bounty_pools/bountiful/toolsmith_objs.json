@@ -53,6 +53,122 @@
                 "max": 1
             },
             "unitWorth": 4000
+        },
+        "betterarcheology_iron_brush_obj": {
+            "type": "item",
+            "content": "betterarcheology:iron_brush",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2500
+        },
+        "cold_sweat_thermometer_obj": {
+            "type": "item",
+            "content": "cold_sweat:thermometer",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3500
+        },
+        "cold_sweat_soulspring_lamp_obj": {
+            "type": "item",
+            "content": "cold_sweat:soulspring_lamp",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000,
+            "rarity": "RARE"
+        },
+        "darkutils_vector_plate_obj": {
+            "type": "item",
+            "content": "darkutils:vector_plate",
+            "amount": {
+                "min": 4,
+                "max": 12
+            },
+            "unitWorth": 1500
+        },
+        "exposure_camera_obj": {
+            "type": "item",
+            "content": "exposure:camera",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
+        },
+        "scannable_scanner_obj": {
+            "type": "item",
+            "content": "scannable:scanner",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 16000,
+            "rarity": "RARE"
+        },
+        "spartanweaponry_iron_boomerang_obj": {
+            "type": "item",
+            "content": "spartanweaponry:iron_boomerang",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3500
+        },
+        "spartanweaponry_diamond_halberd_obj": {
+            "type": "item",
+            "content": "spartanweaponry:diamond_halberd",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 14000,
+            "rarity": "RARE"
+        },
+        "spartanweaponry_netherite_glaive_obj": {
+            "type": "item",
+            "content": "spartanweaponry:netherite_glaive",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 30000,
+            "rarity": "EPIC"
+        },
+        "art_of_forging_forged_steel_ingot_obj": {
+            "type": "item",
+            "content": "art_of_forging:forged_steel_ingot",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 6000,
+            "rarity": "RARE"
+        },
+        "art_of_forging_vobrite_crystal_obj": {
+            "type": "item",
+            "content": "art_of_forging:vobrite_crystal",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 10000,
+            "rarity": "EPIC"
+        },
+        "mekanism_atomic_disassembler_obj": {
+            "type": "item",
+            "content": "mekanism:atomic_disassembler",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 60000,
+            "rarity": "LEGENDARY"
         }
     }
 }

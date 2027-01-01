@@ -110,6 +110,65 @@
                 "max": 1
             },
             "unitWorth": 3000
+        },
+        "ars_nouveau_novice_spell_book_obj": {
+            "type": "item",
+            "content": "ars_nouveau:novice_spell_book",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "UNCOMMON"
+        },
+        "ars_nouveau_apprentice_spell_book_obj": {
+            "type": "item",
+            "content": "ars_nouveau:apprentice_spell_book",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 20000,
+            "rarity": "RARE"
+        },
+        "hexcasting_amethyst_dust_obj": {
+            "type": "item",
+            "content": "hexcasting:amethyst_dust",
+            "amount": {
+                "min": 4,
+                "max": 16
+            },
+            "unitWorth": 400
+        },
+        "hexcasting_charged_amethyst_obj": {
+            "type": "item",
+            "content": "hexcasting:charged_amethyst",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 1200,
+            "rarity": "UNCOMMON"
+        },
+        "hexcasting_cypher_obj": {
+            "type": "item",
+            "content": "hexcasting:cypher",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "rarity": "RARE"
+        },
+        "hexcasting_artifact_obj": {
+            "type": "item",
+            "content": "hexcasting:artifact",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 20000,
+            "rarity": "EPIC"
         }
     }
 }
