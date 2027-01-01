@@ -23,6 +23,39 @@
       "input_block": "quark:polished_tuff_stairs",
       "output_block": "caverns_and_chasms:polished_tuff_stairs",
       "probability": 1.0
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "position_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "minecraft:campfire",
+              "Properties": {
+                "facing": "north",
+                "lit": "true",
+                "signal_fire": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "sootychimneys:stone_brick_chimney",
+            "Properties": {
+              "lit": "true",
+              "blocked": "false",
+              "stacked": "false"
+            }
+          }
+        }
+      ]
     }
   ]
 }

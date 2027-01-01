@@ -1,0 +1,44 @@
+{
+  "processors": [
+    {
+      "processor_type": "lithostitched:block_swap",
+      "blocks": {
+        "minecraft:stone_bricks": "minecraft:mushroom_stem",
+        "minecraft:stone": "minecraft:red_mushroom_block"
+      }
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "position_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "minecraft:campfire",
+              "Properties": {
+                "facing": "south",
+                "lit": "true",
+                "signal_fire": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "sootychimneys:stone_brick_chimney",
+            "Properties": {
+              "lit": "true",
+              "blocked": "false",
+              "stacked": "false"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

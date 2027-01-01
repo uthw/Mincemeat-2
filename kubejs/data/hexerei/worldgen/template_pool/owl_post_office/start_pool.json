@@ -1,0 +1,15 @@
+{
+  "name": "hexerei:owl_post_office/start_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "hexerei:owl_post_office",
+        "processors": "hexerei:owl_post_office_processor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

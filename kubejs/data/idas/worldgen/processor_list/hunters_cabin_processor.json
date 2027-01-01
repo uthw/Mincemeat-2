@@ -86,6 +86,44 @@
       "input_block": "quark:polished_dripstone_slab",
       "output_block": "caverns_and_chasms:polished_dripstone_slab",
       "probability": 1.0
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "position_predicate": {
+            "predicate_type": "minecraft:axis_aligned_linear_pos",
+            "axis": "y",
+            "min_dist": 15,
+            "max_dist": 16,
+            "min_chance": 0.0,
+            "max_chance": 1.0
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "minecraft:campfire",
+              "Properties": {
+                "facing": "north",
+                "lit": "true",
+                "signal_fire": "false",
+                "waterlogged": "false"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "sootychimneys:brick_chimney",
+            "Properties": {
+              "lit": "true",
+              "blocked": "false",
+              "stacked": "false"
+            }
+          }
+        }
+      ]
     }
   ]
 }
