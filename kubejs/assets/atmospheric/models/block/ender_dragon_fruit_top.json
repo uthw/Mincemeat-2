@@ -1,0 +1,7 @@
+{
+  "parent": "atmospheric:block/template_dragon_fruit_top",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fruit": "atmospheric:block/ender_dragon_fruit"
+  }
+}
