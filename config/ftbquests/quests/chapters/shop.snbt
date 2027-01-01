@@ -35,8 +35,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "574A978BE0A0D8FE"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Evocation Manuscript"
@@ -65,8 +66,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "1588F98EA7F71ACE"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Aqua Manuscript"
@@ -95,8 +97,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "59B4FC546E6F72FC"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Fire Manuscript"
@@ -125,8 +128,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "1B411DEE46FED288"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Lightning Manuscript"
@@ -155,8 +159,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "59034F6C9C40D199"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Holy Manuscript"
@@ -185,8 +190,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "57523F727E80E243"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Ender Manuscript"
@@ -215,8 +221,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "321EE2B7D962F7C9"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Blood Manuscript"
@@ -245,8 +252,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "6790C62A479399EF"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Nature Manuscript"
@@ -1084,8 +1092,9 @@
 				type: "item"
 			}]
 			tasks: [{
+				count: 5L
 				id: "5C2C4C115CC1FE8B"
-				item: "lightmanscurrency:coin_emerald"
+				item: "lightmanscurrency:coin_gold"
 				type: "item"
 			}]
 			title: "Ice Manuscript"
