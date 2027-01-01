@@ -26,6 +26,7 @@
             "l2artifacts:fire_damage_add",
             "l2artifacts:cold_damage_add",
             "l2artifacts:idle_stamina_regen_add",
+            "l2artifacts:max_stamina_add",
             "l2artifacts:knockback_resistance_add",
             "l2artifacts:mining_speed_add",
             "l2artifacts:one_handed_stamina_reduction_add",

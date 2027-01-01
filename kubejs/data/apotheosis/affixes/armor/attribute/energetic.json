@@ -1,0 +1,38 @@
+{
+    "type": "apotheosis:attribute",
+    "attribute": "bpaddon:max_stamina",
+    "operation": "ADDITION",
+    "values": {
+        "common": {
+            "min": 80.0,
+            "steps": 1,
+            "step": 0.0
+        },
+        "uncommon": {
+            "min": 100.0,
+            "steps": 2,
+            "step": 10.0
+        },
+        "rare": {
+            "min": 120.0,
+            "steps": 4,
+            "step": 10.0
+        },
+        "epic": {
+            "min": 160.0,
+            "steps": 4,
+            "step": 10.0
+        },
+        "mythic": {
+            "min": 240.0,
+            "steps": 1,
+            "step": 0.0
+        }
+    },
+    "types": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots"
+    ]
+}

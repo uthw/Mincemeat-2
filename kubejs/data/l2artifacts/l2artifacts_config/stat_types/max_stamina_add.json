@@ -1,0 +1,12 @@
+{
+    "attr": "bpaddon:max_stamina",
+    "base": 80.0,
+    "base_high": 1.25,
+    "base_low": 1.0,
+    "main_high": 0.5,
+    "main_low": 0.25,
+    "op": "ADDITION",
+    "sub_high": 0.5,
+    "sub_low": 0.25,
+    "usePercent": false
+}
