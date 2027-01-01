@@ -72,7 +72,9 @@ WorldgenEvents.remove((event) => {
             "oritech:nickel_ore",
             "oritech:deepslate_nickel_ore",
             "oritech:uranium_crystal",
-            "oritech:deepslate_uranium_ore"
+            "oritech:deepslate_uranium_ore",
+            "oritech:deepslate_platinum_ore",
+            "oritech:endstone_platinum_ore"
         ];
     });
 });

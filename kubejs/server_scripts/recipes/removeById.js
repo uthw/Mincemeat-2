@@ -309,6 +309,15 @@ ServerEvents.recipes((event) => {
         "quark:building/stonecutting/vertslabs/polished_calcite_vertical_slab_stonecutter",
         "quark:building/stonecutting/vertslabs/polished_dripstone_vertical_slab_stonecutter",
         "quark:building/stonecutting/vertslabs/polished_tuff_vertical_slab_stonecutter",
+        "oritech:assembler/fluxgate",
+        "oritech:atomicforge/duratium",
+        "oritech:foundry/alloy/duratium",
+        "oritech:grinder/ore/nickel",
+        "oritech:grinder/raw/nickel",
+        "oritech:deepdrill/platinum",
+        "oritech:particle/platinum_dust",
+        "oritech:splashing/compat/create/nickelclump",
+        "oritech:centrifuge/clump/nickel",
     ];
 
     toRemove.forEach((recipeId) => {

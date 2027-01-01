@@ -51,4 +51,29 @@ ServerEvents.recipes((event) => {
             time: 60,
         });
     });
+
+    event.custom({
+        type: "oritech:assembler",
+        ingredients: [
+            {
+                item: "oritech:processing_unit",
+            },
+            {
+                item: "oritech:fluxite",
+            },
+            {
+                item: "oritech:fluxite",
+            },
+            {
+                tag: "forge:ingots/silver",
+            },
+        ],
+        results: [
+            {
+                count: 1,
+                item: "oritech:flux_gate",
+            },
+        ],
+        time: 144,
+    });
 });

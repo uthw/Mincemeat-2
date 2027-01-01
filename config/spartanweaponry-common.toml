@@ -439,7 +439,7 @@
 	#Range: 1 ~ 100000
 	durability = 1024
 	#Set to true to disable platinum weapons
-	disable = false
+	disable = true
 
 [aluminum]
 	#Base Damage for aluminum weapons

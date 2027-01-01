@@ -132,7 +132,7 @@
 		#Range: 0 ~ 100000
 		durability = 3000
 		#Set to true to disable Platinum Shields
-		disable = false
+		disable = true
 
 	[modded_common.aluminum]
 		#Durability for Aluminum Shields

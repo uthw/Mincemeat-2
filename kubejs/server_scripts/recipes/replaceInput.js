@@ -1266,6 +1266,16 @@ ServerEvents.recipes((event) => {
             "minecraft:milk_bucket",
             "#forge:ingots/silver",
         ],
+        [
+            { output: "oritech:powered_furnace_block" },
+            "#forge:ingots/platinum",
+            "#forge:ingots/silver",
+        ],
+        [
+            { output: "oritech:machine_processing_addon" },
+            "#forge:ingots/platinum",
+            "#forge:ingots/silver",
+        ]
     ];
 
     replacements.forEach((replacement) => {

@@ -230,6 +230,19 @@ JEIEvents.hideItems((event) => {
         "architects_palette:osseous_brick_vertical_slab",
         "architects_palette:osseous_brick_wall",
         "architects_palette:flint_block",
+        "oritech:platinum_ingot",
+        "oritech:raw_platinum",
+        "oritech:platinum_clump",
+        "oritech:small_platinum_clump",
+        "oritech:platinum_dust",
+        "oritech:small_platinum_dust",
+        "oritech:platinum_gem",
+        "oritech:platinum_nugget",
+        "oritech:endstone_platinum_ore",
+        "oritech:deepslate_platinum_ore",
+        "oritech:resource_node_platinum",
+        "oritech:platinum_block",
+        "oritech:raw_platinum_block"
     ];
 
     items.forEach((item) => {
