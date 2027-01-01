@@ -147,6 +147,12 @@
       "required_player_range": 16,
       "spawn_count": 4,
       "spawn_range": 4
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:gunpowder_sack",
+      "output_block": "caverns_and_chasms:gunpowder_block",
+      "probability": 1.0
     }
   ]
 }

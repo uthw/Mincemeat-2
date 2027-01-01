@@ -1,122 +1,160 @@
 {
-    "processors": [
-        {
-            "processor_type": "integrated_api:integrated_block_replace_processor",
-            "input_block": "create:brass_block",
-            "required_mod": "thermal",
-            "output_block": "thermal:nickel_block",
-            "probability": 1.0,
-            "otherwise_block": "create:brass_block"
-        },
-        {
-            "processor_type": "integrated_api:integrated_block_replace_processor",
-            "input_block": "create:brass_casing",
-            "required_mod": "create",
-            "output_block": "create:copper_casing",
-            "probability": 1.0,
-            "otherwise_block": "create:brass_casing"
-        },
-        {
-            "processor_type": "integrated_api:integrated_block_replace_processor",
-            "input_block": "create:crushing_wheel",
-            "required_mod": "create",
-            "output_block": "create:large_cogwheel",
-            "probability": 1.0,
-            "otherwise_block": "create:crushing_wheel"
-        },
-        {
-            "processor_type": "integrated_api:integrated_block_replace_processor",
-            "input_block": "create:mechanical_crafter",
-            "required_mod": "quark",
-            "output_block": "quark:crafter",
-            "probability": 1.0,
-            "otherwise_block": "create:mechanical_crafter"
-        },
-        {
-            "processor_type": "integrated_api:fluid_tank_processor"
-        },
-        {
-            "processor_type": "integrated_api:waterlogging_fix_processor"
-        },
-        {
-            "processor_type": "integrated_api:tick_blocks_processor",
-            "blocks_to_tick": ["minecraft:dispenser"]
-        },
-        {
-            "processor_type": "integrated_api:windmill_bearing_processor"
-        },
-        {
-            "processor_type": "integrated_api:clockwork_bearing_processor"
-        },
-        {
-            "processor_type": "integrated_api:integrated_block_replace_processor",
-            "input_block": "minecraft:purple_stained_glass_pane",
-            "required_mod": "bountiful",
-            "output_block": "bountiful:bountyboard",
-            "probability": 1.0,
-            "otherwise_block": "minecraft:air"
-        },
-        {
-            "processor_type": "integrated_api:integrated_block_replace_processor",
-            "input_block": "minecraft:magenta_stained_glass_pane",
-            "required_mod": "paraglider",
-            "output_block": "paraglider:goron_goddess_statue",
-            "probability": 1.0,
-            "otherwise_block": "minecraft:air"
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:magenta_glazed_terracotta",
-            "workstation_type": "generic",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:light_blue_glazed_terracotta",
-            "workstation_type": "librarian",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:purple_glazed_terracotta",
-            "workstation_type": "cleric",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:gray_glazed_terracotta",
-            "workstation_type": "mason",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:black_glazed_terracotta",
-            "workstation_type": "blacksmith",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:brown_glazed_terracotta",
-            "workstation_type": "cartographer",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:pink_glazed_terracotta",
-            "workstation_type": "butcher",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:white_glazed_terracotta",
-            "workstation_type": "fletcher",
-            "enable_integration": true
-        },
-        {
-            "processor_type": "integrated_api:workstation_processor",
-            "input_block": "minecraft:red_glazed_terracotta",
-            "workstation_type": "leatherworker",
-            "enable_integration": true
-        }
-    ]
+  "processors": [
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "create:brass_block",
+      "required_mod": "thermal",
+      "output_block": "thermal:nickel_block",
+      "probability": 1.0,
+      "otherwise_block": "create:brass_block"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "create:brass_casing",
+      "required_mod": "create",
+      "output_block": "create:copper_casing",
+      "probability": 1.0,
+      "otherwise_block": "create:brass_casing"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "create:crushing_wheel",
+      "required_mod": "create",
+      "output_block": "create:large_cogwheel",
+      "probability": 1.0,
+      "otherwise_block": "create:crushing_wheel"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "create:mechanical_crafter",
+      "required_mod": "quark",
+      "output_block": "quark:crafter",
+      "probability": 1.0,
+      "otherwise_block": "create:mechanical_crafter"
+    },
+    {
+      "processor_type": "integrated_api:fluid_tank_processor"
+    },
+    {
+      "processor_type": "integrated_api:waterlogging_fix_processor"
+    },
+    {
+      "processor_type": "integrated_api:tick_blocks_processor",
+      "blocks_to_tick": [
+        "minecraft:dispenser"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:windmill_bearing_processor"
+    },
+    {
+      "processor_type": "integrated_api:clockwork_bearing_processor"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:purple_stained_glass_pane",
+      "required_mod": "bountiful",
+      "output_block": "bountiful:bountyboard",
+      "probability": 1.0,
+      "otherwise_block": "minecraft:air"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:magenta_stained_glass_pane",
+      "required_mod": "paraglider",
+      "output_block": "paraglider:goron_goddess_statue",
+      "probability": 1.0,
+      "otherwise_block": "minecraft:air"
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:magenta_glazed_terracotta",
+      "workstation_type": "generic",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:light_blue_glazed_terracotta",
+      "workstation_type": "librarian",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:purple_glazed_terracotta",
+      "workstation_type": "cleric",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:gray_glazed_terracotta",
+      "workstation_type": "mason",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:black_glazed_terracotta",
+      "workstation_type": "blacksmith",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:brown_glazed_terracotta",
+      "workstation_type": "cartographer",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:pink_glazed_terracotta",
+      "workstation_type": "butcher",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:white_glazed_terracotta",
+      "workstation_type": "fletcher",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:red_glazed_terracotta",
+      "workstation_type": "leatherworker",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:andesite_bricks_stairs",
+      "output_block": "caverns_and_chasms:andesite_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:calcite_stairs",
+      "output_block": "caverns_and_chasms:calcite_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:granite_bricks_slab",
+      "output_block": "caverns_and_chasms:granite_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:granite_bricks_stairs",
+      "output_block": "caverns_and_chasms:granite_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:granite_bricks_wall",
+      "output_block": "caverns_and_chasms:granite_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:gunpowder_sack",
+      "output_block": "caverns_and_chasms:gunpowder_block",
+      "probability": 1.0
+    }
+  ]
 }

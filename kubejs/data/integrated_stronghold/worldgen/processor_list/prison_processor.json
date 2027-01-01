@@ -129,6 +129,12 @@
       "required_player_range": 16,
       "spawn_count": 4,
       "spawn_range": 4
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:granite_pillar",
+      "output_block": "caverns_and_chasms:granite_pillar",
+      "probability": 1.0
     }
   ]
 }

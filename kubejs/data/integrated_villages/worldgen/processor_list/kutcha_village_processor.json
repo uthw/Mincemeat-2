@@ -1,0 +1,149 @@
+{
+  "processors": [
+    {
+      "processor_type": "integrated_api:waterlogging_fix_processor"
+    },
+    {
+      "processor_type": "integrated_api:windmill_bearing_processor"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:terracotta",
+      "required_mod": "quark",
+      "output_block": "quark:shingles",
+      "probability": 0.5
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:pink_terracotta",
+      "required_mod": "quark",
+      "output_block": "quark:pink_shingles",
+      "probability": 0.4
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:lime_terracotta",
+      "required_mod": "quark",
+      "output_block": "quark:lime_shingles",
+      "probability": 0.5
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:hay_block",
+      "required_mod": "quark",
+      "output_block": "quark:thatch",
+      "probability": 0.2
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:sandstone",
+      "required_mod": "quark",
+      "output_block": "quark:sandstone_bricks",
+      "probability": 0.3
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:mud_bricks",
+      "required_mod": "betterarcheology",
+      "output_block": "betterarcheology:cracked_mud_bricks",
+      "probability": 0.4
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:muddy_mangrove_roots",
+      "required_mod": "regions_unexplored",
+      "output_block": "regions_unexplored:peat_mud",
+      "probability": 0.3
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:birch_planks",
+      "required_mod": "regions_unexplored",
+      "output_block": "regions_unexplored:palm_planks",
+      "probability": 0.3
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:bone_block",
+      "required_mod": "regions_unexplored",
+      "output_block": "regions_unexplored:chalk",
+      "probability": 0.2
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:purple_stained_glass_pane",
+      "required_mod": "bountiful",
+      "output_block": "bountiful:bountyboard",
+      "probability": 1,
+      "otherwise_block": "minecraft:air"
+    },
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:magenta_stained_glass_pane",
+      "required_mod": "paraglider",
+      "output_block": "paraglider:rito_goddess_statue",
+      "probability": 1,
+      "otherwise_block": "minecraft:air"
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:magenta_glazed_terracotta",
+      "workstation_type": "generic",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:light_blue_glazed_terracotta",
+      "workstation_type": "librarian",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:purple_glazed_terracotta",
+      "workstation_type": "cleric",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:gray_glazed_terracotta",
+      "workstation_type": "mason",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:black_glazed_terracotta",
+      "workstation_type": "blacksmith",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:orange_glazed_terracotta",
+      "workstation_type": "cartographer",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:light_gray_glazed_terracotta",
+      "workstation_type": "butcher",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:white_glazed_terracotta",
+      "workstation_type": "fletcher",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:red_glazed_terracotta",
+      "workstation_type": "leatherworker",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:tuff_wall",
+      "output_block": "caverns_and_chasms:tuff_wall",
+      "probability": 1.0
+    }
+  ]
+}
