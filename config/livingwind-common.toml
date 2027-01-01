@@ -348,3 +348,55 @@
 	#Range: 0.0 ~ 3.0
 	influence = 1.0
 
+#Optional Cold Sweat wind chill. Disabled by default; only affects exposed survival players.
+[coldSweatWind]
+	#Apply wind chill to Cold Sweat's world temperature. Shelter, water and calm wind eliminate this effect. Independent of Entity Wind.
+	enabled = true
+	#Cooling intensity: 0 disables cooling, 1 is balanced, 3 is triple intensity. Maximum reduction still applies.
+	#Range: 0.0 ~ 3.0
+	windChillMultiplier = 1.0
+	#Maximum wind chill in degrees Celsius (temperature difference, not absolute temperature).
+	#Range: 0.0 ~ 15.0
+	maxChillCelsius = 5.0
+
+#Weather2 2.8.7 ambient wind on NeoForge 1.21.1.
+[weather2]
+	#Experimental. Replace Weather2 ambient wind and ambient gusts with Living Wind. Local storm wind remains native.
+	ambientWind = true
+
+[breezy]
+	#Experimental. Let Living Wind supply ambient drift for Breezy 1.2.2 and 1.2.3 balloons.
+	balloonWind = true
+
+#Immersive Vehicles fixed-wing aircraft.
+[immersiveVehicles]
+	#Apply headwinds and tailwinds to airborne fixed-wing aircraft.
+	enabled = true
+	#Default 1 gives 2% per wind unit. Above 5 rounds to whole steps. Maximum adjustment 30%.
+	#Range: 0.0 ~ 15.0
+	windMultiplier = 1.0
+	#Log movement samples and skipped vehicles once every two seconds per vehicle.
+	debugMovement = false
+
+[blocks]
+
+	[blocks.balloons]
+		#Range: 1 ~ 512
+		balloonsPerMob = 32
+		#Range: 0.0 ~ 8.0
+		liftPerBalloon = 0.12
+		allowMobAscent = true
+		projectilesPopBalloons = true
+		projectilesPierceBalloons = true
+		#Range: 0.0 ~ 32.0
+		minimumPopSpeed = 0.5
+		projectilePopBlacklist = ["minecraft:snowball", "minecraft:ender_pearl", "minecraft:wind_charge", "minecraft:breeze_wind_charge"]
+		#Range: 1 ~ 512
+		balloonsPerFence = 12
+		#Range: -2048 ~ 4096
+		releasedBalloonPopY = 320
+		#1.0 uses the compact default.
+		#Range: 0.65 ~ 2.46
+		balloonSpacing = 1.0
+		additionalBalloonAnchors = []
+
