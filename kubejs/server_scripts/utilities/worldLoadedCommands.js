@@ -10,6 +10,7 @@ PlayerEvents.loggedIn((event) => {
         "gamerule artifacts.vampiricGlove.absorptionRatio 12",
         "gamerule artifacts.vampiricGlove.absorptionChance 40",
         "gamerule artifacts.powerGlove.attackDamageBonus 3",
+        "gamerule persistentAnimals false"
     ];
 
     commands.forEach((command) => {
